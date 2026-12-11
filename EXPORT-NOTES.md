@@ -1,6 +1,6 @@
 # Export notes
 
-Raw capture only (phase A), exported 2026-12-11. Nothing was changed on Canvas, claude.ai, Wispr Flow or Messages; every call was a read. No analysis notes yet.
+Raw capture (phase A), exported 2026-12-11; the agent-facing notes were added the same day (see README.md). Nothing was changed on Canvas, claude.ai, Wispr Flow or Messages; every call was a read.
 
 ## Course
 
