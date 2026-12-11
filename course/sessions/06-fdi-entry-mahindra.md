@@ -28,6 +28,10 @@ Thu Oct 22, 2026, 8:00 am ET. Group 4's small business story. (The calendar has 
 - Group 6's report later used M&M as its staged-entry example ([chat](../../chats/2026-11-26-course-key-learnings.md)).
 - See [market-entry-modes-and-staging](../../concepts/market-entry-modes-and-staging.md), [partner-selection-and-local-partners](../../concepts/partner-selection-and-local-partners.md).
 
+## From my class notes
+
+- Opening framing: the world economy used to be a Triad (USA, Europe, Japan) and is now very multipolar. That is why new investors like India (Mahindra) and China (White Gold) matter in Africa (the link to the cases is my inference). See [my class notes](../my-class-notes.md).
+
 ## Related chats
 
 - [YouTube transcript extraction](../../chats/2026-10-22-youtube-transcript-extraction.md): a video on investors that "have to come" versus those with "choices"; the chat records which points were the AI's own additions.

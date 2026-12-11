@@ -23,6 +23,9 @@ Institutions are the formal rules (laws, courts, regulators) and informal rules 
 
 ## How the professor framed it
 
+Session 2 slide, "institutional dysfunctional features" (from [my class notes](../course/my-class-notes.md)): poor legal enforcement and limited institutional support, poor transport infrastructure, weak property rights, poor information disclosure, limited skilled workers, regulatory and policy uncertainty, high start-up costs, limited electricity, limited credit, high tax burden, low cross-border trade.
+
+
 Syllabus: the course is about "the weak institutional environment of Africa". In Session 10 he made the same point through the corruption debate: courts can take 3 to 5 years and rivals may bribe.
 
 ## Exam-answer pattern

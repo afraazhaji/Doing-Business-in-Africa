@@ -22,6 +22,9 @@ Entry mode options in the course: export or import (Mahindra's start), contract 
 
 ## How the professor framed it
 
+Session 6 opened with the shift from a Triad world economy (USA, Europe, Japan) to a very multipolar one ([my class notes](../course/my-class-notes.md)).
+
+
 He told Group 6 that firm-level analysis such as entry mode is not expected in this course (he requires it elsewhere). On the exam, decision questions are about what to do, not a theory test.
 
 ## Exam-answer pattern

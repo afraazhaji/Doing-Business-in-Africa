@@ -27,6 +27,10 @@ Thu Sep 24, 2026, 8:00 am ET. Group 2 presented its small business story.
 - JTD's Chinese-versus-local pay and routine gaps (about 30 Chinese and 150 local staff in South Africa) show the people-management side: [hr-and-labour-management](../../concepts/hr-and-labour-management.md).
 - Nov 26: Group 1 and Group 5 held JTD up as the contrast to Barrick (welcomed because it behaved like family; teach-to-fish skills transfer).
 
+## From my class notes
+
+- Class video: ["The 10 Businesses That Will Create Africa's Next Billionaires..."](https://youtu.be/k0l8bwoq8Gs) (The New Tourist, YouTube). Content not captured. See [my class notes](../my-class-notes.md).
+
 ## Related
 
 - Study chat: [Reading summary and key points](../../chats/2026-09-24-reading-summary-and-key-points.md) (it also records a correction: a claim about JTD's worker origins was the AI's inference, not the case)

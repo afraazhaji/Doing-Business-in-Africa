@@ -10,6 +10,7 @@ Raw captures from 2026-12-11 (read-only; see [EXPORT-NOTES](../EXPORT-NOTES.md) 
 | `canvas/_raw/session-summary.json`, `pages.json`, `canvas/pages/` | Session Summary tool snapshot; the 10 session pages (html and txt) | [sessions](../course/sessions/INDEX.md) |
 | `canvas/files/course files/SYLLABUS ...pdf` | syllabus (Nov 12 version, 27 pages) | [syllabus](../course/syllabus.md) |
 | `canvas/files/course files/Session N/` | per-session readings (Sessions 1, 2, 3, 4, 6, 7, 8, 9) | [readings](../readings/INDEX.md) |
+| `my-notes/` | my handwritten class notes (Goodnotes PDF, 5 pages) for Sessions 2, 3, 4 and 6, with a hand-checked transcription | [my class notes](../course/my-class-notes.md) |
 | `canvas/files/course files/Ivey Publishing/` | casebook (97 pp.) and 7 separate case PDFs | [cases](../cases/INDEX.md) |
 | `canvas/files/linked-from-syllabus/` | PwC "Doing Business in Brazil" (2 identical copies, 173 pages) | [final draft note](../course/assignments/group-project-final-draft.md) |
 | `canvas/deliverables/` | Group 6 submissions: reports, slides, small business story, learning report | [project](../project/INDEX.md) |

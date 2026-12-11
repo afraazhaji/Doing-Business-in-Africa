@@ -38,7 +38,7 @@ Sessions ran Thursdays at 8:00 am ET: Sep 10, 17, 24, Oct 1, 8, 22, Nov 5, 12, 1
 
 ## 4. Gaps and open questions
 
-- **Recordings:** only Sessions 8, 9, 10 (Nov 12, 19, 26). Sessions 1 to 7 and 11 have no recording and no slides. The Nov 5 Wispr meeting ("Ghana Market Entry Analysis", 11:12 to 11:32 am) is locked by Wispr's 30-day history limit; a Nov 8 chat read it and recorded the professor's feedback on the first draft ([project/professor-feedback](project/professor-feedback.md)).
+- **Recordings:** only Sessions 8, 9, 10 (Nov 12, 19, 26). Sessions 1 to 7 and 11 have no recording and no posted slides; my handwritten notes cover Sessions 2, 3, 4 and 6 ([my class notes](course/my-class-notes.md)). The Nov 5 Wispr meeting ("Ghana Market Entry Analysis", 11:12 to 11:32 am) is locked by Wispr's 30-day history limit; a Nov 8 chat read it and recorded the professor's feedback on the first draft ([project/professor-feedback](project/professor-feedback.md)).
 - **Syllabus vs reality:** syllabus prints Nov 26 as the final-draft date and has 2025 dates; the professor's Nov 18 announcement says Nov 19. The syllabus labels Nov 19 "Session No10".
 - **AI policy:** none in the syllabus; no Canvas announcement mentions one (checked the 7 announcements). Ask if needed.
 - **Recording rule:** the syllabus bans laptops, phones, smartwatches and recording glasses in class unless stated but has no explicit recording rule; recordings are from Wispr and the repo is private. Keep them private.

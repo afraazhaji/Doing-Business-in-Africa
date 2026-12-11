@@ -22,7 +22,7 @@ Regional economic integration ranges from a free trade area to a customs union, 
 
 ## How the professor framed it
 
-Session 4 was taught by a substitute and not recorded, so no framing is captured; the professor wrote the Kiswahili article himself.
+Session 4 was taught by a substitute and not recorded. My notes show the integration ladder drawn as nested circles (free trade area inside customs union, common market, economic union, political union), so name the stage before arguing ([my class notes](../course/my-class-notes.md)). The professor wrote the Kiswahili article himself.
 
 ## Exam-answer pattern
 

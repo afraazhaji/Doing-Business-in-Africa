@@ -22,6 +22,9 @@ Corruption means paying or taking improper benefits for official acts. It raises
 
 ## How the professor framed it
 
+Session 2 discussion ([my class notes](../course/my-class-notes.md)): corruption favours those who can afford it, raises the cost of entry, deters companies from entering, inflates prices and makes markets less competitive.
+
+
 No single right answer, but he wants a decision: stay out, comply, or compete another way, with the home-country legal risk named.
 
 ## Exam-answer pattern

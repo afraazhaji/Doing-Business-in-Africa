@@ -12,7 +12,7 @@ updated: 2026-12-11
 
 Thu Sep 17, 2026, 8:00 am ET. Dates live in [STATUS](../../STATUS.md).
 
-**Source basis:** [Canvas session page](../../context/canvas/pages/september-17-2026-details-session-2.txt), the reading, the case and the study chat. No recording or slides captured, so class discussion is not recorded.
+**Source basis:** [Canvas session page](../../context/canvas/pages/september-17-2026-details-session-2.txt), the reading, the case, the study chat and [my class notes](../my-class-notes.md). No recording. The professor showed slides (not posted on Canvas); my notes keep their list.
 
 ## Agenda
 
@@ -30,6 +30,11 @@ Thu Sep 17, 2026, 8:00 am ET. Dates live in [STATUS](../../STATUS.md).
 - Political deals expire: Dangote's gas promise in Tanzania was not honoured by the next government. See [political-risk-and-connections](../../concepts/political-risk-and-connections.md) and [institutions-and-institutional-voids](../../concepts/institutions-and-institutional-voids.md).
 - Government relations cut both ways: Dangote lobbies governments but also fights them (Benue plant, Benin trucks, Cameroon).
 - The "obsolescing bargain": leverage shifts to the host once capital is sunk.
+
+## From my class notes
+
+- Discussion: many languages make connection hard; poor infrastructure within countries leaves markets disconnected; corruption favours those who can pay, raises entry costs, deters entrants, inflates prices and weakens competition.
+- The professor's slide, "institutional dysfunctional features": poor legal enforcement and limited institutional support; poor transport infrastructure; weak property-rights protection; poor information disclosure; limited access to skilled workers; regulatory and policy uncertainty; high start-up costs; limited electricity; limited credit; high tax burden; low cross-border trade. Use it as the checklist for any "what challenges will the firm face?" question; case pairings are in [my class notes](../my-class-notes.md).
 
 ## Related
 

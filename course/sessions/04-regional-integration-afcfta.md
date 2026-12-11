@@ -26,6 +26,10 @@ Thu Oct 1, 2026, 8:00 am ET. Group 3's small business story. A Canvas announceme
 - The Kiswahili framework uses institutional theory's three pillars (regulative, normative, cognitive) and a 25-year roadmap.
 - See [regional-integration](../../concepts/regional-integration.md), [language-and-culture](../../concepts/language-and-culture.md). Group 3 reused the Kiswahili idea on Nov 26.
 
+## From my class notes
+
+- The stages of integration were drawn as nested circles: free trade area → customs union → common market → economic union → political union. AfCFTA sits at the first stage. See [my class notes](../my-class-notes.md).
+
 ## Related
 
 - Study chat: [Reading comprehension guide](../../chats/2026-10-01-reading-comprehension-guide.md)

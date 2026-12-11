@@ -20,6 +20,7 @@ Everything an agent can help with is in scope: exam prep, quizzing me, explainin
 | An idea (what it is, exam pattern, self-test) | [concepts/](concepts/INDEX.md) |
 | A country used in class | [countries/](countries/INDEX.md) |
 | The Ghana project, Shell story, learning report | [project/](project/INDEX.md) |
+| What I wrote in class myself (Sessions 2, 3, 4, 6) | [course/my-class-notes.md](course/my-class-notes.md) |
 | Syllabus rules, weights, assignments | [course/syllabus.md](course/syllabus.md), [course/assignments/](course/assignments/INDEX.md) |
 | Past Claude chats and Claude Code sessions | [chats/](chats/INDEX.md) |
 | Where every raw source is and what is missing | [context/README.md](context/README.md), [EXPORT-NOTES.md](EXPORT-NOTES.md) |
