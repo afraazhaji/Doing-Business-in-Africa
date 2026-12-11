@@ -1,7 +1,7 @@
 ---
 type: session
 title: "My own class notes (handwritten, Goodnotes): digest"
-summary: "Afraaz's handwritten notes for Sessions 2, 3, 4 and 6: the Session 2 slide list of institutional dysfunctions, the Session 3 video, the integration ladder and the Triad-to-multipolar FDI shift."
+summary: "Handwritten notes for Sessions 2, 3, 4, 6: Session 2 slide list of institutional dysfunctions, a video, the integration ladder, Triad to multipolar FDI."
 session: [2, 3, 4, 6]
 source: context/my-notes/Doing Business In Africa.pdf.md
 links: [sessions/02-challenges-dangote.md, sessions/03-opportunities-jtd.md, sessions/04-regional-integration-afcfta.md, sessions/06-fdi-entry-mahindra.md]

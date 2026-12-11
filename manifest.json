@@ -6122,10 +6122,10 @@
  {
   "path": "course/my-class-notes.md",
   "kind": "md",
-  "bytes": 5117,
-  "approx_tokens": 1279,
+  "bytes": 5076,
+  "approx_tokens": 1269,
   "title": "My own class notes (handwritten, Goodnotes): digest",
-  "summary": "Afraaz's handwritten notes for Sessions 2, 3, 4 and 6: the Session 2 slide list of institutional dysfunctions, the Session 3 video, the integration ladder and the Triad-to-multipolar FDI shift.",
+  "summary": "Handwritten notes for Sessions 2, 3, 4, 6: Session 2 slide list of institutional dysfunctions, a video, the integration ladder, Triad to multipolar FDI.",
   "type": "session",
   "session": [
    2,
