@@ -25,6 +25,6 @@ Main branch only: 10 messages shown, 0 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-09-24-reading-summary-and-key-points.parts/01-part.md) | 1-3 | 13 KB |
-| [02-part.md](2026-09-24-reading-summary-and-key-points.parts/02-part.md) | 4-7 | 23 KB |
-| [03-part.md](2026-09-24-reading-summary-and-key-points.parts/03-part.md) | 8-10 | 4 KB |
+| [01-part.md](2026-09-24-reading-summary-and-key-points.parts/01-part.md) | 1-3 | 10 KB |
+| [02-part.md](2026-09-24-reading-summary-and-key-points.parts/02-part.md) | 4-5 | 10 KB |
+| [03-part.md](2026-09-24-reading-summary-and-key-points.parts/03-part.md) | 6-10 | 7 KB |

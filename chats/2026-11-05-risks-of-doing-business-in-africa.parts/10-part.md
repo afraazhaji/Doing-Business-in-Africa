@@ -2,344 +2,177 @@
 
 Parent: [2026-11-05-risks-of-doing-business-in-africa.md](../2026-11-05-risks-of-doing-business-in-africa.md)
 
-### Claude (2026-11-08 20:21)
+### Claude (2026-11-11 22:38)
 
-I'll fix the cover slide first, then answer the agenda question. Opening the title slide in the shared deck.
+Sure, both quickly.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens slide 1 (cover) in the shared deck", "coordinate": [109, 179], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+**The Niger Delta** is the region in southern Nigeria where the Niger River splits into hundreds of creeks and runs into the Atlantic. It's a huge area of wetlands, mangroves and fishing villages, and it's where nearly all of Nigeria's oil is. Shell found oil there in 1956 and has been pumping it ever since. So it's very rich in oil, but many of the people who live there are poor, rely on fishing and farming, and have dealt with decades of spills, oil theft and conflict. Bille and Ogale are in Rivers State, near the city of Port Harcourt.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (109, 179)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_5099iey2n
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**The 2024 sale.** Shell decided to get out of drilling on land in Nigeria, because onshore was where all the theft, spills and lawsuits were, and it wanted to focus on offshore instead. In January 2024 it agreed to sell its onshore company, SPDC, to a group of mostly Nigerian firms called Renaissance. The price was about $1.3 billion upfront, rising to as much as $2.4 billion with later payments. That's why Ethan's slide says $2.4 billion.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the cover subtitle", "coordinate": [700, 597], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Moves cursor to end of the subtitle", "tabId": 144932601, "text": "cmd+End"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects the trailing date from the subtitle", "repeat": 20, "tabId": 144932601, "text": "shift+Left"}, "name": "computer"}, {"input": {"action": "zoom", "region": [290, 585, 840, 610], "scale": 0.7, "tabId": 144932601}, "name": "compu
+In October 2024, Nigeria's regulator turned the deal down at first, saying the buyers hadn't proven they could run the operation. After more negotiation it was approved, and the sale completed in early 2025.
 
-[truncated: 7 more characters omitted]
+Critics' main worry was that Shell was walking away from the pollution it left behind. That's why the court case matters: even after the sale, Shell plc is still a defendant.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (700, 597)
-> [computer:key] Pressed 1 key: cmd+End
-> [computer:key] Pressed 1 key: shift+Left (repeated 20 times)
-> [computer:zoom] Successfully captured zoomed screenshot of region (290,585) to (840,610) - 440x20 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 22:38)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Removes the date from the subtitle", "tabId": 144932601, "text": "Delete"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Places cursor in the bottom info line", "coordinate": [620, 711], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects all text in the info line", "tabId": 144932601, "text": "cmd+a"}, "nam
+So SPDC is the government-owned um, company, or is that separate?
 
-[truncated: 701 more characters omitted]
+### Claude (2026-11-11 22:39)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Delete
-> [computer:left_click] Clicked at (670, 900)
-> [computer:left_click] Clicked at (620, 711)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:type] Typed "Group 6  ·  Ethan Sullivan, Foster Deighton, Afraaz Haji, Daniel Chikezie"
-> [computer:key] Pressed 1 key: Return
-> [computer:type] Typed "Small Business Story  ·  Doing Business in Africa (4668)  ·  Ivey Business School  ·  Fall (2026)  ·  November 12, 2026"
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_2574pdz4j
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+They're separate, and it's easy to mix them up.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Selects all text in the info box", "tabId": 144932601, "text": "cmd+a"}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the font size field", "coordinate": [385, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Enters font size 16", "tabId": 144932601, "text": "16"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies font size 16", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "wait", "duratio
+SPDC was Shell's own Nigerian subsidiary, the company that actually ran the pipelines. The government-owned company is NNPC, the Nigerian National Petroleum Company.
 
-[truncated: 140 more characters omitted]
+They were partners in a joint venture. NNPC owned 55%, SPDC owned 30% and ran the day-to-day operations, and two smaller foreign companies held the rest. So the government owned the biggest share, but SPDC was the operator, which is why it's the one being sued over the spills.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "16"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_09987dfmy — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+When Shell sold, it sold SPDC, so Renaissance now holds that 30% and runs things. NNPC is still the 55% owner.
 
-Line 2 wraps at that size. Restructuring the info into four short lines, with the group number on its own line.
+### Afraaz (2026-11-11 22:39)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the info box", "coordinate": [600, 714], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects all text in the info box", "tabId": 144932601, "text": "cmd+a"}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Types the group number line", "tabId": 144932601, "text": "Group 6"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "New line", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "type", "actio
+Two questions. Who owned the other, whatever, 15%? And does that mean that Renaissance is not at all like affiliated with the government of Nigeria?
 
-[truncated: 1500 more characters omitted]
+### Claude (2026-11-11 22:39)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (600, 714)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:type] Typed "Group 6"
-> [computer:key] Pressed 1 key: Return
-> [computer:type] Typed "Ethan Sullivan, Foster Deighton, Afraaz Haji, Daniel Chikezie"
-> [computer:key] Pressed 1 key: Return
-> [computer:type] Typed "Doing Business in Africa (4668)  ·  Ivey Business School"
-> [computer:key] Pressed 1 key: Return
-> [computer:type] Typed "Small Business Story  ·  Fall (2026)  ·  November 12, 2026"
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "14"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_15389avgr
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+The other 15% was split between TotalEnergies, the French oil company, with 10%, and Eni, the Italian one, with 5%.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the Group 6 line", "coordinate": [325, 714], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the font size field", "coordinate": [385, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Enters font size 24", "tabId": 144932601, "text": "24"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies font size 24 to Group 6", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"acti
+As for Renaissance, it's a private company, not part of the government. It's a group of five firms, four of them Nigerian oil companies plus one international trading company. It is closely tied to the government in practice, though. Its biggest partner in the joint venture is the state-owned NNPC, it needed the government regulator's approval to buy SPDC, and that regulator now oversees it. So it's privately owned but works hand in hand with the state.
 
-[truncated: 645 more characters omitted]
+### Afraaz (2026-11-11 22:39)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (325, 714)
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "24"
-> [computer:key] Pressed 1 key: Return
-> [computer:left_click] Clicked at (495, 90)
-> [computer:key] Pressed 1 key: Escape
-> [computer:key] Pressed 1 key: Up (repeated 70 times)
-> [computer:left_click] Clicked at (670, 900)
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_2118q7s1y
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Okay, what more is there to know?
 
-Group number is now readable. Removing the stray dash left at the end of the subtitle.
+### Claude (2026-11-11 22:41)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the subtitle", "coordinate": [600, 597], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Moves cursor to end of the subtitle", "tabId": 144932601, "text": "cmd+End"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Deletes the trailing dash and space", "tabId": 144932601, "text": "BackSpace BackSpace"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932
+A few more things worth having in your back pocket, especially for questions.
 
-[truncated: 145 more characters omitted]
+**Why it's in London.** In 2021 the UK Supreme Court said a parent company can owe a duty of care for what its foreign subsidiary does if it really controls things from head office, like setting safety rules or running pipeline policy. That's the Okpabi decision on your references slide, and it opened the door for cases like this one.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (600, 597)
-> [computer:key] Pressed 1 key: cmd+End
-> [computer:key] Pressed 2 keys: BackSpace BackSpace
-> [computer:left_click] Clicked at (670, 900)
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 770x433 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**The cleanup history.** The 2011 UN report was about Ogoniland, the area Ogale is in. It said a proper cleanup could take 25 to 30 years. Nigeria set up a cleanup agency in 2016, but progress has been slow, which supports the communities' point that the oil is still sitting there.
 
-Text is fixed. Now the Ivey logo, which the professor specifically asked for. Checking what picture sources PowerPoint offers here.
+**It's not the first case.** In 2021 a Dutch court ordered Shell's Nigerian subsidiary to compensate farmers over spills, and Shell later settled. And in 2015 Shell paid £55 million to the Bodo community, also in a London case. So there's a pattern of Delta communities suing in Europe.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the Insert tab", "coordinate": [122, 56], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens the Pictures dropdown", "coordinate": [325, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+**The bigger business lesson.** Weak enforcement in Nigeria doesn't mean low risk for the company. It just pushes the bill down the road, into foreign courts, years later, with interest.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (122, 56)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (325, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_0360ruv7i — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+If the professor pushes back in questions, the fair counterpoint is that Shell genuinely does operate in a place with rampant theft and a government partner that controls most of the venture. So the debate is really about how much responsibility a foreign operator should carry when the state isn't doing its job.
 
-There's a "Brand Images" option, which is usually your school's official logo library. Trying that first.
+### Afraaz (2026-11-11 22:41)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens Brand Images", "coordinate": [320, 151], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 3, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+How is this about business risk, though?
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (320, 151)
-> [computer:wait] Waited for 3 seconds
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_023227a6w — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Claude (2026-11-11 22:42)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "wait", "duration": 4, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+Good question, because that's the whole point of your session.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:wait] Waited for 4 seconds
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_9925aixgs — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Think of it as risks Shell signed up for just by operating there, which came back as real costs.
 
-No brand library is set up. Trying PowerPoint's built-in web image search instead.
+**Legal risk.** Shell got sued in its home country, not just in Nigeria. A decade of legal fees, possible damages, and the cost of cleaning up still to come.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Closes the Brand Images dialog", "coordinate": [888, 809], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens the Pictures dropdown", "coordinate": [325, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens Search on Web", "coordinate": [323, 235], "tabId"
+**Political and regulatory risk.** The government is both its regulator and its 55% partner. When Shell tried to leave, that same government initially blocked the sale. So Shell didn't fully control its own exit.
 
-[truncated: 212 more characters omitted]
+**Security risk.** Oil theft is everywhere in the Delta. Shell says thieves cause most spills, but the court said that doesn't get it off the hook, so the theft risk becomes Shell's liability.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (888, 809)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (325, 90)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (323, 235)
-> [computer:wait] Waited for 3 seconds
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_4609as5xi — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Reputational risk.** Decades of headlines about poisoned water make it harder to win contracts, keep investors, and get permission to operate elsewhere.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the Bing image search box", "coordinate": [555, 368], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Types the image search query", "tabId": 144932601, "text": "Ivey Business School logo"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Runs the image search", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "wait", "duration": 3, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 1
+**Exit risk.** Selling the business didn't erase the past. Historical pollution follows the parent company, which also lowers what a buyer will pay.
 
-[truncated: 32 more characters omitted]
+The one-line takeaway: in a country with weak institutions, problems a company ignores don't go away, they turn into bigger costs later.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (555, 368)
-> [computer:type] Typed "Ivey Business School logo"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 3 seconds
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_5204i1yu9
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 22:42)
 
-Bing found the official Ivey logo. I'll use the full version on a white background (crest, "Ivey Business School, Western University Canada"), since it'll stay readable over the dark photo.
+So, what were the risks of doing business in Nigeria for Shell?
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Selects the Ivey Business School logo image", "coordinate": [394, 541], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Inserts the selected logo into the cover slide", "coordinate": [741, 781], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 4, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+### Claude (2026-11-11 22:43)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (394, 541)
-> [computer:left_click] Clicked at (741, 781)
-> [computer:wait] Waited for 4 seconds
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_3536ldrln
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+As I said before, the business risks were the legal, political, security, reputational and exit costs. But if you mean what made Nigeria itself risky, here are the root causes behind those.
 
-The logo came in as a square with lots of white space. Cropping it to a wider shape, then sizing and placing it top-right.
+**Weak institutions.** Courts are slow, regulators are underfunded, and rules aren't enforced consistently, so problems like spills went unresolved for years.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the Crop dropdown", "coordinate": [958, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+**Corruption and oil theft.** Stealing oil from pipelines is a huge illegal industry in the Delta, sometimes with insiders involved. That makes pipelines hard to protect.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (958, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_454535gq0 — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Poverty and community anger.** The Delta produces most of Nigeria's oil wealth, but many locals see little of it. That created resentment, protests, and in the 2000s an armed militancy, with kidnappings and pipeline attacks.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens More Crop Options", "coordinate": [997, 180], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 2, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+**A government that's partner, owner and regulator at once.** NNPC owns most of the venture, so decisions about spending, security and selling depend heavily on the state.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (997, 180)
-> [computer:wait] Waited for 2 seconds
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_2627vk6zv
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Difficult terrain.** Thousands of kilometres of pipeline run through swamps and creeks, which are hard to patrol, maintain and clean up.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Expands the Crop section", "coordinate": [890, 253], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.7, "tabId": 144932601}, "name": "computer"}]}
+Those conditions are why problems piled up instead of getting fixed, and that's what landed Shell in a London courtroom.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (890, 253)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (784x755, jpeg) - ID: ss_104015yvl — 0.7-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 22:43)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the crop height field", "coordinate": [1050, 310], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets crop height to 1.3 inches", "tabId": 144932601, "text": "1.3"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies crop height", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the crop top field", "coordinate": [1050, 367], "tabId": 144932601}, "name": "computer"}, {"input":
+What what are the um, points that we bring up in our presentation?
 
-[truncated: 425 more characters omitted]
+### Claude (2026-11-11 22:43)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (1050, 310)
-> [computer:type] Typed "1.3"
-> [computer:key] Pressed 1 key: Return
-> [computer:triple_click] Triple-clicked at (1050, 367)
-> [computer:type] Typed "2.17"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (784x755, jpeg) - ID: ss_2489rtrd0 — 0.7-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Here's how your deck runs, slide by slide.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the crop height field", "coordinate": [1050, 310], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets crop height to 1.42 inches", "tabId": 144932601, "text": "1.42"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies crop height", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the crop top field", "coordinate": [1050, 367], "tabId": 144932601}, "name": "computer"}, {"input
+1. **Context and timeline** (Foster). Who Bille and Ogale are, the 2011 UN benzene finding, suing in London in 2015, the 2021 Supreme Court win, and the trial now set for May 2027.
+2. **The ruling** (your three slides). Shell's three defences and why each failed. Time limits: oil still in the ground is an ongoing harm. Oil theft: Shell is still liable if it didn't protect its pipes or its staff were involved. Parent company: Shell plc itself can be held responsible.
+3. **Business risks** (Ethan). About 14,000 claimants, 81% of spills blamed on theft, NNPC owning 55%, and the sale being blocked at first in 2024. In short, legal, security, political and exit risk.
+4. **Lessons** (Daniel's two slides). First Ubuntu versus Shell's technical, legal approach. Then three strategic lessons: clean up early, own your security and oversight, and price in legacy and exit costs.
+5. **Questions**, then **references**.
 
-[truncated: 580 more characters omitted]
+The thread tying it together: in a weak-institution environment, unresolved harm doesn't disappear, it comes back as a bigger bill.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (1050, 310)
-> [computer:type] Typed "1.42"
-> [computer:key] Pressed 1 key: Return
-> [computer:triple_click] Triple-clicked at (1050, 367)
-> [computer:type] Typed "2.11"
-> [computer:key] Pressed 1 key: Return
-> [computer:key] Pressed 1 key: Escape
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,378) to (812,694) - 450x253 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 22:43)
 
-### Afraaz (2026-11-08 20:21)
+No, what are what are the points that we bring up in our presentation about the business risks?
 
-use google images to find an ivey logo png (white text)
+### Claude (2026-11-11 22:44)
+
+Ethan's risks slide, slide 7, builds the business risks around four figures:
+
+- **Legal exposure:** about 14,000 claimants suing Shell in London, which means a huge potential payout and years of legal costs.
+- **Security:** 81% of Shell's 2024 spills came from theft or sabotage, so Shell can't fully control what happens to its own pipes, but it's still held responsible.
+- **Government control:** the state-owned NNPC holds 55% of the venture, so Shell depends on a partner that's also its regulator.
+- **Exit risk:** the $2.4 billion sale was blocked in October 2024, which shows that even leaving the country carries risk.
+
+The ruling slides, which are yours, add the legal angle. Each of Shell's three defences failed, so time limits, blaming thieves and the parent-company shield didn't protect it.
+
+I'm going from my notes on Ethan's slide rather than reading it right now, so give slide 7 a quick look to check the exact wording.
+
+### Afraaz (2026-11-11 22:44)
+
+What are the lessons that we could that are learned from this?
+
+### Claude (2026-11-11 22:45)
+
+The lessons come from Daniel's two slides.
+
+**Clean up early.** Liability keeps growing the longer damage sits there, and the court treated uncleaned oil as an ongoing wrong, so delay never pays.
+
+**Own security and oversight.** Protecting pipelines and keeping staff honest is the company's job, not something to hand off to the state. Blaming thieves won't work if you didn't take reasonable steps.
+
+**Price in legacy and exit costs.** Selling the business doesn't end your obligations, so the cost of past harm has to be part of the decision to invest and the decision to leave.
+
+The Ubuntu slide ties these together. Shell treated the spills as technical and legal problems to manage, while Ubuntu says a company is part of the community it works in. The takeaway bar puts it simply: treat community harm as a live obligation, not a legal technicality.
+
+### Afraaz (2026-11-11 22:45)
+
+Sorry, you need to make this a little more clear. What are the lessons themselves? This is just a bunch of LARP.
+
+### Claude (2026-11-11 22:45)
+
+Fair, here they are plainly. There are three:
+
+1. **Clean up spills right away.** Waiting makes it cost more.
+2. **Protect your own pipelines.** You can't blame thieves if you didn't try to stop them.
+3. **Selling the business doesn't end your responsibility.** The pollution follows you.
+
+And one big-picture lesson from Ubuntu: treat the community as people you owe something to, not as a legal problem to manage.
+
+### Afraaz (2026-11-11 22:45)
+
+So how does Ubuntu have to do with all, any of this?
+
+### Claude (2026-11-11 22:46)
+
+Ubuntu is the African idea that a person, or a company, exists through its relationships with the people around it. "I am because we are."
+
+Here's how it fits. Shell handled the spills the Western way: as legal and technical problems to be settled with contracts, deadlines and blame. Under Ubuntu, Shell lived among these communities and profited from their land, so it owed them something as long as the damage stayed unfixed. Leaving or running out the clock doesn't cancel that.
+
+The court ended up somewhere similar. It said the harm is ongoing and the parent company can still be responsible, even after the sale. So the point is that if Shell had thought the Ubuntu way from the start, cleaning up and staying accountable, it would probably have avoided this lawsuit.
+
+### Afraaz (2026-11-11 22:46)
+
+I'm presenting slides six to ten. Can you give me a little bit more information on all four of those, or all five of those slides?

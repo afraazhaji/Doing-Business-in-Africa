@@ -2,292 +2,163 @@
 
 Parent: [2026-11-05-risks-of-doing-business-in-africa.md](../2026-11-05-risks-of-doing-business-in-africa.md)
 
-### Claude (2026-11-08 20:22)
+### Claude (2026-11-11 22:47)
 
-Got it, I'll find a white-text version so it sits directly on the dark photo without a white box. Checking Google Images first.
+Sure. Here's what to say on each, with a bit you can add beyond what's on the slide.
 
-> [tool: mcp__claude-in-chrome__tabs_create_mcp] Opened tab
+**Slide 6, the parent company argument.** Shell plc said it was just a holding company in London and the Nigerian subsidiary ran everything. The court said it can still be liable if it actually controlled things like safety standards or pipeline policy from head office. This builds on the 2021 Supreme Court decision. End with the banner: Shell lost all three arguments, and the trial starts May 2027. The point to stress is that companies can't hide behind subsidiaries anymore.
 
-> [tool result: mcp__claude-in-chrome__tabs_create_mcp]
-> Created new tab. Tab ID: 144932613
->
->
-> Tab Context:
-> - Executed on tabId: 144932613
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
->   • tabId 144932580: "Small Business Story - Google Docs" ("https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0")
->   • tabId 144932613: "New Tab" ("")
-> <system-reminder>You used a single tool call this turn. Prefer browser_batch to execute multiple actions in one call — it is significantly faster. Batch your next sequence of clicks, types, navigations, and screenshots together.</system-reminder>
+**Slide 7, business risks.** Walk through the four numbers. 14,000 claimants shows the scale. 81% from theft shows Shell's real problem, and that it's still on the hook. NNPC's 55% shows Shell wasn't fully in control. The blocked sale shows it couldn't simply leave. Tie it together: a weak state didn't lower Shell's risk, it moved the cost into a foreign courtroom.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"tabId": 144932613, "url": "https://www.google.com/search?q=Ivey+Business+School+logo+white+png&tbm=isch"}, "name": "navigate"}, {"input": {"action": "wait", "duration": 2, "tabId": 144932613}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932613}, "name": "computer"}]}
+**Slide 8, Ubuntu.** Explain "I am because we are" in a sentence. Then contrast the two cards: the community sees an ongoing obligation, while Shell treated it as a technical and legal problem. Then note that the court's reasoning moved toward the community's view.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [navigate] Navigated to https://www.google.com/search?q=Ivey+Business+School+logo+white+png&tbm=isch
-> [computer:wait] Waited for 2 seconds
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_4397wpx5d — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932613
-> - Available tabs:
->   • tabId 144932613: "Ivey Business School logo white png - Google Search" ("https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2")
+**Slide 9, the three lessons.** Clean up early, own your security, and remember that selling doesn't end liability. A good line here: these lessons apply to any company in a weak-institution country, not just oil.
 
-Google's top result is Ivey's official reversed logo (white text) from their brand standards page. Opening that page to get the actual PNG.
+**Slide 10, questions.** Have a few answers ready. If someone asks whether it's fair to blame Shell for theft, say the court didn't blame Shell for the theft itself, only for possibly not doing enough to prevent it. If they ask why London, say that's where the parent company is, and Nigerian courts are slow to enforce judgments. If they ask what happens next, say the trial in May 2027 will decide how much Shell actually owes.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performing browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the white Ivey logo result", "coordinate": [123, 250], "tabId": 144932613}, "name": "computer"}, {"input": {"action": "wait", "duration": 2, "tabId": 144932613}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932613}, "name": "computer"}]}
+Want me to quiz you with a few likely questions?
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> The "browser_batch" tool call was sent, but the connection was lost before its result came back. The action may have happened, may still be in progress or waiting for the user in Chrome, or may not have happened. If the call only reads the page, call it again. Otherwise do not repeat it yet: first check the page's current state (for example with "get_page_text" or a screenshot), and repeat the action only if it clearly did not take effect.
+### Afraaz (2026-11-11 22:48)
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"action": "screenshot", "scale": 0.6, "tabId": 144932613}
+Say that all again.
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Successfully captured screenshot (672x647, jpeg) - ID: ss_7023wqcvc — 0.6-scale view; coordinate frame: 1120x1078.
->
->
-> Tab Context:
-> - Executed on tabId: 144932613
-> - Available tabs:
->   • tabId 144932613: "Ivey Business School logo white png - Google Search" ("https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED")
+### Claude (2026-11-11 22:49)
 
-> [tool: mcp__claude-in-chrome__javascript_tool] Ran page script {"action": "javascript_exec", "tabId": 144932613, "text": "[...document.querySelectorAll('img')].filter(i=>i.naturalWidth>300 && i.src.startsWith('http') && !i.src.includes('gstatic')).map(i=>({src:i.src.slice(0,300), w:i.naturalWidth, h:i.naturalHeight})).slice(0,10)"}
+Sure, from the top.
 
-> [tool result: mcp__claude-in-chrome__javascript_tool]
-> [
->   {
->     "h": 168,
->     "src": "https://www.ivey.uwo.ca/media/285912/one-colour-use.jpg",
->     "w": 350
->   }
-> ]
->
->
-> Tab Context:
-> - Executed on tabId: 144932613
-> - Available tabs:
->   • tabId 144932613: "Ivey Business School logo white png - Google Search" ("https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED")
+**Slide 6, the parent company argument.** Shell plc said it was only a holding company in London and its Nigerian subsidiary ran everything. The court said the parent can still be liable if it really controlled things from head office, like safety standards or pipeline policy. That builds on the 2021 Supreme Court decision. Finish with the banner: Shell lost all three arguments, and the full trial starts in May 2027.
 
-That result is a small JPG with a black background, not a transparent PNG. Checking Ivey's brand page for the proper file.
+**Slide 7, business risks.** These are the four numbers. About 14,000 people are suing, so the legal exposure is huge. 81% of Shell's 2024 spills came from theft or sabotage, so Shell can't fully control its own pipes but is still held responsible. The state oil company owns 55%, so Shell depends on a partner that's also its regulator. And the sale was blocked at first in 2024, which shows even leaving is risky. A good line to add is that weak institutions don't make risk smaller, they just push the bill into the future.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the Ivey Logo Standards page", "coordinate": [1027, 493], "tabId": 144932613}, "name": "computer"}, {"input": {"action": "wait", "duration": 3, "tabId": 144932613}, "name": "computer"}, {"input": {}, "name": "tabs_context_mcp"}]}
+**Slide 8, Ubuntu.** Ubuntu means "I am because we are": a company owes something to the community it lives in. Shell treated the spills as legal and technical problems. The court's view, that unfixed harm is still ongoing and selling doesn't erase it, is much closer to Ubuntu.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (1027, 493)
-> [computer:wait] Waited for 3 seconds
-> [tabs_context_mcp] {"availableTabs":[{"tabId":144932601,"title":"Small Buisness Presentation - Group 6 .pptx","url":"https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true"},{"tabId":144932580,"title":"Small Business Story - Google Docs","url":"https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0"},{"tabId":144932613,"title":"Ivey Business School logo white png - Google Search","url":"https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED"},{"tabId":144932616,"title":"Logo Standards | Ivey Brand","url":"https://www.ivey.uwo.ca/iveybrand/resources/logo-standards/"}],"selectedTabId":144932613,"tabGroupId":1708563846}
->
->
-> Tab Context:
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
->   • tabId 144932580: "Small Business Story - Google Docs" ("https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0")
->   • tabId 144932613: "Ivey Business School logo white png - Google Search" ("https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED")
->   • tabId 144
->
-> [truncated: 101 more characters omitted]
+**Slide 9, the three lessons.** Clean up early, because waiting makes it cost more. Protect your own pipelines, because blaming thieves doesn't work if you didn't try to stop them. And selling the business doesn't end your responsibility.
 
-> [tool: mcp__claude-in-chrome__javascript_tool] Running page script {"action": "javascript_exec", "tabId": 144932616, "text": "({links:[...document.querySelectorAll('a')].filter(a=>/\\.(png|svg|zip|eps|ai)(\\?|$)/i.test(a.href)||/download|logo/i.test(a.textContent)).map(a=>({t:a.textContent.trim().slice(0,60),h:a.href})).slice(0,30), imgs:[...document.querySelectorAll('img')].map(i=>({s:i.src,w:i.naturalWidth,h:i.naturalHeight,a:i.alt})).slice(0,30)})"}
+**Slide 10, questions.** Be ready for the obvious pushback: isn't it unfair to blame Shell when thieves and the government caused much of this? Your answer is that Shell chose to operate there, profited for decades, and was the operator, so managing those risks was its job.
 
-> [tool result: mcp__claude-in-chrome__javascript_tool]
-> The user doesn't want to proceed with this tool use. The tool use was rejected (eg. if it was a file edit, the new_string was NOT written to the file). STOP what you are doing and wait for the user to tell you how to proceed.
+### Afraaz (2026-11-11 22:50)
 
-I've stopped. Here's where things stand so you can decide how to continue:
+give me a script
 
-**Done on the cover slide (Slide 1):**
-- **"Group 6" is now on its own line in large bold type,** with the names, course and school, and "Small Business Story · Fall (2026) · November 12, 2026" underneath at a readable size.
-- **The date is removed from the subtitle,** since it now sits with the course details.
+### Claude (2026-11-11 22:51)
 
-**Still in progress:**
-- **The Ivey logo I inserted earlier is still on the slide.** It's the version with a white background, sitting in the middle of the photo, cropped but not yet resized or moved. You'll want to delete it or tell me to replace it.
-- **The white-text logo isn't in yet.** Google's top result was a small JPG with a black background, not a transparent PNG, so I opened Ivey's Logo Standards page to look for a proper file. That page and the Google search are still open in Chrome.
+Here's a script for slides 6–10. It runs about 4½ minutes at a relaxed pace. The parts in quotes are what you say out loud; the notes in brackets are for you.
 
-On your agenda question: yes, add one. The professor said explicitly that the first slide after the cover should show the plan, and that he missed yours last time because of its format. A clean numbered slide would do it: 1 Context and timeline, 2 The ruling, 3 Business risks, 4 Lessons and Ubuntu, then Q&A, with each presenter's name beside their part. I can build it in the same style as your slides whenever you're ready.
+---
 
-### Afraaz (2026-11-08 20:22)
+**Slide 6: Parent company** *(~50 sec)*
 
-i will paste a png on the slide
+"Shell's third and biggest argument was about who can be sued at all. Shell said Nigerian law protects Shell plc, the parent company here in the UK, from pipeline spill claims. Only its Nigerian subsidiary could be held responsible.
 
-### Claude (2026-11-08 20:23)
+The court rejected that. Shell plc can still be held liable. That's huge, because it means the parent can't hide behind its subsidiary. Both Shell plc and its former Nigerian subsidiary, which is now called Renaissance, are going to trial.
 
-Sounds good. I'll remove the white-box logo I inserted so it doesn't clash with yours, and close the tabs I opened.
+So Shell lost all three arguments: time limits, oil theft and the parent company. The full trial is set for May 2027, and that's when the court will decide how much Shell actually owes.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+Which raises the real question for us: how did Shell end up here? That's the business risk."
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_7285t0fum — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+---
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Selects the white-box Ivey logo I inserted", "coordinate": [668, 535], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [0, 40, 1120, 110], "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+**Slide 7: Four risks Shell faced in Nigeria** *(~70 sec)*
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (668, 535)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (0,40) to (1120,110) - 769x48 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+"There are four risks.
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"action": "screenshot", "scale": 0.6, "tabId": 144932601}
+First, **litigation**. Nigeria's local courts are slow, so the communities sued in London instead. About 14,000 people are now suing Shell plc, and the parent can be liable even for spills that are more than five years old.
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Successfully captured screenshot (672x647, jpeg) - ID: ss_0255gsddy — 0.6-scale view; coordinate frame: 1120x1078.
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Second, **operational**. 81% of Shell's Nigerian spills in 2024 were caused by theft or sabotage. The state can't protect the pipelines, but Shell still pays to clean up, and it can be liable if it didn't do enough to prevent the spills.
 
-Logo selected (handles are around it only). Deleting it and closing the extra tabs.
+Third, **community**. About 50,000 people in Bille and Ogale live off the land and water. Pollution turned the people Shell's operations depended on into the people suing it.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performing browser actions {"actions": [{"input": {"action": "key", "action_summary": "Deletes the white-box Ivey logo I inserted", "tabId": 144932601, "text": "Delete"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [250, 300, 1092, 773], "scale": 0.6, "tabId": 144932601}, "name": "computer"}, {"input": {"tabId": 144932616}, "name": "tabs_close_mcp"}, {"input": {"tabId": 144932613}, "name": "tabs_close_mcp"}]}
+Fourth, **political**. The Nigerian government is both Shell's regulator and its biggest partner, owning 55% of the joint venture. When Shell tried to sell and leave, the regulator blocked its $2.4 billion exit at first.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> actions[3] (tabs_close_mcp) failed: Tab 144932616 is not in the same group as the current tab. Valid tab IDs are: 144932601 (0 completed, 1 remaining)
+[point at the black bar] So Nigeria's weak institutions created every one of these risks, but Shell is the one paying for them."
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "zoom", "region": [250, 300, 1092, 773], "scale": 0.6, "tabId": 144932601}, "name": "computer"}, {"input": {}, "name": "tabs_context_mcp"}]}
+---
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 578x325 pixels
->
-> [tabs_context_mcp] {"availableTabs":[{"tabId":144932601,"title":"Small Buisness Presentation - Group 6 .pptx","url":"https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true"},{"tabId":144932580,"title":"Small Business Story - Google Docs","url":"https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0"},{"tabId":144932613,"title":"Ivey Business School logo white png - Google Search","url":"https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED"}],"selectedTabId":144932601,"tabGroupId":1708563846}
->
->
-> Tab Context:
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
->   • tabId 144932580: "Small Business Story - Google Docs" ("https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0")
->   • tabId 144932613: "Ivey Business School logo white png - Google Search" ("https://www.google.com/search?q=Ivey+Business+School+logo+white+png&udm=2#sv=REDACTED")
+**Slide 8: Lessons and Ubuntu** *(~50 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Deletes the white-box Ivey logo I inserted", "tabId": 144932601, "text": "Delete"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [250, 300, 1092, 773], "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+"So how should a company think about this? This is where Ubuntu comes in. Ubuntu is a Southern African idea that means 'I am because we are.' A person, or a company, exists through its community and owes that community something.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Delete
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 578x325 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+[left card] Under Ubuntu, harm that hasn't been repaired is still a live obligation. You can't sell it off or wait it out.
 
-> [tool: mcp__claude-in-chrome__tabs_close_mcp] Closed tab {"tabId": 144932613}
+[right card] Shell took the Western corporate view. It treated the spills as technical and legal problems, and handled them with contracts, time limits and blaming others.
 
-> [tool result: mcp__claude-in-chrome__tabs_close_mcp]
-> Closed tab 144932613. 2 tab(s) remain.
->
->
-> Tab Context:
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
->   • tabId 144932580: "Small Business Story - Google Docs" ("https://docs.google.com/document/d/1zzNB0-RxS5NZyK0m-6X-TKJfmHPVeusxhgSORGKNTlU/edit?tab=t.0")
+What's interesting is that the court's reasoning moved closer to Ubuntu. It said uncleaned oil is ongoing harm, and the parent stays responsible even after selling."
 
-The white-box logo is gone, so the cover is clear for yours. It now has the photo, the Shell logo, the title and subtitle, and the four-line info block with "Group 6" on top.
+---
 
-**Where to put your logo:** the top-right corner works best, level with the top of the Shell logo and about the same visual weight, roughly a fifth of the slide's width. That balances the Shell logo on the left without covering the "Justice for the Niger Delta" signs in the middle of the photo.
+**Slide 9: Strategic lessons for multinationals** *(~45 sec)*
 
-Once it's pasted, I can line it up exactly if you want.
+"Our three takeaways for any company doing business in Africa:
 
-### Afraaz (2026-11-08 20:25)
+One, **clean up early**. Liability grows the longer damage is left sitting there.
 
-i just pasted 2. i like the simpler logo. pick what looks better
+Two, **own your security and oversight**. Protecting your assets and making sure your own staff follow the rules is your responsibility, not the government's.
 
-### Claude (2026-11-08 20:26)
+Three, **price in legacy and exit costs from day one**. Selling your assets doesn't end your obligations to the communities you leave behind.
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"action": "screenshot", "tabId": 144932601}
+[black bar] The bottom line: treat community harm as a live obligation, not a legal technicality. If Shell had, it probably wouldn't be in a London courtroom today."
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Successfully captured screenshot (1120x1078, jpeg) - ID: ss_8844et9pi
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+---
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Closes the Format Picture pane", "coordinate": [1093, 97], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+**Slide 10: Questions**
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (1093, 97)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_2196jio02
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+"Thank you. We'd love to hear your questions."
 
-The white-text logo reads clearly on the dark photo; the green one mostly disappears into it. I'll keep the white one, remove the green one, and line it up top-right.
+**Answers to have ready:**
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Selects the green Ivey logo", "coordinate": [700, 530], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+- *"Isn't it unfair to blame Shell for theft?"* "The court didn't blame Shell for the theft itself. It said Shell can be liable if it didn't take reasonable steps to protect its pipelines, especially if its own staff were involved."
+- *"Why sue in London and not Nigeria?"* "Shell plc is based in the UK, and Nigerian courts are slow and hard to enforce. The UK Supreme Court confirmed in 2021 that the case could go ahead there."
+- *"Didn't Shell sell the business? Why is it still liable?"* "It sold its Nigerian subsidiary to Renaissance in 2025, but the court said that doesn't erase past harm. Both are still defendants."
+- *"What happens next?"* "The full trial starts in May 2027, and it will decide whether Shell is liable and how much it owes."
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (700, 530)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_05659khdm — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+---
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Deletes the green Ivey logo", "tabId": 144932601, "text": "Delete"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Selects the white Ivey logo", "coordinate": [900, 465], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+Two delivery tips, since your professor asked for more enthusiasm: hit the numbers hard on slide 7 (14,000, 81%, 55%), and pause after "Shell lost all three arguments" before you move on.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Delete
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (900, 465)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_1104kc0c1
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 23:07)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Moves the Ivey logo right", "repeat": 80, "tabId": 144932601, "text": "Right"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Moves the Ivey logo up", "repeat": 47, "tabId": 144932601, "text": "Up"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [250, 300, 1092, 773], "scale": 0.8, "tabId": 144932601}, "name": "computer"}]}
+i ahve 2 mins and 30 seconds
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Right (repeated 80 times)
-> [computer:key] Pressed 1 key: Up (repeated 47 times)
-> [computer:left_click] Clicked at (670, 900)
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 770x433 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Claude (2026-11-11 23:07)
 
-I went with the **white-text logo** and removed the green one. On a dark photo, the green "IVEY" wordmark blends into the background and is hard to read, while the white version is made for exactly this kind of backdrop. It's also the version on Ivey's own brand standards for dark backgrounds.
+Here's the script cut to fit about 2½ minutes, roughly 340 words.
 
-It now sits in the top-right corner, level with the top of the Shell logo and with a matching margin from the edge, so the two logos frame the slide evenly.
+**Slide 6: Parent company** *(~30 sec)*
 
-The cover now covers everything the professor flagged: both logos, a group number you can read from the back of the room, the course, the school, and the semester as "Fall (2026)."
+"Shell's last argument was that Nigerian law protects Shell plc, the UK parent company, so only its Nigerian subsidiary could be sued. The court rejected it. Shell plc can still be held liable, and both the parent and its former subsidiary, now Renaissance, are going to trial.
 
-Want me to build the agenda slide next, in the same style as your slides?
+[pause] So Shell lost all three arguments. The full trial is set for May 2027."
 
-### Afraaz (2026-11-08 20:29)
+**Slide 7: Four risks** *(~45 sec)*
 
-i cropped the logo. find a better placement for ti
+"How did Shell end up here? It faced four risks.
+
+**Litigation:** Nigerian courts are slow, so about 14,000 people sued Shell in London instead.
+
+**Operational:** 81% of its 2024 spills came from theft or sabotage, and Shell still pays to clean them up.
+
+**Community:** about 50,000 people who depend on the land and water became the people suing it.
+
+**Political:** the government owns 55% of the venture and is also the regulator, and it blocked Shell's $2.4 billion exit at first.
+
+[black bar] Nigeria's weak institutions created every one of these risks, but Shell is the one paying for them."
+
+**Slide 8: Lessons and Ubuntu** *(~30 sec)*
+
+"Ubuntu means 'I am because we are': a company owes something to the community it operates in, and harm that hasn't been repaired stays a live obligation. Shell treated the spills as legal and technical problems, using time limits and blaming others. The court's reasoning ended up much closer to Ubuntu."
+
+**Slide 9: Strategic lessons** *(~35 sec)*
+
+"Three lessons for any company in Africa. One, **clean up early**, because liability grows the longer damage sits. Two, **own your security**, because protecting your assets is your job, not the government's. Three, **price in exit costs**, because selling doesn't end your obligations.
+
+[black bar] Bottom line: treat community harm as a live obligation, not a legal technicality."
+
+**Slide 10: Questions** *(~5 sec)*
+
+"Thank you, we'd love to hear your questions."
+
+Keep the Q&A answers from the last version. Question time usually doesn't count toward your 2½ minutes. If you run long when you rehearse, cut the Community risk on slide 7 first, since the 50,000 figure is already on Foster's slide.
+
+### Afraaz (2026-11-11 23:12)
+
+This is better. I want it to be more conversational. Dont give the definition of ubuntu. spend limited time on that

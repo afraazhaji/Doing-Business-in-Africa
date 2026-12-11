@@ -25,8 +25,6 @@ Main branch only: 10 messages shown, 4 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-11-05-session-7-readings-summary.parts/01-part.md) | 1-1 | 0 KB |
-| [02-part.md](2026-11-05-session-7-readings-summary.parts/02-part.md) | 2-3 | 24 KB |
-| [03-part.md](2026-11-05-session-7-readings-summary.parts/03-part.md) | 4-5 | 11 KB |
-| [04-part.md](2026-11-05-session-7-readings-summary.parts/04-part.md) | 6-6 | 30 KB |
-| [05-part.md](2026-11-05-session-7-readings-summary.parts/05-part.md) | 7-10 | 3 KB |
+| [01-part.md](2026-11-05-session-7-readings-summary.parts/01-part.md) | 1-3 | 10 KB |
+| [02-part.md](2026-11-05-session-7-readings-summary.parts/02-part.md) | 4-5 | 10 KB |
+| [03-part.md](2026-11-05-session-7-readings-summary.parts/03-part.md) | 6-10 | 8 KB |

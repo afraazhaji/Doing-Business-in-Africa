@@ -25,21 +25,10 @@ Main branch only: 50 messages shown, 0 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-11-19-professor-feedback-slide-revisions.parts/01-part.md) | 1-1 | 1 KB |
-| [02-part.md](2026-11-19-professor-feedback-slide-revisions.parts/02-part.md) | 2-2 | 47 KB |
-| [03-part.md](2026-11-19-professor-feedback-slide-revisions.parts/03-part.md) | 3-13 | 23 KB |
-| [04-part.md](2026-11-19-professor-feedback-slide-revisions.parts/04-part.md) | 14-19 | 23 KB |
-| [05-part.md](2026-11-19-professor-feedback-slide-revisions.parts/05-part.md) | 20-21 | 20 KB |
-| [06-part.md](2026-11-19-professor-feedback-slide-revisions.parts/06-part.md) | 22-31 | 22 KB |
-| [07-part.md](2026-11-19-professor-feedback-slide-revisions.parts/07-part.md) | 32-32 | 57 KB |
-| [08-part.md](2026-11-19-professor-feedback-slide-revisions.parts/08-part.md) | 33-33 | 0 KB |
-| [09-part.md](2026-11-19-professor-feedback-slide-revisions.parts/09-part.md) | 34-34 | 57 KB |
-| [10-part.md](2026-11-19-professor-feedback-slide-revisions.parts/10-part.md) | 35-35 | 0 KB |
-| [11-part.md](2026-11-19-professor-feedback-slide-revisions.parts/11-part.md) | 36-36 | 68 KB |
-| [12-part.md](2026-11-19-professor-feedback-slide-revisions.parts/12-part.md) | 37-37 | 0 KB |
-| [13-part.md](2026-11-19-professor-feedback-slide-revisions.parts/13-part.md) | 38-38 | 44 KB |
-| [14-part.md](2026-11-19-professor-feedback-slide-revisions.parts/14-part.md) | 39-41 | 19 KB |
-| [15-part.md](2026-11-19-professor-feedback-slide-revisions.parts/15-part.md) | 42-43 | 9 KB |
-| [16-part.md](2026-11-19-professor-feedback-slide-revisions.parts/16-part.md) | 44-44 | 40 KB |
-| [17-part.md](2026-11-19-professor-feedback-slide-revisions.parts/17-part.md) | 45-49 | 14 KB |
-| [18-part.md](2026-11-19-professor-feedback-slide-revisions.parts/18-part.md) | 50-50 | 69 KB |
+| [01-part.md](2026-11-19-professor-feedback-slide-revisions.parts/01-part.md) | 1-7 | 9 KB |
+| [02-part.md](2026-11-19-professor-feedback-slide-revisions.parts/02-part.md) | 8-19 | 11 KB |
+| [03-part.md](2026-11-19-professor-feedback-slide-revisions.parts/03-part.md) | 20-25 | 7 KB |
+| [04-part.md](2026-11-19-professor-feedback-slide-revisions.parts/04-part.md) | 26-31 | 8 KB |
+| [05-part.md](2026-11-19-professor-feedback-slide-revisions.parts/05-part.md) | 32-37 | 8 KB |
+| [06-part.md](2026-11-19-professor-feedback-slide-revisions.parts/06-part.md) | 38-49 | 10 KB |
+| [07-part.md](2026-11-19-professor-feedback-slide-revisions.parts/07-part.md) | 50-50 | 2 KB |

@@ -2,177 +2,148 @@
 
 Parent: [2026-11-05-risks-of-doing-business-in-africa.md](../2026-11-05-risks-of-doing-business-in-africa.md)
 
-### Claude (2026-11-08 20:11)
+### Claude (2026-11-11 01:09)
 
-> [tool: Bash] Ran a command {"command": "cd /tmp && node -e \"\nconst pi=require('react-icons/pi');\n['PiScalesBold','PiGavelBold','PiPipeBold','PiUsersThreeBold','PiBankBold','PiShieldWarningBold','PiWarningDiamondBold','PiWarningBold'].forEach(n=>console.log(n,!!pi[n]));\n\"", "description": "Check Phosphor icon names for the risks slide"}
+I'll rebuild both slides in the deck's style, keeping Daniel's content. Then I'll swap them in the same way as the ruling slides. First I'm checking a proper source for the Ubuntu definition.
 
-> [tool result: Bash]
-> PiScalesBold true
-> PiGavelBold true
-> PiPipeBold true
-> PiUsersThreeBold true
-> PiBankBold true
-> PiShieldWarningBold true
-> PiWarningDiamondBold true
-> PiWarningBold true
-> Shell cwd was reset to /home/claude
+Rebuilt slides are in **Shell_Lessons_Slides.pptx**. Can you upload it to your OneDrive like last time and tell me when it's there? I'll paste the two slides in place of Daniel's and delete the upload afterwards. In the meantime I'm adding the Ubuntu source (Mangaliso, 2001) to the references slide.
 
-> [tool: Write] Created a file {"content": "const path = require(\"path\");\nconst pptxgen = require(\"pptxgenjs\");\nconst React = require(\"react\");\nconst ReactDOMServer = require(\"react-dom/server\");\nconst sharp = require(\"sharp\");\nconst pi = require(\"react-icons/pi\");\nconst { applyTheme } = require(process.env.SKILL_DIR + \"/scripts/apply_theme.js\");\n\nconst OUT = path.join(__dirname, \"Shell_Risks_Slide.pptx\");\n\nconst HEX = {\n  ink: \"231F20\", paper: \"FBFAF8\", white: \"FFFFFF\", slate: \"55504C\",\n  red: \"B3121A\", card: \"EEEAE4\", tile: \"F6E4E2\", mist: \"B8B0A8\",\n  fog: \"D6D0C9\", grey: \"7
+Now adding the same citation to the report Google Doc.
 
-[truncated: 7166 more characters omitted]
+I've rebuilt Daniel's slides 8 and 9 to match the rest of the deck. They're in **Shell_Lessons_Slides.pptx**, but they aren't in the team deck yet. **Next step:** upload that file to your OneDrive like last time and tell me when it's there. I'll then paste the two slides in place of Daniel's originals and delete the uploaded file.
 
-> [tool result: Write]
-> File created successfully at: /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/build_risks.js (file state is current in your context — no need to Read it back)
+What changed on his slides:
 
-> [tool: Bash] Ran a command {"command": "S=/root/.claude/skills/synced/2fc563ca-eecb-4d1c-9b34-557b50a91d52_b2b5e710-7020-4d56-aeb8-a34e6a92d974/pptx; D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && SKILL_DIR=$S node build_risks.js && python $S/scripts/office/validate.py Shell_Risks_Slide.pptx && python $S/scripts/office/soffice.py --headless --convert-to pdf Shell_Risks_Slide.pptx >/dev/null 2>&1; rm -f risk-*.jpg; pdftoppm -jpeg -r 100 Shell_Risks_Slide.pdf risk; ls -1 \"$PWD\"/risk-*.jpg", "description": "Build the risks slide, validate and render"}
+- **Look:** They now use Cambria and Calibri, the deck's red, the blush icon tile, and the grey and charcoal cards. The small red line above each title is in all caps, and each slide ends with a one-sentence takeaway bar with a yellow icon. The bright orange card and the dashed boxes are gone, and everything sits on the same margins as the other slides.
+- **Wording:** I kept Daniel's content. "Liability compounds exponentially" now reads "Liability grows the longer environmental damage remains unaddressed", which matches the report.
+- **Takeaway bars:** Slide 8 says "Ubuntu vs. technical compliance: the court's reasoning moved closer to Ubuntu." Slide 9 says "Treat community harm as a live obligation, not a legal technicality."
 
-> [tool result: Bash]
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg
-> Shell cwd was reset to /home/claude
+I also gave the Ubuntu definition a source: Mangaliso (2001), a well-known management article on Ubuntu. I checked its DOI.
 
-> [tool: Read] Read a file {"file_path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg"}
+- **Deck:** Mangaliso and the Okpabi case, which slide 9 cites, are now on the references slide in alphabetical order.
+- **Report Google Doc:** I added "(Mangaliso, 2001)" after the Ubuntu definition and put the full reference in the list. The summary still fits on one page.
 
-> [tool result: Read]
+If your professor assigned a specific Ubuntu reading, cite that instead.
 
-A few things to fix: the driver and impact lines collide, "Operational risk" wraps, and the cards are too short. Giving the cards more height and tightening the labels.
+The references slide is still missing three sources that other slides cite: Doughty Street Chambers and UNEP on Foster's slide, and Mondal on Ethan's slide. The note on that slide asks teammates to add their own sources, so I left those for them.
 
-> [tool: Bash] Ran a command {"command": "D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && python3 - <<'EOF'\nimport re\np='build_risks.js'; s=open(p).read()\nrep=[\n('const CARD_Y = 1.944, CARD_H = 3.82;','const CARD_Y = 1.944, CARD_H = 4.0;'),\n('const PAD = 0.26;','const PAD = 0.22;'),\n('const BAR_Y = 5.98, BAR_H = 0.6;','const BAR_Y = 6.12, BAR_H = 0.58;'),\n('name: \"Litigation risk\"','name: \"Litigation\"'),\n('name: \"Operational risk\"','name: \"Operational\"'),\n('name: \"Community risk\"','name: \"Community\"'),\n('name: \"Political risk\"','name: \"Political\"'),\n('
+Sources:
+- [Mangaliso CV, UMass Isenberg (lists the 2001 article)](https://www.isenberg.umass.edu/sites/default/files/2026-02/Mangaliso_CV_Feb_2026.docx)
 
-[truncated: 1553 more characters omitted]
+> [tools used: WebSearch, Bash x5, Write, Read x3, SendUserFile, mcp__claude-in-chrome__browser_batch x18]
 
-> [tool result: Bash]
-> Traceback (most recent call last):
->   File "<stdin>", line 21, in <module>
-> AssertionError: driver: "The state is both regulator and Shell\u2019s largest partner"
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg
-> Shell cwd was reset to /home/claude
+### Afraaz (2026-11-11 01:10)
 
-> [tool: Grep] Searched files {"output_mode": "content", "path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/build_risks.js", "pattern": "largest partner"}
+i did what you asked in on drive
 
-> [tool result: Grep]
-> 65:    driver: "The state is both regulator and Shell’s largest partner",
+### Claude (2026-11-11 01:12)
 
-> [tool: Bash] Ran a command {"command": "D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && python3 - <<'EOF'\np='build_risks.js'; s=open(p).read()\nrep=[\n('const CARD_Y = 1.944, CARD_H = 3.82;','const CARD_Y = 1.944, CARD_H = 4.0;'),\n('const PAD = 0.26;','const PAD = 0.22;'),\n('const BAR_Y = 5.98, BAR_H = 0.6;','const BAR_Y = 6.12, BAR_H = 0.58;'),\n('name: \"Litigation risk\"','name: \"Litigation\"'),\n('name: \"Operational risk\"','name: \"Operational\"'),\n('name: \"Community risk\"','name: \"Community\"'),\n('name: \"Political risk\"','name: \"Political\"'),\n('statLabel: 
+Two copies opened; I'll close one and copy the slides from the other.
 
-[truncated: 1525 more characters omitted]
+Took on the team theme as expected; switching to source formatting.
 
-> [tool result: Bash]
-> ok
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg
-> Shell cwd was reset to /home/claude
+Now checking Daniel's originals for speaker notes before removing them.
 
-> [tool: Read] Read a file {"file_path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg"}
+Neither has notes. Removing Daniel's originals now.
 
-> [tool result: Read]
+Both slides are in. Cleaning up the uploaded file.
 
-Nearly there. The litigation driver runs to three lines and crowds the impact line, so I'm shortening it.
+The team deck now has the restyled slides as slides 8 and 9, and Daniel's originals are deleted. The deck is still 11 slides: cover, agenda, Foster's context slide, your 3 ruling slides, Ethan's risks slide, the 2 lessons slides, Questions, and References. Daniel's originals had no speaker notes, so nothing was lost. I moved your OneDrive upload to the recycle bin.
 
-> [tool: Bash] Ran a command {"command": "D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && python3 - <<'EOF'\np='build_risks.js'; s=open(p).read()\na='driver: \"Weak local courts push claimants to sue abroad\"'; b='driver: \"Weak local courts push claimants abroad\"'\nassert a in s; s=s.replace(a,b); open(p,'w').write(s); print('ok')\nEOF\nS=/root/.claude/skills/synced/2fc563ca-eecb-4d1c-9b34-557b50a91d52_b2b5e710-7020-4d56-aeb8-a34e6a92d974/pptx; SKILL_DIR=$S node build_risks.js && python $S/scripts/office/validate.py Shell_Risks_Slide.pptx && python $S/scripts/office/soffice.py
+Let Daniel know his slides were restyled before he opens the deck. The content is his apart from two changes: "exponentially" now reads "grows the longer…", and the Ubuntu definition is now cited to Mangaliso (2001).
 
-[truncated: 228 more characters omitted]
+One slide still doesn't match: Ethan's risks slide (slide 7) is in the old yellow team style. I already have a version of it in the deck's style if you want to swap it in the same way.
 
-> [tool result: Bash]
-> ok
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg
-> Shell cwd was reset to /home/claude
+> [tools used: mcp__claude-in-chrome__browser_batch x15, ToolSearch, mcp__claude-in-chrome__tabs_close_mcp x3, mcp__claude-in-chrome__computer x3]
 
-> [tool: Read] Read a file {"file_path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg"}
+### Afraaz (2026-11-11 01:28)
 
-> [tool result: Read]
+is all the references in apa the way he likes?
 
-> [tool: SendUserFile] Shared files {"caption": "Slide 6 (business risks) redesigned in your style", "display": "attach", "files": ["/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx"], "status": "normal"}
+### Claude (2026-11-11 01:29)
 
-> [tool result: SendUserFile]
-> 1 file delivered to user.
->   /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx → file_uuid: 466ed620-353f-4b8f-9972-5a6f7198a9a1
-> Each file shows as a card whose position relative to your text depends on the app the user is reading in, so refer to a file by its name, never as above or below.
+Mostly yes. Your professor's two rules are author first and year only, with no month or day. Every reference in the deck and in the report now follows both. The references slide does still fall short of full APA style in a few ways:
 
-Slide 6 is redesigned in Shell_Risks_Slide.pptx, as a separate local file. The shared deck isn't touched.
+**Deck references (slide 11)**
+- **Two sources are missing.** Foster's slide 3 cites Doughty Street Chambers (2026) and UNEP (2011), but neither is on the references slide.
+- **Italics are missing.** Newspaper names (*The Guardian*) and the titles of standalone pages and reports (the Leigh Day press release, SBM, both Shell plc pages) should be italic, along with the journal name and volume in Mangaliso. Right now everything is plain text.
+- **There's no hanging indent**, so the entries run together.
+- **The Leigh Day entry is incomplete.** Its link goes only to leighday.co.uk rather than the actual press release. The title is also slightly off: it should read "…Shell plc and *its* former Nigerian subsidiary…".
 
-**How it matches your slides:**
-- **The same header:** a blush icon tile (a shield with a warning mark), a red eyebrow and a large serif title.
-- **Four warm-grey cards,** one per risk. Each has a red icon in a blush circle, a big red serif number, a bold one-line explanation of the number, then "Driver" and "Impact" lines.
-- **The same charcoal takeaway bar** at the bottom, carrying Ethan's line: "Nigeria's weak institutions created each risk, but Shell carries the cost."
-- **Same fonts and colours,** so it sits right after your three slides without a jump.
+**Report:** this one is in good shape. Two small things:
+- The UNEP entry repeats the author as the publisher, which APA says to drop, and it has no link.
+- The Nigeria CommunicationsWeek title should be italic.
 
-**Content changes to fit bigger text:** I kept all of Ethan's figures and points but tightened some wording. For example, "Litigation risk" became just "Litigation," since the title already says "risks." One driver became "Weak local courts push claimants abroad." The smallest text on the slide is now 14pt; his slide had about 9–10pt.
+Someone has already swapped the redesigned risks slide in as slide 7, so the whole deck now matches. Its sources line is fine.
 
-I didn't re-check Ethan's numbers (the ~14,000 claimants, 81% and 55%), so it's worth confirming those with him before it goes into the shared deck.
+Should I fix the references slide and the two report items? I'd copy the full, formatted list from the report onto slide 11, so the deck and report use identical references.
 
-### Afraaz (2026-11-08 20:12)
+> [tools used: mcp__claude-in-chrome__browser_batch x2]
 
-theres no yellow anywhere on these. is that okay
+### Afraaz (2026-11-11 22:32)
 
-### Claude (2026-11-08 20:12)
+Take me through the report. Tell me everything I need to know about this.
 
-Yes, it's fine. Using one brand colour well looks more polished than squeezing in both. The red is clearly Shell's, and the Shell logo in the top corner of the team slides already carries the yellow, so the brand still comes through.
+### Claude (2026-11-11 22:32)
 
-There's one inconsistency to sort out, though: your Slide 5 still has a small **yellow check icon on its charcoal bar**, while this slide's bar icon is blush. They should match. Two options:
+Sure, here's the whole thing.
 
-- **Add a little yellow here:** make the warning icon on this slide's charcoal bar Shell yellow, to match Slide 5. Yellow on charcoal is one of the few places it looks sharp rather than cheap, and it gives a small nod to the logo.
-- **Drop yellow everywhere:** switch Slide 5's check icon to blush, so the four slides are red and neutrals only.
+**What it is.** Three pages in Times New Roman 12pt, 1-inch margins, single spaced. Page one is the cover, page two is the one-page summary, page three is the references.
 
-I'd go with the first. It's a tiny touch and it doesn't bring back the fast-food look, because the yellow never sits next to the red. Want me to do that?
+**The cover** has Ivey and the course, Doing Business in Africa 4668, Fall 2026, the title "Shell in Nigeria: Corporate Accountability and the Risks of Doing Business in Africa", the topic of the day, the article, Group 6 with all four names and emails, and the presentation date, November 12.
 
-### Afraaz (2026-11-08 20:12)
+**The summary** has four sections that match the agenda exactly.
 
-i like that little yellow accent
+1. **Context and Timeline.** About 50,000 people in Bille and Ogale, the UN finding of benzene at roughly 900 times the safe limit, the 2015 lawsuit, losses in 2017 and 2018, the Supreme Court win in 2021, the June 2025 ruling, and the trial in May 2027.
+2. **The Ruling.** Shell lost all three defences: time limits, oil theft, and the parent company. It also notes Shell's position that third parties cause most spills.
+3. **Business Risks.** Ethan's four risks with his numbers: 14,000 claimants, 81% of spills from theft, 50,000 people affected, and the 55% state stake. It ends on "weak institutions create the risk, but Shell carries the cost."
+4. **Lessons.** Ubuntu, cited to Mangaliso, then three lessons: clean up early, own your security, and price in exit costs.
 
-### Claude (2026-11-08 20:13)
+It's all full paragraphs with no bullets, which your professor asked for.
 
-> [tool: Bash] Ran a command {"command": "D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && python3 - <<'EOF'\np='build_risks.js'; s=open(p).read()\na='const barIcon = await icon(pi.PiWarningBold, HEX.tile);'; b='const barIcon = await icon(pi.PiWarningBold, \"FBCE07\");'\nassert a in s; s=s.replace(a,b); open(p,'w').write(s); print('ok')\nEOF\nS=/root/.claude/skills/synced/2fc563ca-eecb-4d1c-9b34-557b50a91d52_b2b5e710-7020-4d56-aeb8-a34e6a92d974/pptx; SKILL_DIR=$S node build_risks.js && python $S/scripts/office/validate.py Shell_Risks_Slide.pptx && python $S/scripts/office/soffice
+**Before you submit:**
+- It goes on Learn by tomorrow, 24 hours before you present, and you need printed copies of the report and the article in class.
+- Check the Guardian byline on your printed article. If a journalist is named, it replaces "PA Media."
+- Confirm Daniel's email. The doc now says "exch2027", which differs from the others.
 
-[truncated: 237 more characters omitted]
+Want me to make those last two reference fixes too?
 
-> [tool result: Bash]
-> ok
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg
-> Shell cwd was reset to /home/claude
+### Afraaz (2026-11-11 22:32)
 
-> [tool: Read] Read a file {"file_path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/risk-1.jpg"}
+No, I mean, I mean, like, tell me about the context of the case. Um, the um, like, what what this is all about.
 
-> [tool result: Read]
+### Claude (2026-11-11 22:34)
 
-> [tool: SendUserFile] Shared files {"files": ["/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx"], "status": "normal", "caption": "Risks slide with the yellow accent on the takeaway bar", "display": "attach"}
+Got it, here's the story behind it.
 
-> [tool result: SendUserFile]
-> 1 file delivered to user.
->   /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Risks_Slide.pptx → file_uuid: 9aed0a48-8dbe-4d42-9eff-53b80401ce91
-> Each file shows as a card whose position relative to your text depends on the app the user is reading in, so refer to a file by its name, never as above or below.
+Bille and Ogale are two fishing and farming communities in the Niger Delta, in southern Nigeria, with about 50,000 people between them. Shell ran oil pipelines through that area for decades, and over the years those pipelines leaked. The oil got into their drinking water, their farmland and their fishing creeks. In Ogale, a 2011 UN study found benzene in the drinking water at around 900 times the safe limit. So people lost their livelihoods and their health was at risk.
 
-I updated Shell_Risks_Slide.pptx: the warning icon on the charcoal takeaway bar is now Shell yellow. That matches the yellow check on your Slide 5, so every slide with a charcoal bar carries the same small yellow accent and the four slides read as one set.
+Here's the twist: they didn't sue in Nigeria. In 2015 they sued Shell in London, because that's where the parent company, Shell plc, is based, and Nigerian courts are slow and hard to enforce. Shell fought just to keep the case out of England. The lower courts sided with Shell in 2017 and 2018, but the UK Supreme Court reversed that in 2021 and said yes, there's a real case here.
 
-### Afraaz (2026-11-08 20:16)
+Then in June 2025, which is your article, the High Court rejected Shell's three main defences: that the spills were too old, that thieves caused them, and that the parent company was protected. That's your part of the presentation.
 
-what feedback did you take from wisprflow
+The full trial starts in May 2027. Meanwhile, Shell has sold its Nigerian onshore business, now called Renaissance, but both are still on the hook.
 
-### Claude (2026-11-08 20:16)
+The big point for the class: weak institutions in Nigeria created the risks, but Shell is the one paying for them.
 
-The feedback came from your 20-minute meeting with the professor on November 5 about the Ghana project. These are the points I used for the slides:
+### Afraaz (2026-11-11 22:34)
 
-**What I applied:**
-- **Fonts were too small.** This was his biggest presentation point, and he raised it twice. He said small text makes people stop following, and he couldn't even find your group number on the cover. That's why your slides use 40pt titles, 24pt key lines, 18pt body text and nothing under 12pt, compared with roughly 9–10pt on the old slides.
-- **Make the structure obvious.** He missed your agenda slide because its format made it easy to overlook. He wants the audience to see clearly "first point, second point." That's where the "Shell's defence 1 of 3" line and the three-step tracker came from.
-- **Don't overload the slides.** He said your slides weren't overloaded, so I kept each one to one comparison or one set of cards, with short lines.
+Tell me more.
 
-**Feedback that applies to the rest of the deck, which I haven't touched:**
-- **Put an agenda or plan slide right after the cover,** laid out as a clear numbered list. He said this applies to the final submissions too.
-- **Make the cover page stronger:** the Ivey and company logos, a group number big enough to read, and the semester written as "Fall (2026)" rather than a month or date.
-- **Follow APA references properly:** the author first (not the outlet name), the year only (no month or day), then the title, journal, volume, issue and pages, with a link for web sources.
-- **Bring more energy when presenting.** He called your communication clear but said there was "room for much more enthusiasm."
+### Claude (2026-11-11 22:36)
 
-The agenda slide and the cover page are probably the two most worth raising with the group, since he flagged both specifically. The APA point matters for your report too.
+Sure, let's go a layer deeper.
 
-### Afraaz (2026-11-08 20:17)
+**Shell's side.** Shell says most spills in the Delta aren't its fault. People tap into the pipelines to steal oil, or to refine it illegally in makeshift camps, and that causes leaks. Shell's own figures say theft and sabotage caused about 81% of its spills there in 2024. That's a genuine problem, and it's Shell's strongest argument.
 
-make the fix on the title slide on the team doc. should we add an agenda as well?
+**Why the court still went against Shell.** The judge said blaming thieves isn't enough. If Shell didn't do a reasonable job of protecting its pipes, it can still be liable, and the communities claim some of Shell's own staff and contractors helped with the theft. On the time-limit point, the logic is simple: if the oil is still sitting in the ground, the harm is still happening, so the clock keeps restarting.
+
+**The exit problem.** Shell wanted out of Nigeria's onshore business. The government is both its regulator and its biggest partner, with the state oil company owning 55% of the joint venture. The regulator initially blocked the sale in 2024. It eventually went through, but the lawsuit didn't go away with it.
+
+**A newer twist.** In September 2026, the court said the Bille community can argue Shell is responsible for all the pollution in their area, not just spill by spill. It also allowed a claim that Shell witnesses gave misleading evidence earlier on.
+
+**Where Ubuntu comes in.** Ubuntu is a Southern African idea, "I am because we are." A company is part of the community, not just a contractor with legal duties. Shell treated this as a legal fight about deadlines and blame. The communities see it as a broken relationship that was never repaired, and the court's reasoning drifted toward their view.
+
+### Afraaz (2026-11-11 22:36)
+
+Two things. What is the Nigerian Delta? And um, if what is this deal in or the sale in 2024 about?

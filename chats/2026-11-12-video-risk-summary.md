@@ -25,7 +25,8 @@ Main branch only: 22 messages shown, 0 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-11-12-video-risk-summary.parts/01-part.md) | 1-5 | 24 KB |
-| [02-part.md](2026-11-12-video-risk-summary.parts/02-part.md) | 6-9 | 13 KB |
-| [03-part.md](2026-11-12-video-risk-summary.parts/03-part.md) | 10-13 | 22 KB |
-| [04-part.md](2026-11-12-video-risk-summary.parts/04-part.md) | 14-22 | 20 KB |
+| [01-part.md](2026-11-12-video-risk-summary.parts/01-part.md) | 1-9 | 10 KB |
+| [02-part.md](2026-11-12-video-risk-summary.parts/02-part.md) | 10-13 | 8 KB |
+| [03-part.md](2026-11-12-video-risk-summary.parts/03-part.md) | 14-15 | 7 KB |
+| [04-part.md](2026-11-12-video-risk-summary.parts/04-part.md) | 16-21 | 9 KB |
+| [05-part.md](2026-11-12-video-risk-summary.parts/05-part.md) | 22-22 | 3 KB |

@@ -25,5 +25,6 @@ Main branch only: 14 messages shown, 0 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-10-01-reading-comprehension-guide.parts/01-part.md) | 1-9 | 23 KB |
-| [02-part.md](2026-10-01-reading-comprehension-guide.parts/02-part.md) | 10-14 | 7 KB |
+| [01-part.md](2026-10-01-reading-comprehension-guide.parts/01-part.md) | 1-3 | 10 KB |
+| [02-part.md](2026-10-01-reading-comprehension-guide.parts/02-part.md) | 4-7 | 11 KB |
+| [03-part.md](2026-10-01-reading-comprehension-guide.parts/03-part.md) | 8-14 | 9 KB |

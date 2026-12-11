@@ -2,331 +2,196 @@
 
 Parent: [2026-11-05-risks-of-doing-business-in-africa.md](../2026-11-05-risks-of-doing-business-in-africa.md)
 
-### Claude (2026-11-08 20:30)
+### Claude (2026-11-11 23:12)
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"tabId": 144932601, "action": "screenshot"}
+Here's a more conversational version that keeps Ubuntu to a couple of lines. It still runs about 2½ minutes.
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Successfully captured screenshot (1120x1078, jpeg) - ID: ss_42146geiv
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Slide 6: Parent company** *(~30 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"name": "computer", "input": {"tabId": 144932601, "action": "left_click", "coordinate": [1020, 728], "action_summary": "Selects the cropped Ivey logo"}}, {"name": "computer", "input": {"tabId": 144932601, "action": "wait", "duration": 1}}, {"name": "computer", "input": {"scale": 0.8, "tabId": 144932601, "action": "zoom", "region": [900, 650, 1100, 780]}}]}
+"Shell's last move was basically 'don't look at us.' It argued that under Nigerian law, the UK parent company can't be sued, only the Nigerian subsidiary can. The court didn't buy it. Shell plc can still be on the hook, and both the parent and its old subsidiary, now called Renaissance, are going to trial.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (1020, 728)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (900,650) to (1100,780) - 183x119 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+[pause] So that's zero for three for Shell. The full trial kicks off in May 2027."
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"name": "computer", "input": {"tabId": 144932601, "action": "left_click_drag", "coordinate": [917, 692], "action_summary": "Enlarges the Ivey logo from its top-left corner", "start_coordinate": [955, 707]}}, {"name": "computer", "input": {"tabId": 144932601, "action": "wait", "duration": 1}}, {"name": "computer", "input": {"scale": 0.8, "tabId": 144932601, "action": "zoom", "region": [880, 640, 1092, 780]}}]}
+**Slide 7: Four risks** *(~50 sec)*
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click_drag] Dragged from (955, 707) to (917, 692)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (880,640) to (1092,780) - 194x128 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+"So how does a company like Shell end up here? There were really four risks.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"name": "computer", "input": {"text": "Left", "tabId": 144932601, "action": "key", "repeat": 19, "action_summary": "Moves the logo in to match the left margin"}}, {"name": "computer", "input": {"text": "Up", "tabId": 144932601, "action": "key", "repeat": 12, "action_summary": "Aligns the logo bottom with the last text line"}}, {"name": "computer", "input": {"tabId": 144932601, "action": "left_click", "coordinate": [670, 900], "action_summary": "Clicks empty canvas to deselect"}}, {"name": "computer", "input": {"tabId": 144932601, "action": "wait", "duration": 1}}, {"name": "compu
+First, legal. Nigerian courts are slow, so the communities just went to London instead, and now around 14,000 people are suing.
 
-[truncated: 103 more characters omitted]
+Second, operations. 81% of Shell's spills last year (2024) came from people stealing oil or damaging pipelines, and Shell still pays to clean that up.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Left (repeated 19 times)
-> [computer:key] Pressed 1 key: Up (repeated 12 times)
-> [computer:left_click] Clicked at (670, 900)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 770x433 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Third, the community. About 50,000 people here live off the land and water. When that gets polluted, your neighbours turn into the people suing you.
 
-I kept your cropped logo in the bottom-right corner, since that's where you put it, but tidied it up:
+And fourth, politics. The government owns 55% of the business and it's also the regulator. So when Shell tried to sell and leave, the government blocked the sale at first.
 
-- **Slightly larger,** so "Business School" under the wordmark is readable from the back of the room.
-- **Its right margin now matches the left margin** of the title text, so the slide is framed evenly on both sides.
-- **Its bottom lines up with your last text line** ("Doing Business in Africa (4668) · Fall (2026) · November 12, 2026"), so the logo and the info block sit on the same baseline.
+[black bar] Here's the thing: Nigeria's weak institutions created all of these risks, but Shell's the one paying for them."
 
-This placement works well: the Shell logo anchors the top-left, the Ivey logo anchors the bottom-right, and they balance diagonally without covering any of the protest signs in the photo.
+**Slide 8: Lessons and Ubuntu** *(~20 sec)*
 
-### Afraaz (2026-11-08 20:31)
+"Shell treated this as a legal and technical problem: run out the clock, blame the thieves. The communities saw it as a relationship that was never fixed. That's the Ubuntu view, and honestly, the court ended up a lot closer to it than to Shell's."
 
-for typograhy, fix it up on the title page
+**Slide 9: Strategic lessons** *(~40 sec)*
 
-### Claude (2026-11-08 20:34)
+"So what should companies actually take from this? Three things.
 
-I'll bring the cover's type in line with your slides: Cambria for the title and Calibri for everything else, with a clearer size hierarchy. Checking how the text boxes are set up first.
+One, clean up early. The longer you wait, the bigger the bill.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the cover title", "coordinate": [410, 561], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects all title text", "tabId": 144932601, "text": "cmd+a"}, "name": "computer"}, {"input": {"action": "zoom", "region": [250, 75, 600, 105], "scale": 0.6, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Places cursor in the Group 6 line", "coordinate": [350, 663], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wai
+Two, own your security. You can't blame thieves if you didn't really try to stop them.
 
-[truncated: 138 more characters omitted]
+Three, plan for your exit from day one, because selling the business doesn't mean you get to walk away from the damage.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (410, 561)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,75) to (600,105) - 240x20 pixels
->
-> [computer:left_click] Clicked at (350, 663)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_00259d34t
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+[black bar] If you treat harm to the community as a legal technicality, it'll come back to bite you. Just ask Shell."
 
-The cover mixes three fonts (Garamond, Arial Bold, Arial Italic) at sizes that don't step down cleanly. Fixing the title first.
+**Slide 10: Questions** *(~5 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the cover title", "coordinate": [410, 561], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects all title text", "tabId": 144932601, "text": "cmd+a"}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the font name field", "coordinate": [300, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets the title font to Cambria", "tabId": 144932601, "text": "Cambria"}, "name": "computer"}, {"in
+"That's our story. Happy to take any questions."
 
-[truncated: 832 more characters omitted]
+Read it out loud once with a timer. If you're over, the Community risk on slide 7 is still the easiest cut.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (410, 561)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:triple_click] Triple-clicked at (300, 90)
-> [computer:type] Typed "Cambria"
-> [computer:key] Pressed 1 key: Return
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "40"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,75) to (600,105) - 240x20 pixels
->
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_493182svh — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 23:13)
 
-Title is now Cambria Bold 40, but it's crowding the subtitle. Nudging it up.
+better. i want it still professional, and conversational
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Selects the title box as a shape", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Moves the title up", "repeat": 16, "tabId": 144932601, "text": "Up"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Places cursor in the subtitle", "coordinate": [500, 601], "tabId": 144932601}, "name": "computer"
+### Claude (2026-11-11 23:13)
 
-[truncated: 1177 more characters omitted]
+Here it is with the slang taken out but the flow kept. It still runs about 2½ minutes.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Escape
-> [computer:key] Pressed 1 key: Up (repeated 16 times)
-> [computer:left_click] Clicked at (670, 900)
-> [computer:left_click] Clicked at (500, 601)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:triple_click] Triple-clicked at (300, 90)
-> [computer:type] Typed "Calibri"
-> [computer:key] Pressed 1 key: Return
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "20"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,75) to (600,105) - 240x20 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Slide 6: Parent company** *(~30 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Removes bold from the subtitle", "coordinate": [495, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "tabId": 144932601}, "name": "computer"}]}
+"Shell's final argument was that Nigerian law protects the UK parent company, so only its Nigerian subsidiary could be sued. The court rejected that. Shell plc can still be held liable, and both the parent and its former subsidiary, now called Renaissance, are going to trial.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (495, 90)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (670, 900)
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_7836n04tu
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+[pause] So Shell lost all three arguments, and the full trial begins in May 2027."
 
-Title and subtitle done. Now the info block: switching it to Calibri and setting the sizes.
+**Slide 7: Four risks** *(~50 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Places cursor in the info block", "coordinate": [500, 682], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects all info block text", "tabId": 144932601, "text": "cmd+a"}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the font name field", "coordinate": [300, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets the info block font to Calibri", "tabId": 144932601, "text": "Calibri"}, "name": "compute
+"So how does a company like Shell end up here? We see four risks.
 
-[truncated: 449 more characters omitted]
+The first is legal. Nigerian courts are slow, so the communities took their case to London, where around 14,000 people are now suing.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (500, 682)
-> [computer:key] Pressed 1 key: cmd+a
-> [computer:triple_click] Triple-clicked at (300, 90)
-> [computer:type] Typed "Calibri"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (670, 900)
-> [computer:screenshot] Successfully captured screenshot (1120x1078, jpeg) - ID: ss_02550tgrd
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+The second is operational. In 2024, 81% of Shell's spills came from oil theft or sabotage, yet Shell still pays to clean them up.
 
-Everything's Calibri now. Last step: setting the hierarchy within that block, with "Group 6" in the Shell yellow accent and the course line lighter and smaller.
+The third is the community. About 50,000 people here depend on the land and water, and once that was polluted, they became the people suing Shell.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the Group 6 line", "coordinate": [335, 660], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the font size field", "coordinate": [385, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets Group 6 size to 22", "tabId": 144932601, "text": "22"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies size", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "left_clic
+The fourth is political. The government owns 55% of the business and is also the regulator, so when Shell tried to sell and leave, the regulator initially blocked the sale.
 
-[truncated: 296 more characters omitted]
+[black bar] The common thread is that Nigeria's weak institutions created these risks, but Shell is the one paying for them."
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (335, 660)
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "22"
-> [computer:key] Pressed 1 key: Return
-> [computer:left_click] Clicked at (543, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_2405oyjcn — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Slide 8: Lessons and Ubuntu** *(~20 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens More Colors", "coordinate": [597, 417], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+"Shell approached this as a legal and technical problem, relying on time limits and blaming third parties. The communities saw it as harm that was never repaired. That's the Ubuntu view, and the court's reasoning ended up much closer to it than to Shell's."
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (597, 417)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_41305iqbf — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Slide 9: Strategic lessons** *(~40 sec)*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the hex colour field", "coordinate": [450, 686], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Enters Shell yellow hex fbce07", "tabId": 144932601, "text": "fbce07"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Confirms the hex value", "tabId": 144932601, "text": "Tab"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Applies the yellow to Group 6", "coordinate": [597, 736], "tabId": 144932601}, "name": "computer"}, {"input"
+"So what should multinationals take from this? We have three lessons.
 
-[truncated: 943 more characters omitted]
+First, clean up early, because liability only grows the longer the damage remains.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (450, 686)
-> [computer:type] Typed "fbce07"
-> [computer:key] Pressed 1 key: Tab
-> [computer:left_click] Clicked at (597, 736)
-> [computer:wait] Waited for 1 second
-> [computer:triple_click] Triple-clicked at (450, 721)
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "14"
-> [computer:key] Pressed 1 key: Return
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,75) to (600,105) - 240x20 pixels
->
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_5774nk04a — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Second, own your security and oversight, because protecting your assets is your responsibility, not the government's.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the font colour menu", "coordinate": [543, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens More Colors", "coordinate": [597, 417], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+Third, plan for exit costs from day one, because selling the business doesn't end your obligations to the community.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (543, 90)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (597, 417)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_64688m5f5 — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+[black bar] Ultimately, harm to a community is a live obligation, not a legal technicality, and Shell is now learning that in court."
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the hex colour field", "coordinate": [450, 686], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Enters light warm grey hex d6d0c9", "tabId": 144932601, "text": "d6d0c9"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Confirms the hex value", "tabId": 144932601, "text": "Tab"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Applies the grey to the course line", "coordinate": [597, 736], "tabId": 144932601}, "name": "computer"},
+**Slide 10: Questions** *(~5 sec)*
 
-[truncated: 352 more characters omitted]
+"Thank you. We're happy to take any questions."
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (450, 686)
-> [computer:type] Typed "d6d0c9"
-> [computer:key] Pressed 1 key: Tab
-> [computer:left_click] Clicked at (597, 736)
-> [computer:wait] Waited for 1 second
-> [computer:triple_click] Triple-clicked at (400, 684)
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,75) to (600,105) - 240x20 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-11 23:19)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the font size field", "coordinate": [385, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Sets the names line size to 16", "tabId": 144932601, "text": "16"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Applies size", "tabId": 144932601, "text": "Return"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Removes italics from the names line", "tabId": 144932601, "text": "cmd+i"}, "name": "computer"}, {"input": {"action": "wait", "d
+i dont like the following: "The communities saw it as harm that was never repaired. That’s the Ubuntu view, and the court’s reasoning ended up much closer to it than to Shell’s." doesnt really make sense to me. fix it
 
-[truncated: 401 more characters omitted]
+and 
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (385, 90)
-> [computer:type] Typed "16"
-> [computer:key] Pressed 1 key: Return
-> [computer:key] Pressed 1 key: cmd+i
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (670, 900)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1092,773) - 963x541 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+for slide 9, it sounds like its not targeted at multinationals, but more directed to shell. instead, twist it so its more relevant ot multinationals. for examople ,for "cealn up early", that is directly at shell. but saying something that is relevant to all mne's would be better.
 
-The cover's typography now matches your slides: two fonts and a clear five-step hierarchy.
+### Claude (2026-11-11 23:19)
 
-| Line | Before | Now |
-|---|---|---|
-| **Shell in Nigeria** | Garamond Bold, 30pt | Cambria Bold, 40pt |
-| Subtitle | Arial Bold | Calibri regular, 20pt |
-| **Group 6** | Arial Bold, white | Calibri Bold, 22pt, Shell yellow |
-| Names | Arial Italic | Calibri regular, 16pt |
-| Course · Fall (2026) · Date | Arial, white | Calibri 14pt, soft warm grey |
+Here are the new versions of slides 8 and 9. The other slides stay the same.
 
-**Why it works better:**
-- **It uses the same two fonts as Slides 3–6,** so the deck feels like one piece from the first slide.
-- **The title is now clearly the biggest thing,** and each line below steps down in size and weight. The eye reads title, then topic, then group, then details.
-- **"Group 6" in yellow** is the professor's "I couldn't find your group number" fix, and it repeats the yellow accent from your slides' charcoal bars.
-- **I took the italics off the names** because italic Calibri at that size gets thin over a busy photo. Regular reads more cleanly.
+**Slide 8: Lessons and Ubuntu** *(~20 sec)*
 
-I also nudged the title up slightly so the bigger size doesn't crowd the subtitle.
+"Shell handled the spills as a legal and technical problem, relying on time limits and blaming third parties. Ubuntu looks at it differently: a company is part of the community it operates in, so any harm it causes stays its responsibility until it's fixed. And that's essentially where the court landed. Pollution that's never cleaned up counts as ongoing harm, and Shell stays responsible even after selling."
 
-### Afraaz (2026-11-08 20:34)
+**Slide 9: Strategic lessons** *(~40 sec)*
 
-no, dont do the yellow
+"So what does this mean for any multinational operating in Africa? We see three lessons.
+
+First, deal with problems early. Where enforcement is weak, nobody forces you to fix things quickly, but the cost doesn't go away. It grows, and it can resurface years later in a courtroom back home.
+
+Second, don't rely on the host government to protect your operations. If the state can't secure your assets or police your people, that gap becomes your responsibility.
+
+Third, factor exit costs into the decision to invest, not the decision to leave. Selling a business doesn't end the obligations that come with it.
+
+[black bar] Ultimately, harm to a community is a live obligation, not a legal technicality."
+
+### Afraaz (2026-11-11 23:23)
+
+better. i like slide 8. for slide 9, say "If the state can’t secure assets or police people, that gap becomes the firm's responsibility." instead
+
+also, i dont really understand the last line. can you use simpler terms while still following the gist
+
+### Claude (2026-11-11 23:23)
+
+Here's slide 9 with both changes:
+
+**Slide 9: Strategic lessons** *(~40 sec)*
+
+"So what does this mean for any multinational operating in Africa? We see three lessons.
+
+First, deal with problems early. Where enforcement is weak, nobody forces you to fix things quickly, but the cost doesn't go away. It grows, and it can resurface years later in a courtroom back home.
+
+Second, don't rely on the host government to protect your operations. If the state can't secure assets or police people, that gap becomes the firm's responsibility.
+
+Third, factor exit costs into the decision to invest, not the decision to leave. Selling a business doesn't end the obligations that come with it.
+
+[black bar] In the end, if a company harms a community, that responsibility stays with it until the damage is fixed."
+
+### Afraaz (2026-11-11 23:24)
+
+perfect, now all together give me the full script
+
+### Claude (2026-11-11 23:24)
+
+**Slide 6: Parent company** *(~30 sec)*
+
+"Shell's final argument was that Nigerian law protects the UK parent company, so only its Nigerian subsidiary could be sued. The court rejected that. Shell plc can still be held liable, and both the parent and its former subsidiary, now called Renaissance, are going to trial.
+
+[pause] So Shell lost all three arguments, and the full trial begins in May 2027."
+
+**Slide 7: Four risks** *(~50 sec)*
+
+"So how does a company like Shell end up here? We see four risks.
+
+The first is legal. Nigerian courts are slow, so the communities took their case to London, where around 14,000 people are now suing.
+
+The second is operational. In 2024, 81% of Shell's spills came from oil theft or sabotage, yet Shell still pays to clean them up.
+
+The third is the community. About 50,000 people here depend on the land and water, and once that was polluted, they became the people suing Shell.
+
+The fourth is political. The government owns 55% of the business and is also the regulator, so when Shell tried to sell and leave, the regulator initially blocked the sale.
+
+[black bar] The common thread is that Nigeria's weak institutions created these risks, but Shell is the one paying for them."
+
+**Slide 8: Lessons and Ubuntu** *(~20 sec)*
+
+"Shell handled the spills as a legal and technical problem, relying on time limits and blaming third parties. Ubuntu looks at it differently: a company is part of the community it operates in, so any harm it causes stays its responsibility until it's fixed. And that's essentially where the court landed. Pollution that's never cleaned up counts as ongoing harm, and Shell stays responsible even after selling."
+
+**Slide 9: Strategic lessons** *(~40 sec)*
+
+"So what does this mean for any multinational operating in Africa? We see three lessons.
+
+First, deal with problems early. Where enforcement is weak, nobody forces you to fix things quickly, but the cost doesn't go away. It grows, and it can resurface years later in a courtroom back home.
+
+Second, don't rely on the host government to protect your operations. If the state can't secure assets or police people, that gap becomes the firm's responsibility.
+
+Third, factor exit costs into the decision to invest, not the decision to leave. Selling a business doesn't end the obligations that come with it.
+
+[black bar] In the end, if a company harms a community, that responsibility stays with it until the damage is fixed."
+
+**Slide 10: Questions** *(~5 sec)*
+
+"Thank you. We're happy to take any questions."
+
+### Afraaz (2026-11-12 00:43)
+
+Write it down in bullet points so I can memorize it

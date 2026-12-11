@@ -88,30 +88,9 @@ Many African business leaders are also purpose-driven. Strive Masiyiwa (Econet) 
   - Investors **overprice risk**, so capital is misallocated. Excluding Ethiopia, Kenya, and Nigeria, fragile states received only **3.23% of FDI** into sub-Saharan Africa.
 - He is honest that these places are genuinely hard (coups, Ebola, currency crashes), but he describes smart risk mitigation:
   - **Investors:** rely on local nationals who price risk more accurately, pause deployment during bad periods, and use financial innovation to hedge.
-  - **Donors:** keep a dormant local presence ready to activate, and pair fly-in teams with a permanent local lead.
-- His conclusion: challenge the purely humanitarian view that only donors can deliver food and security. Private business can deliver welfare-improving products in fragile states too.
+  - **Donors:** keep a dormant local presence ready to activate, and pair fly-in teams with a permanent local lea
 
-### 4. Eyerusalem Siba (Brookings): SMEs alone won't create the jobs Africa needs
-- SMEs have the lowest survival rates worldwide and struggle to grow, and Africa is no exception.
-- Start by **diagnosing the "scarcest resource."** Funding matters, but market knowledge and **managerial capability** may matter more than technical production skills.
-- Africa has among the world's highest rates of **necessity entrepreneurs** (people who start businesses because they have no other job options). Microcredit and basic business training often **fail to improve performance**, especially for women-owned firms.
-- SMEs have reduced poverty and given youth first jobs, but **haven't created large-scale, high-quality employment**. Most small-business programs are better understood as livelihood support than as growth engines. The root problem is weak labour market and skills policy.
-- For **women entrepreneurs**, the programs that actually work go beyond money and technical training to include soft skills, leadership and mindset, market-opportunity training, gender-lens investing, and practical supports like **childcare**.
-- Governments (through procurement and budgeting) and private companies (through inclusive business models) both have a role.
-
----
-
-## Themes that tie it all together
-
-1. **Perception vs. reality.** Almost every contributor says Africa's risk is overestimated and its opportunity underestimated. This is the central argument of the reading.
-2. **Problems are the opportunity.** Infrastructure gaps, the credit gap, and unmet consumer demand are framed as markets to serve.
-3. **Africa is not one market.** Segment by country (stability vs. growth) and especially by city.
-4. **Resilience is part of the business model.** Vertical integration, self-supplied power, government relations, and in-house training (Dangote), plus local presence and hedging (Huxley).
-5. **Finance is the biggest bottleneck, and mobile and fintech are the biggest leapfrog.** Access to finance is SMEs' top obstacle, and mobile money shows how technology can go around missing institutions.
-6. **Build the ecosystem, not just the product.** Ovamba's literacy work, Siba's focus on skills and labour policy, and Dangote's academy all point to the same lesson.
-7. **Long-term commitment and local knowledge win.**
-
-One thing to keep in mind critically: this was written around 2018 to 2019, so the projections (2025 and 2030 figures) are forecasts, and the Doing Business index it cites was discontinued by the World Bank in 2021 after data-integrity problems. The authors are also advocates for investing in Africa, so the piece leans optimistic. That's worth raising if you're discussing it in class.
+[truncated: 2890 more characters omitted]
 
 ### Afraaz (2026-09-24 04:14)
 

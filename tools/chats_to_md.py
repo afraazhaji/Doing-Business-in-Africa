@@ -11,7 +11,7 @@ SRC = "context/claude-project/_raw/claude-project-export.json"
 OUT = os.path.join(ROOT, "chats")
 META = os.path.join(ROOT, "tools", "chats_meta.json")
 UPDATED = "2026-12-11"
-ATT_MAX, FILE_LIMIT, PART_SIZE = 4000, 30 * 1024, 25 * 1024
+ATT_MAX, FILE_LIMIT, PART_SIZE, TURN_MAX = 1500, 16 * 1024, 12 * 1024, 10000
 # Hand-written notes for the Claude Code sessions (their transcripts live in context/claude-code-sessions/).
 CODE = [("2026-10-01", "2026-10-01-claude-code-group-project-first-draft", "Claude Code: group project first draft", 5,
          "Claude Code built the Oct 1 Ghana research notes, first-draft report and deck from the brief and the group outline; HANDOFF lists four brief corrections."),
@@ -59,14 +59,10 @@ def render_block(x, files):
     if t == "text":
         return x.get("text", "").strip()
     if t == "tool_use":
-        inp = json.dumps(x.get("input") or {}, ensure_ascii=False)
-        return f"> [tool: {x.get('name')}] {x.get('message') or ''} {trunc(inp, 600) if inp != '{}' else ''}".rstrip()
+        # Tool calls and their outputs are noise for study notes: keep only the tool's name.
+        return f"\x00TOOL:{x.get('name')}"
     if t == "tool_result":
-        parts = []
-        for c in x.get("content") or []:
-            parts.append(c.get("text", "") if isinstance(c, dict) else str(c))
-        body = trunc("\n".join(parts).strip(), 1500)
-        return f"> [tool result: {x.get('name')}]" + (f"\n{quote(body)}" if body else "")
+        return ""
     if t == "image":
         nm = next((f["file_name"] for f in files if f.get("file_uuid") == x.get("file_uuid")), "image")
         return f"> [image: {nm}]"
@@ -77,7 +73,15 @@ def render_msg(m):
     who = "Afraaz" if m["sender"] == "human" else "Claude"
     out = [f"### {who} ({ts(m.get('created_at'))})", ""]
     blocks = [render_block(x, m.get("files") or []) for x in m.get("content") or []]
-    text = "\n\n".join(b for b in blocks if b) or (m.get("text") or "").strip()
+    tools = [b[6:] for b in blocks if b.startswith("\x00TOOL:")]
+    blocks = [b for b in blocks if b and not b.startswith("\x00TOOL:")]
+    if tools:
+        counts = {}
+        for n in tools:
+            counts[n] = counts.get(n, 0) + 1
+        blocks.append("> [tools used: " + ", ".join(f"{n} x{k}" if k > 1 else n for n, k in counts.items()) + "]")
+    text = "\n\n".join(blocks) or (m.get("text") or "").strip()
+    text = trunc(text, TURN_MAX)
     if text:
         out += [text, ""]
     for a in m.get("attachments") or []:

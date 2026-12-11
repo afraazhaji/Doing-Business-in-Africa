@@ -2,321 +2,171 @@
 
 Parent: [2026-11-05-risks-of-doing-business-in-africa.md](../2026-11-05-risks-of-doing-business-in-africa.md)
 
-### Claude (2026-11-08 20:07)
+### Claude (2026-11-10 23:01)
 
-I'll swap the pale yellow tile for a soft blush tint of the Shell red, so the icon tile reads as part of the same red family. Previewing it first.
+I'll read the updated team deck first, then revise the report to match it.
 
-> [tool: Bash] Ran a command {"command": "S=/root/.claude/skills/synced/2fc563ca-eecb-4d1c-9b34-557b50a91d52_b2b5e710-7020-4d56-aeb8-a34e6a92d974/pptx; D=/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx; cd $D && sed -i 's/tile: \"FDF0C4\"/tile: \"F6E4E2\"/' build.js && grep -o 'tile: \"[A-F0-9]*\"' build.js && SKILL_DIR=$S node build.js && python $S/scripts/office/validate.py Shell_Ruling_Slides.pptx && python $S/scripts/office/soffice.py --headless --convert-to pdf Shell_Ruling_Slides.pptx >/dev/null 2>&1; rm -f slide-*.jpg; pdftoppm -jpeg -r 100 -f 1 -l 1 Shell_Ruling_Slides.pdf slide; ls
+No outline view here, so I'll page through each slide and read it.
 
-[truncated: 96 more characters omitted]
+I've read all 10 slides. Checking the speaker notes on the context and lessons slides, since the lessons slide itself is still empty.
 
-> [tool result: Bash]
-> tile: "F6E4E2"
-> wrote /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/Shell_Ruling_Slides.pptx
-> All validations PASSED!
-> /tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/slide-1.jpg
-> Shell cwd was reset to /home/claude
-> [This command modified 1 file you've previously read: ../../tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/build.js. Call Read before editing.]
+Daniel is editing the lessons slide right now (his marker is on it), so that section isn't final yet. Checking Foster's notes on the context slide.
 
-> [tool: Read] Read a file {"file_path": "/tmp/claude-0/-home-claude/e853632e-ac94-5917-b599-b62500acdbbb/scratchpad/pptx/slide-1.jpg"}
+The summary fits on one page exactly, but the page break after it spills a blank page. Fixing that and adding a little breathing room so it doesn't tip over in Word.
 
-> [tool result: Read]
+I've updated Group6_Small_Business_Story_Report.docx to match the current deck. It's still three pages, and the summary still fits on one page with a little room to spare.
 
-Looks better. Now applying the same colour to the icon tiles in the shared deck.
+**What changed:**
+- **The section headings now match the agenda:** Context and Timeline, The Ruling, Business Risks, Lessons.
+- **Context and Timeline follows Foster's slide:** fishing and farming communities in Rivers State, the UN finding of benzene about 900 times the WHO limit in Ogale's water, then the same timeline as his slide (2015, 2017–18, 2021, the June 20, 2025 ruling, and the liability trial in May 2027).
+- **The Ruling matches your three slides,** including that Shell plc and Renaissance both go to trial.
+- **Business Risks now uses Ethan's numbers and wording:** about 14,000 claimants, 81% of 2024 spills from theft or sabotage, about 50,000 people, NNPC's 55% stake, the $2.4 billion exit blocked in October 2024, and his closing line.
+- **The references grew from 3 to 11,** pulling in Foster's and Ethan's sources, all in APA with year only.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens slide 3 in the shared deck", "coordinate": [105, 380], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Selects the icon tile on slide 3", "coordinate": [324, 374], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+**Things to sort out before tomorrow's upload:**
+1. **The trial date on my Slide 6 is wrong.** The banner says "March 2027," but a September 2026 court update moved the start to 4 May 2027. Foster's slide and the report say May. I can fix that banner if you want.
+2. **Daniel is still building the Lessons slide;** he was editing it while I read the deck. The report's Lessons paragraph is my version, so check it against his slide once he's done. His slide title also still says "Lessons and Ubuntu" while the agenda says just "Lessons," so those should match.
+3. **Ethan's slide 7 cites five sources together,** so the report does the same in one citation at the end of that paragraph. If he can say which source gives which number (the 81% and the 55% in particular), each figure can carry its own citation.
+4. **The deck's references slide uses full dates** like "(2025, June 20)," which the professor said not to do. The report uses year only. Worth telling Ethan to change Slide 10 to match.
+5. **The UNEP 2011 reference has no link,** because I couldn't confirm the official URL. Foster may have it.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (105, 380)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (324, 374)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_0384x9p3e — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Sources:
+- [Doughty Street Chambers — High Court holds claimants entitled to argue Shell is responsible for all oil pollution in the Bille region](https://www.doughtystreet.co.uk/news/high-court-holds-claimants-entitled-argue-shell-responsible-all-oil-pollution-bille-region)
+- [City A.M. — Shell to face High Court trial over legacy oil pollution in 2027](https://www.cityam.com/?p=2341811)
+- [Fountain Court Chambers — High Court allows claimants to argue Shell is responsible for all oil pollution in Bille region](https://fountaincourt.uk/2026/09/high-court-allows-claimants-to-argue-shell-is-responsible-for-all-oil-pollution-in-bille-region-of-niger-delta/)
+- [Alame and others v Shell Plc and another [2026] EWHC 2332 (KB)](https://www.judiciary.uk/wp-content/uploads/2026/09/Alame-and-others-v-Shell-Plc-and-another.pdf)
+- [Climate Diplomacy — UNEP Ogoniland oil assessment](https://climate-diplomacy.org/magazine/environment/unep-ogoniland-oil-assessment-reveals-extent-environmental-contamination-and-0)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Deselects the icon", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Selects the icon tile behind the hourglass", "coordinate": [333, 359], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+> [tools used: mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__browser_batch x9, WebSearch x3, WebFetch x3, Read x5, Edit x5, Bash x3, SendUserFile]
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Escape
-> [computer:left_click] Clicked at (333, 359)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_9897bpu3p — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-10 23:09)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Selects the previous object (the tile shape)", "tabId": 144932601, "text": "shift+Tab"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+yea fix 1 and 4 in the google doc and slides respecitvely
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: shift+Tab
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_8070vmvnj — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Claude (2026-11-10 23:14)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the shape fill colour menu", "coordinate": [503, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+I'll fix the trial date (in the Google Doc, and on my Slide 6 banner, which has the same error) and change the references slide to year-only dates. Starting with the slides.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (503, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_60311n3vt — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Trial date fixed on Slide 6. Now the reference dates, one pattern at a time.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens More Shape Fill Colors", "coordinate": [585, 451], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "screenshot", "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+Two replaced. Next, "(2025, March 13)".
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (585, 451)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_37683blnp — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Now close the dialog and check slide 10.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "triple_click", "action_summary": "Selects the hex colour field", "coordinate": [450, 688], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_summary": "Enters blush hex colour f6e4e2", "tabId": 144932601, "text": "f6e4e2"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Confirms the hex value", "tabId": 144932601, "text": "Tab"}, "name": "computer"}, {"input": {"action": "zoom", "region": [390, 600, 730, 760], "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+All references on slide 10 now show the year only. Now the Google Doc.
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:triple_click] Triple-clicked at (450, 688)
-> [computer:type] Typed "f6e4e2"
-> [computer:key] Pressed 1 key: Tab
-> [computer:zoom] Successfully captured zoomed screenshot of region (390,600) to (730,760) - 233x110 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Searching all tabs, which is what we want.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Applies the blush colour to the tile", "coordinate": [597, 738], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens slide 4", "coordinate": [109, 497], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks the icon on slide 4", "coordinate": [333, 359], "tabId"
+> [tools used: mcp__claude-in-chrome__browser_batch x16, ToolSearch, mcp__claude-in-chrome__tabs_create_mcp]
 
-[truncated: 363 more characters omitted]
+### Claude (2026-11-10 23:14)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (597, 738)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (109, 497)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (333, 359)
-> [computer:key] Pressed 1 key: shift+Tab
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_0254x9xll — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-10 23:14)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens the shape fill colour menu", "coordinate": [503, 90], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens More Shape Fill Colors", "coordinate": [585, 451], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "triple_click", "action_summary": "Selects the hex colour field", "coordinate": [450, 688], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "type", "action_
+stop
 
-[truncated: 350 more characters omitted]
+### Claude (2026-11-10 23:14)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (503, 90)
-> [computer:left_click] Clicked at (585, 451)
-> [computer:wait] Waited for 1 second
-> [computer:triple_click] Triple-clicked at (450, 688)
-> [computer:type] Typed "f6e4e2"
-> [computer:key] Pressed 1 key: Tab
-> [computer:zoom] Successfully captured zoomed screenshot of region (390,300) to (730,760) - 195x263 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+I've stopped. Item 4 is finished and item 1 isn't.
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"action": "screenshot", "tabId": 144932601}
+- **Slides:** Every reference on slide 10 now shows only the year. That covers Laville, Leigh Day, PA Media, Shell plc and SBM Intelligence. I also changed the slide 6 banner to "May 2027".
+- **Google Doc:** I haven't changed anything yet. The Find and replace box is open in a new tab, but nothing has been replaced. It still says "March 2027: The full trial."
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Successfully captured screenshot (1120x1078, jpeg) - ID: ss_80128c5cb
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Tell me if you want me to finish the doc fix, or you can change that one line to May 2027 yourself.
 
-A click landed on the wrong item in the colour menu. Redoing slide 4's tile step by step.
+### Afraaz (2026-11-10 23:14)
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "key", "action_summary": "Deselects the current shape", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks the icon on slide 4", "coordinate": [333, 359], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects the tile shape behind the icon", "tabId": 144932601, "text": "shift+Tab"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens th
+i meant in this google doc: "https://docs.google.com/document/d/1jZEc_sysS-M9sCjQWWkEei4BqrSLvB_PI8tUq9XojFs/edit?tab=t.0"
 
-[truncated: 271 more characters omitted]
+> [attachment: Group6_Small_Business_Story_Report]
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:key] Pressed 1 key: Escape
-> [computer:left_click] Clicked at (333, 359)
-> [computer:key] Pressed 1 key: shift+Tab
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (503, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_67817oy48 — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+```
+Ivey Business School, Western University  
+Doing Business in Africa (4668)  \|  Fall 2026
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "zoom", "region": [495, 370, 545, 395], "scale": 0.4, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "hover", "coordinate": [505, 383], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [450, 330, 720, 420], "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+**SMALL BUSINESS STORY**
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:zoom] Successfully captured zoomed screenshot of region (495,370) to (545,395) - 23x12 pixels
->
-> [computer:hover] Hovered at (505, 383)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (450,330) to (720,420) - 185x62 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Shell in Nigeria**
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Applies the blush recent colour to the tile", "coordinate": [505, 383], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Deselects the tile", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "zoom", "region": [290, 340, 700, 420], "scale": 0.6, "tabId": 144932601}, "name": "computer"}]}
+Corporate Accountability and the Risks of Doing Business in Africa
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (505, 383)
-> [computer:wait] Waited for 1 second
-> [computer:key] Pressed 1 key: Escape
-> [computer:zoom] Successfully captured zoomed screenshot of region (290,340) to (700,420) - 281x55 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Topic:** Risks of doing business in Africa
 
-Slide 4's tile is done. Now slide 5.
+**Article:** PA Media (2025). Nigerian communities to take Shell to high court over oil pollution. *The Guardian.*
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens slide 5", "coordinate": [109, 604], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Clicks the icon on slide 5", "coordinate": [333, 359], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects the tile shape behind the icon", "tabId": 144932601, "text": "shift+Tab"}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 14493260
+**Group 6**
 
-[truncated: 358 more characters omitted]
+Foster Deighton  \|  [email]  
+Afraaz Haji  \|  [email]  
+Daniel Chikezie  \|  [email]  
+Ethan Sullivan  \|  [email]
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (109, 604)
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (333, 359)
-> [computer:key] Pressed 1 key: shift+Tab
-> [computer:wait] Waited for 1 second
-> [computer:left_click] Clicked at (503, 90)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_1751xoeid — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+**Date:** November 12, 2026
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Applies the blush recent colour to the tile", "coordinate": [505, 383], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Deselects the tile", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "left_click", "action_summary": "Opens slide 3 to check its tile", "coordinate": [109, 391], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabI
+**Shell in Nigeria: Corporate Accountability and the Risks of Doing Business in Africa**
 
-[truncated: 128 more characters omitted]
+**Context and Timeline**
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (505, 383)
-> [computer:wait] Waited for 1 second
-> [computer:key] Pressed 1 key: Escape
-> [computer:left_click] Clicked at (109, 391)
-> [computer:wait] Waited for 1 second
-> [computer:screenshot] Successfully captured screenshot (672x647, jpeg) - ID: ss_1005kpeif — 0.6-scale view; coordinate frame: 1120x1078.
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+Bille and Ogale are fishing and farming communities in Rivers State, in Nigeria’s Niger Delta, home to about 50,000 people. They allege that decades of spills from Shell’s pipelines polluted their water, land and fisheries. Ogale lies in Ogoniland, where a 2011 United Nations study found drinking water with benzene at about 900 times the World Health Organization limit (United Nations Environment Programme, 2011). The communities sued Shell in London in 2015\. The lower courts found no arguable claim against the UK parent in 2017 and 2018, but the UK Supreme Court reversed this in 2021 (Okpabi v Royal Dutch Shell plc, 2021). After a preliminary trial, the High Court ruled on June 20, 2025, and the liability trial is due to begin in May 2027 (Doughty Street Chambers, 2026; PA 
 
-All three tiles are blush now. Checking slide 4 for any side effects from the misclick, and the tight spacing I noticed there.
+[truncated: 4689 more characters omitted]
+```
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Opens slide 4", "coordinate": [109, 497], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "wait", "duration": 1, "tabId": 144932601}, "name": "computer"}, {"input": {"action": "zoom", "region": [250, 300, 1090, 775], "tabId": 144932601}, "name": "computer"}]}
+### Claude (2026-11-10 23:15)
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (109, 497)
-> [computer:wait] Waited for 1 second
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1090,775) - 961x543 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+I checked the report doc and nothing needed changing. It doesn't contain "March" anywhere. The only "2027" that isn't part of an email address is "the liability trial is due to begin in May 2027", which is already correct. The references in it are also already year only.
 
-No side effects from the misclick. On this slide the italic line wraps to three lines, so it's touching the grey line underneath. Nudging both grey lines down slightly so they stay aligned.
+So the only places that still said March 2027 were the slide 6 banner in the deck, which I've fixed, and the separate planning doc, which I didn't touch.
 
-> [tool: mcp__claude-in-chrome__browser_batch] Performed browser actions {"actions": [{"input": {"action": "left_click", "action_summary": "Clicks into the left grey text box", "coordinate": [477, 593], "tabId": 144932601}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Selects the text box as a shape", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Nudges the left grey text down", "repeat": 20, "tabId": 144932601, "text": "Down"}, "name": "computer"}, {"input": {"action": "key", "action_summary": "Deselects", "tabId": 144932601, "text": "Escape"}, "name": "computer"}, {"input": {"acti
+I've lost my earlier notes on exactly how I worded item 1. If it was something other than the trial date, tell me what it said and I'll fix it in this doc.
 
-[truncated: 675 more characters omitted]
+> [tools used: Bash x8, mcp__claude-in-chrome__browser_batch x2, mcp__claude-in-chrome__computer]
 
-> [tool result: mcp__claude-in-chrome__browser_batch]
-> [computer:left_click] Clicked at (477, 593)
-> [computer:key] Pressed 1 key: Escape
-> [computer:key] Pressed 1 key: Down (repeated 20 times)
-> [computer:key] Pressed 1 key: Escape
-> [computer:left_click] Clicked at (844, 593)
-> [computer:key] Pressed 1 key: Escape
-> [computer:key] Pressed 1 key: Down (repeated 20 times)
-> [computer:key] Pressed 1 key: Escape
-> [computer:zoom] Successfully captured zoomed screenshot of region (250,300) to (1090,775) - 769x434 pixels
->
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
+### Afraaz (2026-11-10 23:16)
 
-> [tool: mcp__claude-in-chrome__computer] Interacted with page {"action": "left_click", "action_summary": "Clicks empty canvas to deselect", "coordinate": [670, 900], "tabId": 144932601}
+"The trial date on my Slide 6 is wrong. The banner says “March 2027,” but a September 2026 court update moved the start to 4 May 2027. Foster’s slide and the report say May. I can fix that banner if you want."
 
-> [tool result: mcp__claude-in-chrome__computer]
-> Clicked at (670, 900)
->
->
-> Tab Context:
-> - Executed on tabId: 144932601
-> - Available tabs:
->   • tabId 144932601: "Small Buisness Presentation - Group 6 .pptx" ("https://iveyca-my.sharepoint.com/:p:/g/personal/esullivan_hba2027_ivey_ca/cQre8CwcG2thSbWzfTbXAaUpEgUCXjKI1pBtt0QC8V3rsbdyxw?e=REDACTED&nav=&sharingS3=true&fromShare=true")
-> <system-reminder>You used a single tool call this turn. Prefer browser_batch to execute multiple actions in one call — it is significantly faster. Batch your next sequence of clicks, types, navigations, and screenshots together.</system-reminder>
+### Claude (2026-11-10 23:16)
 
-I swapped the pale yellow behind the topic icons for a **soft blush tint of the Shell red** on Slides 3–5 of the shared deck. Since the icons themselves are red, the tile now reads as a lighter version of the same colour rather than a separate yellow. It also sits well beside the warm-grey card and the red "Rejected" pill.
+Item 1 was the slide 6 banner, and it's fixed. I changed it in the team deck before you stopped me, and I just checked: it now reads "Shell lost all three arguments. The full trial is set for May 2027." I also updated my local copy of the slides so it can't come back.
 
-I also fixed one spacing issue on the Oil theft slide. The italic line wraps to three lines there, so it was touching the grey line underneath. I moved the grey lines on both cards down slightly so they still line up with each other.
+Both items are finished:
 
-The only yellow left is the small check icon on the result bar on Slide 5. I can switch that to red or white too if you'd rather drop yellow entirely.
+- **Item 1:** Slide 6 now says May 2027. That matches Foster's slide and the report.
+- **Item 4:** Every reference on slide 10 now shows only the year.
 
-### Afraaz (2026-11-08 20:08)
+The report Google Doc didn't need any changes for either item. One other thing: the separate planning doc still says "March 2027: The full trial." That only matters if anyone else is reading from it.
 
-perfect. can you redesign slide 6 in a local pptx to match my design style
+> [tools used: mcp__claude-in-chrome__browser_batch x2, mcp__claude-in-chrome__computer, Edit]
+
+### Afraaz (2026-11-11 01:03)
+
+daniel finished his slides
+
+### Claude (2026-11-11 01:04)
+
+I went through Daniel's two slides. The content lines up with the report's Lessons section: the Ubuntu framing, Shell's "technical problem" approach, and the same three lessons. So the report doesn't need any changes. The design is another matter, and slide 9 in particular doesn't match the rest of the deck.
+
+**Slide 8 (Lessons & Ubuntu)**
+- The bright orange card is outside our colour scheme. Making it charcoal, like the "Court found" cards on slides 4–6, would fix that.
+- The red line above the title is in Title Case. Every other slide uses all caps there, like "THE RULING · …".
+- The black bar at the bottom ("Ubuntu vs. Technical Compliance") is just a label. On the other slides that bar states the takeaway in one sentence.
+- The sources line was copied from my slides (PA Media, Leigh Day). Neither source covers Ubuntu. The "I am because we are" definition needs its own source, ideally the course reading on Ubuntu. That source should go on the references slide and into the report too, since the report defines Ubuntu without a citation.
+
+**Slide 9 (Strategic Lessons)**
+- The title and body text are in Arial. The rest of the deck uses Cambria for headings and Calibri for body text.
+- There are dashed boxes around each lesson heading, and the first one sticks out past the left edge of its card.
+- The numbers 01/02/03 are a brighter red than the deck's red, and they overlap the boxes.
+- The cards are slightly different heights and aren't lined up with the margins the other slides use. There's also a big empty gap under the title.
+- There's no small red label above the title and no takeaway bar at the bottom.
+- "Liability compounds exponentially" overstates it. "Grows the longer pollution remains" (the report's wording) is safer if the professor asks.
+
+The deck is now 11 slides, and the agenda's "04 Lessons" covers both of these slides, so the agenda is fine.
+
+Do you want me to restyle slides 8 and 9 to match the rest of the deck? I'd keep Daniel's wording, apart from changing "exponentially". Since they're his slides, you might want to check with him first.
+
+> [tools used: mcp__claude-in-chrome__browser_batch x3]
+
+### Afraaz (2026-11-11 01:06)
+
+yea just make them consistent with teh rest of the deck

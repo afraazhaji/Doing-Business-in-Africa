@@ -25,5 +25,7 @@ Main branch only: 8 messages shown, 0 alternate-branch message(s) dropped.
 
 | Part | Turns | Size |
 |---|---|---|
-| [01-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/01-part.md) | 1-5 | 16 KB |
-| [02-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/02-part.md) | 6-8 | 17 KB |
+| [01-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/01-part.md) | 1-3 | 6 KB |
+| [02-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/02-part.md) | 4-5 | 10 KB |
+| [03-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/03-part.md) | 6-7 | 9 KB |
+| [04-part.md](2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.parts/04-part.md) | 8-8 | 8 KB |

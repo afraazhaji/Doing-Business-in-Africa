@@ -32,16 +32,13 @@ extract the transcript
 
 I'll check what this video is first.
 
-> [tool: WebFetch] Couldn't read the page {"url": "https://youtu.be/hGY9LYHlLyE?si=8JUKGKk3iH-QQOBz", "prompt": "What is the title, channel, length, and description of this video? Is there a transcript or captions available?"}
-
-> [tool result: web_fetch]
-> {"error_type": "RATE_LIMIT_EXCEEDED", "error_message": "The URL leads to https://www.google.com/sorry/index. Fetch rate limit hit. Wait or use a different source."}
-
 I couldn't reach the video (YouTube blocked the request), and I also can't write out a full word-for-word transcript of someone else's video, since that copies their content in full.
 
 You can get the transcript yourself from YouTube in about 30 seconds. On desktop, open the video, click "...more" under the title to expand the description, scroll to the bottom of it, and click "Show transcript." A panel opens on the right with the full text and timestamps. You can turn off timestamps from the three-dot menu at the top of that panel, then select all the text and copy it.
 
 Once you have it, I can turn it into a summary, key takeaways, structured notes, or pull out the parts relevant to what you're working on. Just paste it here or attach it as a file. If this is your own video, say so and paste the transcript, and I'll clean it up or reformat it however you need.
+
+> [tools used: WebFetch]
 
 ### Afraaz (2026-10-22 13:19)
 
@@ -98,89 +95,9 @@ because every country that has
 successfully industrialized in the past
 50 years has done so
 with a huge input of fdi
-so how do you attract foreign direct
-investment well
-there are two kinds of companies those
-that have to come and those that have
-choices
-sometimes you've got oil and gas you
-bring in multinational oil companies
-they're going to come because the oil
-and gas is here your job in that case
-is a job of getting maximum employment
-generator from that
-integrating your local companies into
-the supply chain of those multinationals
-that's the job of a local content unit
-the second kind of job
-is attracting multinationals that have
-choices general industrial companies
-they're looking for a country in
-sub-saharan africa that will form their
-medium-term platform for selling
-throughout the region
-countries want these companies and they
-compete in terms of the operating
-environment they offer
-the job of investment agency doesn't end
-when the company arrives
-it's not just a matter of attracting
-firms
-it's a matter of keeping them and
-encouraging them
-in a way that calls them to expand and
-to increase their employment
-if you look at countries around the
-world that industrialized over the past
-50 years the common factor that you
-notice is this intense focus by
-government
-on the priority of industrializing
-to create jobs the slogan is jobs jobs
-jobs
-and ethiopian government has been
-remarkably consistent
-in putting together a series of efforts
-all of which are aimed at the same goal
-of massive
-job creation over the next decade and
-they're looking long-term they're
-looking a decade ahead
-they're investing hugely in
-infrastructure in order to provide a
-better
-operating environment they're asking
-themselves what are the three pillars
-that are stopping us from advancing
-the three pillars are land logistics
-power
-and there's a recipe if you can make it
-work which is
-to build a successful industrial park
-key thing with industrial parks
-is that you solve those three problems
-simultaneously
-because you can have a single dedicated
-customs channel you've automatically
-solved your power problem because you
-just make sure there's good power supply
-to the park
-in terms of land well obviously you've
-got plots within the park you've solved
-the land problems so the question is why
-doesn't everybody just build industrial
-parks
-the answer is it's not easy because
-getting the system to work is still hard
-once you've got it in place you've still
-got to work
-out a good effective custom system
-you've got to work out
-good relationship building arrangements
-with companies
-there's a lot of work to be done whe
+so how do 
 
-[truncated: 308 more characters omitted]
+[truncated: 2808 more characters omitted]
 ```
 
 ### Claude (2026-10-22 13:20)

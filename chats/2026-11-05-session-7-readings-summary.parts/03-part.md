@@ -2,199 +2,98 @@
 
 Parent: [2026-11-05-session-7-readings-summary.md](../2026-11-05-session-7-readings-summary.md)
 
-### Claude (2026-11-05 13:38)
+### Claude (2026-11-05 13:53)
 
-# Deep dive: "What Multinationals Need to Do to Succeed in Africa"
-*Leke, Chironga & Desvaux, HBR, Dec 7, 2018*
+Got the transcript. Pulling the rest of it.
 
-## What this piece is
+This is a 10-minute compilation video from **African Risers** (2020; the channel is now called The AI Governance Circle). It strings together clips of **Aliko Dangote**, founder of Dangote Group (cement, sugar, rice, petroleum), into a "Top 10 Success Tips" list. It doesn't say which interviews the clips come from. I worked from YouTube's auto-generated captions, so the wording below is paraphrased.
 
-It's a short HBR article promoting the authors' book, *Africa's Business Revolution*.
+## The 10 tips
 
-- Leke chairs McKinsey's Africa practice, Desvaux is a McKinsey senior partner, and Chironga is a Nedbank executive.
-- They say the book draws on over 3,000 McKinsey engagements in Africa and interviews with dozens of CEOs.
+**1. Be very focused.** Young people expect overnight success, and it doesn't happen. Commit to one thing instead of quitting after a month and jumping to something else. Treat your work almost like a hobby, not a chore.
 
-Keep that in mind: it's written by people who advise companies to invest in Africa, so the framing is deliberately optimistic.
+**2. Know your business A to Z.** Don't invest in something just because someone says there's money in it (his example is cement). He says you could wake him up any time and ask about fertilizer or any of his businesses and he'd know it. Work hard and push through the hiccups.
 
-## The argument in one sentence
+**3. Have a vision.** Entrepreneurs have no boundaries and can go beyond their own expectations. You need both a vision and a mission to make it real. He says that a few years earlier he never expected to be on the Forbes list, and now he aims for the very top.
 
-Africa's growth is real but hard to capture, and the firms that capture it combine **imagination** (treating unmet needs as markets) with **long-term commitment** (building at scale and staying through the hard years).
+**4. Don't spend your projected income.** He calls this one of the biggest problems with African entrepreneurs: once business goes well, people spend expected profits instead of reinvesting, as if the profits will always continue. Business has ups and downs.
 
----
+**5. Diversify, but carefully.** No business is fully safe. Because Dangote operates in many businesses and countries, trouble in a few of them doesn't sink the group. But diversification has to be monitored. His rule: only enter a business where at least **10 of his top people** could explain the whole process if woken from sleep. The most dangerous move is entering a business you don't fully understand. Diversification spreads your risk.
 
-## Section by section
+**6. Have a strategic plan.** Persistence, hard work and determination need a vision plus a strategy to achieve it. He describes his group as taking calculated risks in areas where few others invest.
 
-### 1. The case for Africa (opening)
-Four growth signals:
-- **More fast-growing economies than any other region.**
-- **Hundreds of successful large companies.** This counters the idea that only multinationals can succeed there.
-- **Urban consumer spending higher than India's.**
-- **Demographics:** half the population is under 20, and the population is projected to double to 2.5 billion by 2050. In an aging world, Africa is the exception.
-- **Technology:** Africa will soon have twice as many smartphone connections as North America.
+**7. Give back to society.** Africa needs more partners, and someone has to lead so others follow. He says the real joy of wealth is how many lives you can touch, and the group will give more as it grows.
 
-### 2. The problem
-Infrastructure is patchy, markets are fragmented, regulation is complex, and poverty is widespread despite rising incomes. For some Western firms, these obstacles are enough to stay away.
+**8. Be consistent.** Be bold, take calculated (not reckless) risks, and think big, because thinking small keeps you small. Early problems don't mean a business will fail. He says life without challenges would be boring, and you have to work around them instead of switching businesses at the first problem.
 
-That sets up the tension: **the opportunity is clear, but most foreign firms are scared off.** The rest of the article shows how winners got past this.
+**9. Your name is your most valuable asset.** Be honest and protect your reputation. Without a good name, banks won't deal with you no matter how big you are. Believe nothing is impossible. A bit of luck helps, but hard work is the key.
 
-### 3. The two requirements
-1. **Imagination:** see a gap (no affordable beer, no cheap convenient meal, no distribution network) and treat it as the business opportunity.
-2. **Long-term commitment:** build businesses of "meaningful scale," which takes years and heavy upfront investment.
+**10. Make your money first.** Social life and business don't mix early on. If you want to enjoy life now, you won't work hard enough. Build the wealth first, then enjoy it.
 
----
+## The core message
+Dangote's approach boils down to **focus, deep knowledge of your business, reinvestment, bold but calculated risk, and reputation**, held together by a long-term view.
 
-## Case 1: SABMiller (the main example)
+## Links to your course readings
+These connections are my own, not from the video.
 
-**Background:**
-- Started as South Africa's national champion.
-- Bought global brands: Pilsner Urquell, Miller Lite, Peroni.
-- Joined the FTSE 100.
-- Bought by AB InBev for **$103 billion** in late 2016. The authors say African success largely justified that price.
+- **Diversification (tip 5) fits Hansen et al.** Diversification spreads risk in uncertain environments, which is why Tanzanian firms do it. But Dangote adds a limit the paper doesn't stress: **only diversify into businesses your managers know deeply.** That's more disciplined than Voil's move into hotels.
+- **Investing where few others go (tip 6) fits HBR's SABMiller example.** Early moves into markets others avoid face less competition.
+- **Your name and bank access (tip 9) fits IESE's finance pillar.** When banks lend cautiously and markets run on relationships, reputation is how you get capital.
+- **Reinvesting and staying consistent (tips 4 and 8) fit HBR's "long-term commitment."**
+- **Watch the tension with tip 1.** "Be focused" sounds like the opposite of diversifying. His resolution is to stay focused *within* each business and diversify only into ones you fully understand.
 
-**Results:**
-- African sales outside South Africa grew from **$280M (2007) to $1B (2016)**.
-- Brewing operations in about **40 of Africa's 54 countries** by 2016.
+**One caution for class:** this is a motivational compilation, not analysis. It gives Dangote's own account and leaves out things like political connections and protective tariffs, which the Dangote Cement case covered.
 
-**Why it moved early:**
-- Mark Bowman, head of SABMiller's Africa region for that decade, says most global firms saw Africa as unattractive in the early 2000s, so competition was limited.
-- **Lesson: being early pays off when others are scared away.** This is the contrarian bet the authors want readers to see.
+> [tools used: WebFetch, ToolSearch x2, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__find x4, mcp__claude-in-chrome__computer x6, mcp__claude-in-chrome__get_page_text, mcp__claude-in-chrome__javascript_tool x10, mcp__claude-in-chrome__tabs_close_mcp]
 
-**The core insight:**
-- Africans, like consumers everywhere, like beer.
-- When people first have spending money for non-essentials, one of the first upgrades is from home brew to commercial brands.
-- So the real competitor wasn't another brewer. It was **informal home brewing**. Growth came from converting people from home brew, not stealing share from rivals. *(The framing is mine, but it follows directly from the article.)*
+### Afraaz (2026-11-05 13:59)
 
-**Two parts of the strategy:**
+give me an in class contribution talking about be focused tip and how i agree. specialization vs trying a bunch of different things
 
-| Element | What it was | Why it matters for operations |
-|---|---|---|
-| **"Brewery in a box"** | A standardized brewery design built with equipment suppliers, quick to assemble | Cuts the time and cost of building in each new country. It's a repeatable operating model for a fragmented continent. |
-| **Local brand portfolio** | Used its global brand-positioning method to create African brands for local markets | The method is global; the brand is local. That balances efficiency with fitting each market. |
+### Claude (2026-11-05 13:59)
 
-**The Hero brand in Nigeria (know this detail):**
-- Designed to feel **local**, not like a multinational product.
-- The label used a **rising sun**, a symbol favoured by the **Igbo** people.
-- Priced **25% below** its main competitor.
-- Context: in Nigeria it could take **up to six hours of work** to afford half a litre of beer.
-- Result: one of SABMiller's most successful brands ever.
-
-**What Hero teaches:** Price to local incomes, not global price lists, and build cultural identity into the product. Note the brand targets a specific ethnic group, not "Nigerians" in general. That shows the level of local detail the authors think success requires.
+Here's a contribution you can say in about a minute:
 
 ---
 
-## Case 2: Indomie noodles / Dufil Prima Foods (Nigeria)
+"I agree with Dangote's first tip, and I think it matters even more in Africa than elsewhere.
 
-**The product (imagination):**
-- Single-serve packets for **under 20 US cents**.
-- Cooks in **under three minutes**. Add an egg for a cheap, nutritious meal.
-- Introduced in **1988**. CEO **Deepak Singhal** says they made a food suited to Nigeria and became a household name within 10–15 years.
+Every reading we've done this week says the environment is hard: weak contracts, missing suppliers, shifting regulation. In that kind of environment, you don't win by trying a bunch of things and seeing what sticks. You win by knowing one business deeply enough to solve problems nobody else can.
 
-Three design choices work together: low price per packet, convenience, and fit with local cooking. A small pack size keeps the cash outlay low for people with little money.
+Look at the HBR examples. SABMiller stayed in beer and expanded across about 40 countries, so it spread across geography, not into new industries. Indomie was one product that took 10 to 15 years to become a household name in Nigeria. Neither would have worked if they'd quit after a year.
 
-**The distribution (the operations lesson):**
-- Africa is huge, transport is poor, communication gaps are large, and millions of people have **no postal address or street name**.
-- Dufil built a **"feet on the street"** network of **1,000+ vehicles**: motorcycles, trucks, three-wheelers.
-- Where vehicles can't go, staff **continue on foot**.
-- The goal is to be in **thousands of small informal shops**, which dominate Nigerian retail.
+What I find interesting is that Dangote *is* diversified, but he says focus comes first. His rule is to only enter a business that at least 10 of his top managers could explain from start to finish. So for him, diversification is something you earn after you've mastered the core. Voil is the opposite: when edible oil got hard, it moved into hotels and plastics, and now it's thinking about leaving its original business.
 
-**Lesson:** In Africa, distribution is often the competitive advantage, not the product. If you can't rely on formal retail and logistics, you build your own. That's the same idea as IESE's "extended perimeter" and Hansen's value chain integration, seen from the sales side.
-
-**The 10–15 year timeline** is the "long-term commitment" requirement in practice.
+So my takeaway is: specialize first, diversify later, and only into what you actually understand."
 
 ---
 
-## Case 3: Kellogg (how a Western multinational can get in)
+**If someone pushes back with Hansen** (Tanzanian firms diversify to survive):
 
-- **2015:** paid **$450M** for **50%** of the West African sales and distribution arm of Tolaram Africa (Dufil's parent).
-- **2018:** paid another **$420M** for a stake in Tolaram's food manufacturing.
+"I'd agree diversification spreads risk, but Hansen's winners like Azam still built a dominant core in milling first. The diversification came from strength, not from jumping around."
 
-**What it shows:** Kellogg didn't try to build its own African distribution. It **bought into an African champion** that already had one. It's a buy-or-partner strategy.
+### Afraaz (2026-11-05 14:05)
 
-Note the order: **distribution first, manufacturing second.** It matches IESE's staggered approach (control the route to market, then move into production). *(That link is my interpretation, not the article's.)*
+gimme something for disagreeing with social life point and how it contradicts what weve been doing in ivey to build a network. argue that building a strong network requiressome social life
 
----
+### Claude (2026-11-05 14:05)
 
-## The closing argument
-
-To succeed, firms must **reinvent four things for local needs: products, services, markets, and business models.**
-
-African champions like SABMiller and Dufil:
-- Overcame obstacles that held back markets and made ordinary people's lives harder.
-- Created **social impact**: products that weren't available before, higher productivity, and many jobs.
-
-Implied message: **profit and development can go together.** Solving a real local problem is both the business strategy and the social contribution.
+Here's a contribution you can say in about a minute:
 
 ---
 
-## Main lessons (organized for class)
+"I'd push back on Dangote's last tip, that social life and business don't go together. I think it contradicts both what we're taught at Ivey and what our readings say about Africa.
 
-| Lesson | Evidence in the article |
-|---|---|
-| Move early when others won't | SABMiller faced limited competition in the early 2000s |
-| Your competitor may be the informal alternative | Home brew vs. commercial beer |
-| Price to local income | Hero 25% cheaper; Indomie under 20¢ |
-| Small units make products affordable | Single-serve noodle packs |
-| Local identity sells | Hero's Igbo rising sun |
-| Standardize the back end, localize the front end | Brewery in a box + local brand portfolio |
-| Build your own last-mile distribution | Dufil's 1,000+ vehicles and foot delivery |
-| If you can't build it, buy it | Kellogg's $870M into Tolaram |
-| Expect a long timeline | Indomie took 10–15 years; SABMiller worked across a decade |
+At Ivey, we're constantly told our network is one of the most valuable things we'll leave with. That network doesn't come from sitting in a library. It comes from coffee chats, section events, and getting to know people outside the classroom. Social life *is* how you build it.
+
+The readings make the same point even more strongly. IESE says most African countries are relationship-oriented rather than legalistic, and that without understanding local communities and picking the right partners, it's nearly impossible to get anything done. Hansen shows that Tanzanian firms rely on ethnic and business networks because formal contracts can't be trusted. And in White Gold, Exhibit 2 says Chinese SOEs that survived built social relationships with local elites.
+
+Dangote even contradicts himself. His ninth tip says your name is your most valuable asset, but a name is built through relationships. And from the Dangote Cement case, his political connections were a big part of his success.
+
+So I'd reframe it: don't let social life distract you from the work, but in a relationship-driven market, building relationships *is* part of the work."
 
 ---
 
-## Critiques to raise in discussion
+**If someone defends Dangote** (he meant partying, not networking):
 
-1. **Survivorship bias.** It only shows winners. Firms that tried the same thing and failed aren't mentioned. Exhibit 2 of White Gold says many Chinese SOEs in Benin left after one or two projects, a reminder that failure is common.
-
-2. **The examples aren't really Western multinationals.** The title is about multinationals, but SABMiller started as a *South African* champion and Dufil operates *in* Nigeria. The only true Western example is Kellogg, and it succeeded by *buying* an African firm, not by applying its own playbook. So the article arguably shows that **African-rooted firms win**, and Western firms should partner with them.
-
-3. **It's all downstream.** The article is about consumers, pricing, brands and distribution. It says almost nothing about **suppliers, inputs, labour, power, or government**. For a session on operations, that's a gap, and it's exactly where White Gold sits.
-
-4. **The scale is small relative to the hype.** SABMiller's African sales outside South Africa reached $1B, a small fraction of a $103B deal. The authors say Africa justified the price, but that's an argument about future growth more than current size. *(My reading.)*
-
-5. **Self-interest.** McKinsey authors promoting a book about opportunity in Africa have a reason to stress the upside.
-
-6. **Consumer goods only.** Beer and noodles are cheap, frequent purchases with huge markets. The lessons may not carry over to industrial or B2B businesses like a textile mill.
-
----
-
-## Linking it to White Gold in Benin
-
-This is where you can add the most in class.
-
-| HBR lesson | How CBT measures up |
-|---|---|
-| **Imagination:** see the unmet need | Demand exists (Exhibit 3: textiles matter culturally), but CBT makes basic grey cloth with old shuttle looms and is losing to Uniwax and cheap imports. It hasn't done a "Hero." |
-| **Long-term commitment** | CBT is committed, but partly by force: Beijing refused its request to exit, and Benin's government wouldn't let it pull out money or equipment. Commitment that's imposed is different from commitment that's chosen. |
-| **Move early when others won't** | CTEXIC has been in Benin since the 1960s, so it *was* early. Being early didn't protect it once privatization changed the cotton market. |
-| **Build what the market doesn't provide** | Dufil built its own distribution. CBT's missing piece is **upstream supply**, so the same logic argues for option 4 (invest in cotton production). |
-| **Standardize and localize** | SABMiller standardized breweries across about 40 countries. CBT is one plant in one country, with no scale advantage. |
-| **Buy into a local champion** | Kellogg's route. CBT could look for a partner already in Benin's cotton chain, possibly even the dominant private group, instead of fighting it. *(My suggestion, not from the case.)* |
-
-**One-line takeaway for class:** HBR shows how to win on the *demand* side by imagining and reaching the customer. CBT's problem is on the *supply* side. The same principle applies to both: when the market won't do it for you, you build or buy that part of the chain yourself.
-
----
-
-## Numbers to memorize
-
-| Fact | Figure |
-|---|---|
-| Population by 2050 | 2.5 billion (doubling) |
-| Share of population under 20 | Half |
-| Smartphone connections | Soon double North America's |
-| SABMiller acquisition price | $103B (late 2016) |
-| SABMiller Africa sales outside South Africa | $280M (2007) to $1B (2016) |
-| SABMiller country footprint | ~40 of 54 countries |
-| Hero price | 25% below main competitor |
-| Work time to afford half a litre of beer in Nigeria | Up to 6 hours |
-| Indomie price and cooking time | Under 20¢; under 3 minutes |
-| Indomie launch in Nigeria | 1988 |
-| Dufil fleet | 1,000+ vehicles |
-| Kellogg into Tolaram | $450M for 50% of distribution (2015) + $420M into manufacturing (2018) |
-| McKinsey engagements behind the book | 3,000+ |
-
-### Afraaz (2026-11-05 13:50)
-
-take the transcript from this video and summarize it for me
-
-https://www.youtube.com/watch?v=YqIg2NzFIBw
+"That's fair, and I agree you can't treat business as an afterthought. But the way he said it, that you have to make the money first and enjoy life after, treats relationships as a reward for later. In Africa, they're what gets you to the money in the first place."
