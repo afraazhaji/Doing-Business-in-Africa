@@ -1,0 +1,18 @@
+---
+type: index
+title: Exam index
+summary: Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.
+updated: 2026-12-11
+---
+
+# Exam (Wed Dec 16, 1 to 4 pm ET; details in [STATUS](../STATUS.md))
+
+Read in this order for a fast review:
+
+1. [format-and-strategy](format-and-strategy.md): what the professor said and the answer template.
+2. [case-lessons-cheatsheet](case-lessons-cheatsheet.md): one table of cases and examples.
+3. [session-themes](session-themes.md): session titles and takeaways.
+4. [peer-takeaways](peer-takeaways.md): what the class and teammates concluded.
+5. [practice-questions](practice-questions.md): 17 decision questions with lettered model answers.
+
+Then drill [concepts](../concepts/INDEX.md) self-tests and re-read the readings you cite most ([readings](../readings/INDEX.md)).
