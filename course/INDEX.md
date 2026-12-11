@@ -1,0 +1,16 @@
+---
+type: index
+title: Course index
+summary: Entry point for the course layer: syllabus, eleven sessions and the Canvas assignments.
+updated: 2026-12-11
+---
+
+# Course
+
+Built from the Canvas export of 2026-12-11. Dates, grades and next steps live only in [STATUS](../STATUS.md).
+
+- [Syllabus](syllabus.md)
+- [Sessions index](sessions/INDEX.md): 1 to 11 (recordings exist only for 8, 9, 10)
+- [Assignments index](assignments/INDEX.md)
+
+Sessions 1 to 7 have no recording and no slides; those notes are built from the Canvas session page, readings, case and my claude.ai chats, and say so.
