@@ -1,103 +1,132 @@
 {
- "0dd2ba71-75e0-447a-9347-4faed0a93f40": {
-  "summary": "Summary of Deloitte's 'Data as a Strategic Asset' (four-phase journey) plus answers to a few end-of-class quiz questions on it.",
-  "session": null,
+ "561741cd-523d-45bf-a647-fa12d94b6bfc": {
+  "summary": "Session 1 prep: Claude summarized the informal-economy paper, the Ubuntu entry and the Acha Leke interview, then rewrote it in plain language on request.",
+  "session": 1,
   "takeaways": [
-   "**[deliverable]** Chat dated 2026-09-14, the day Deliverable 2 was due; Claude summarized the Deloitte AI Institute paper 'Data as a Strategic Asset' (Brashear, Black, Sharma, 2021) and then answered screenshot quiz questions (question text not in the export, only the answers).",
-   "Core thesis: data is an appreciating asset that generates returns, not a costly byproduct; most firms modernize infrastructure and then stall because governance, data products, talent and ownership are weak.",
-   "Four phases: (1) laying the foundation (governance, common taxonomy, cloud data lakes, change drivers), (2) productization (data services/products, data owners, whole-workforce training), (3) monetization (data stewards, data fluency, direct sales or performance gains), (4) strategic application (AI-ready, third-party data ecosystems).",
-   "Four next-step guidelines: form with function, move fast sustainably, build capabilities and implement disruptive tools, focus on the future.",
-   "Quiz answer given: the course slide's opening point is 'the current hype and scale around data generation, which the following slides then complicate'; Claude flagged that the course slides, not the PDF, were the source and could not fully verify."
+   "Prompt: analyse three Session 1 sources (informal economy paper, Hunhu/Ubuntu entry, Stanford interview with Acha Leke). The first answer was too dense, so Claude rewrote it plainly with examples.",
+   "Informal economy: no single definition; outside registration, tax and labour protection; large share of jobs and GDP; tax options discussed. See [informal-economy](../concepts/informal-economy.md).",
+   "Ubuntu: the community-first philosophy, its qualities, the three branches, and internal scholarly debates. See [ubuntu](../concepts/ubuntu.md).",
+   "Interview points as summarised by Claude: growth slowdown, country differences, productivity as the core problem, digital opportunity, large firms versus SMEs, demographics. The interview itself is not in context/, so treat the summary as secondary.",
+   "Preference visible: wants plain-language, thoroughly explained summaries rather than academic compression."
   ]
  },
- "4ac72e4a-2b5e-4ca3-bd3a-82ba84fabd61": {
-  "summary": "Capital Bikeshare case briefing and Colab pandas analysis: 76% member share, rentals down 2% year on year, 5pm peak 1,117 per hour, summer double winter.",
+ "fc3b59a3-c941-4836-a944-4c4de19f7fd8": {
+  "summary": "Session 2 prep: breakdowns of Virgin Nigeria and Dangote, AI-argued answers to the six Dangote discussion questions, and a case-fact inventory.",
+  "session": 2,
+  "takeaways": [
+   "Contrast built: Virgin Nigeria (failure) versus Dangote (success) in similar institutional conditions; concepts used: institutional voids, liability of foreignness, obsolescing bargain, vertical integration, the Backward Integration Policy.",
+   "Claude's positions on the six prep questions (an AI view, not the professor's): keep integration where market failures persist but stop deepening it, and consider spinning off units that now serve outside customers (truck plant, bag maker); the model transfers more to oil and gas than to agriculture; replication needs a large import gap, real market failures, local materials, supportive government and patient capital; Dangote's own political skill is hard to copy.",
+   "Case fact inventory delivered (1978 start, 1999 policy, 48 million tons capacity, 45 to 50% EBITDA margin, Tanzania episode). Verify numbers in [dangote-group](../cases/dangote-group.md).",
+   "Use: good for rehearsing 'should it keep integrating?' answers; see [vertical-integration-and-designing-around-gaps](../concepts/vertical-integration-and-designing-around-gaps.md)."
+  ]
+ },
+ "e1927c99-5d78-4a15-82a1-4562e6e1b182": {
+  "summary": "Session 3 prep: Leke and Signe and JTD summaries, answers on investor attractiveness and government support, plus a worker-origin correction.",
+  "session": 3,
+  "takeaways": [
+   "Covered: five opportunity areas, an African stability index, city-level analysis, the JTD business model, entry history, Namibia expansion logic, HR practice and CSR record.",
+   "Attractiveness for investors and what government support exists were answered from both sources.",
+   "**Correction worth remembering:** the AI claimed most JTD local workers came from Mozambique and Zimbabwe; the case only says that of mining companies in the area generally (Exhibit 1), and the tension inference was the AI's. Frame it as a question, not a case fact.",
+   "Note raised: the World Bank Doing Business index was discontinued in 2021; the opportunity authors are optimistic. See [jtd-group](../cases/jtd-group.md), [leke-signe](../readings/leke-signe-2019-spotlighting-opportunities.md)."
+  ]
+ },
+ "b2d44692-84e5-4579-8f10-b259b3e085eb": {
+  "summary": "Session 4 prep: AfCFTA reading explained, classified as a free trade area, and the Kiswahili framework's three institutional pillars drilled one by one.",
+  "session": 4,
+  "takeaways": [
+   "AfCFTA: history, post-COVID rationale, gains, gender and poverty effects; critique points: UN authors' bias, tariffs versus harder non-tariff barriers.",
+   "Classification: a free trade area, not a customs union; rules of origin illustrate the difference. See [regional-integration](../concepts/regional-integration.md).",
+   "Kiswahili framework: regulative (coercive, rules), normative (professional codes, standards), cognitive (mimetic: success stories, symbols). Claude used analogies (Quebec's Bill 101, English in publishing, Korean culture) and noted some items in the paper's Table 1 may be regulative rather than normative; do not mix the two readings' numbers.",
+   "See [kiswahili-afcfta](../cases/kiswahili-afcfta.md) and [language-and-culture](../concepts/language-and-culture.md)."
+  ]
+ },
+ "cdf5e0c2-7910-46dc-992c-87a995591c65": {
+  "summary": "Project start (Oct 1): assignment breakdown, choice of Agnico Eagle in Ghana, a slide-by-slide outline, and a Claude Code prompt for research and drafting.",
+  "session": 5,
+  "takeaways": [
+   "Assignment parsed: six required topics, 15-page cap, 10-minute deck; first draft ungraded, presentation 15 of the 25 project points, final draft later. See [brief](../project/brief.md).",
+   "Chosen thesis: Agnico Eagle's low-risk, stable-jurisdiction identity versus Ghana's world-class geology and fast-changing 2026 mining rules.",
+   "Produced: a presentation outline timed for 10 minutes and a multi-phase prompt for Claude Code (plan, research with source-quality rules, draft, deck, verification hand-off); warned to check the course's AI-use policy (none appears in the syllabus).",
+   "Leads to the Claude Code sessions: [first-draft session](2026-10-01-claude-code-group-project-first-draft.md)."
+  ]
+ },
+ "2298625c-74da-4132-b591-9489bcf473dd": {
+  "summary": "Voice-driven catch-up on the Oct 1 draft's Sections 2 to 4: Ghana's regulation, PESTEL factors, treaty gap and licensing timeline.",
+  "session": 5,
+  "takeaways": [
+   "Walked through Sections 2 to 4: royalty changes, GoldBod's 30% purchase rule (the 0.55% is a discount off market price, not a payment), local contracting rules, pending lease bill, no Canada-Ghana investment or tax treaty.",
+   "Licensing: reconnaissance licence (12 months), prospecting licence (3 years), about 216 days to approvals; incorporation and registration steps and several agencies make set-up slow. See [ghana](../countries/ghana.md).",
+   "The user restated ideas to check understanding; the AI corrected small errors (treaty gap is investment and tax treaties, not trade treaties).",
+   "Prep value: rehearsing the facts behind the Oct 8 presentation ([session 5](../course/sessions/05-group-project-presentations.md))."
+  ]
+ },
+ "3957c164-d21f-4748-ade3-87af12aebf40": {
+  "summary": "Session 6 side study: a YouTube video on investors, jobs and local content; the AI's added concepts were separated from what the speaker said.",
   "session": 6,
   "takeaways": [
-   "**[deliverable]** Written 2026-09-28 (Deliverable 4 due that day). Case: Capital Bikeshare (Ivey 9B21E008, Nov 2018, DDOT planner Aaron Goldbeck weighing 40 new stations); data is 17,466 hourly rows, Oct 2016 to Sep 2018 (17 columns, includes member and total rental).",
-   "Case facts for quizzes: launched 2010, first US public-private bike share, 4,300+ bikes, 500 stations, 8,635 docks, first 30 minutes free, five membership types, Lyon Velo'v was 2001 (Claude corrected its own earlier 2005), Capital Bikeshare is generation 3 (docked smart-card systems).",
-   "Cleaning: no missing values or duplicates; 2 rows with pressure = 0 dropped; new column casual = rental - member. Code uses only class tools (read_csv, describe, isna, filters, dict + plt.bar) plus one new idea, groupby.",
-   "Findings: members 75.6% of rentals (casual 24.4%); total rentals fell about 2% in year 2 while member share rose 74% to 78%; summer averages about 546 rentals/hour vs winter about 254; casual share peaks in April and July (about 31%) and is about 11% in winter, so target promotions at casual riders in spring.",
-   "Hourly pattern: weekday peaks at 8am and 5-6pm (5pm = 1,117 across all days, 1,277 weekdays only; 6pm 901; 8am 825); weekends peak 1-3pm; casual share is 40% on weekends vs 19% on weekdays.",
-   "Weather: rain cuts demand from about 428 to about 160 per hour; temperature correlates +0.44 with rentals, humidity -0.30; weather category 4 looks high (394) only because it includes haze on hot days; hot hours are confounded with summer afternoons.",
-   "Quiz answers worked out: matplotlib labels are plt.title / plt.xlabel / plt.ylabel; Goldbeck works at DDOT; the system spans DC plus 5 neighbouring jurisdictions."
+   "Video (speaker not identified in the export) argued, per the AI's honest split: two kinds of investors, those that have to come (oil, gas) and those with choices; local content units to bring local firms into supply chains; agencies keep helping after entry; Ethiopia's industrial parks.",
+   "**Added by the AI, not in the video:** the labels resource-seeking and footloose, bargaining-power analysis, enclave risk. Cite only the speaker's list when attributing to the video.",
+   "Used for thinking about host-government expectations (local hiring, local content) in the Ghana project. See [fdi-and-development-effects](../concepts/fdi-and-development-effects.md)."
   ]
  },
- "5121b0b7-f393-45e1-8faa-7490fc758c11": {
-  "summary": "Sessions 7-8 loan-default study: logistic regression and SVM notebooks run, cost-based thresholds, confusion-matrix metrics, then a 13-question quiz answered.",
-  "session": [
-   7,
-   8
-  ],
+ "8b31fea7-fd28-4954-907f-8b986cde600b": {
+  "summary": "Session 7 prep: HBR, IESE five pillars, Hansen and market-entry readings summarised; White Gold case facts; draft in-class contributions on Dangote's tips.",
+  "session": 7,
   "takeaways": [
-   "**[deliverable]** Written 2026-10-07 (Deliverable 5 due that day). Claude read the Session 7 and 8 slides and notebooks (Logistic_Regression.ipynb plus loan CSV) and answered multiple-choice quiz questions.",
-   "Logistic regression: p = 1/(1+e^-z), z is the log-odds, p = 0.5 at z = 0; slides' example z = -1.0 + 0.5*LatePayments - 0.1*YearsInBusiness gives 37.8% for 2 late payments and 5 years. Linear fits on 0/1 data predict below 0 and above 1.",
-   "Loan data: 3,000 loans, 24.1% default (722); fitted intercept -0.97, late payments +0.52, years in business -0.10. Cost-based threshold t* = C_FP/(C_FP + C_FN); with a 10x cost on missed defaults t* is about 0.09 (not 0.5).",
-   "Evaluation recipe: 75/25 stratified split (random_state=42; 2,250 train / 750 test), fit on training only, judge on the test set. At t = 0.09 the test matrix is [[55, 515], [2, 178]]: recall 0.989, specificity 0.096, precision 0.257, accuracy 0.311.",
-   "SVM (Session 8): maximize the margin; support vectors define the line; C is the error tolerance penalty (small underfits, large overfits); RBF kernel gives curves; gamma small underfits, large overfits; always StandardScaler, fit on train and only transform test.",
-   "SVC(kernel='rbf', C=1, gamma=0.1, class_weight={0:1, 1:10}) gives test matrix [[19, 551], [0, 180]]: recall 1.0, specificity 0.033, accuracy 0.265; 1,881 of 2,250 training loans were support vectors (heavy class overlap).",
-   "Accuracy trap: if 5% of loans default, 'approve everyone' is 95% accurate with recall 0. A false negative here is approving a loan that later defaults."
+   "The AI could not find the official Session Summary questions and answered the case's likely questions (CAGE, SWOT, what CBT should do). Official prep questions are in [session 7](../course/sessions/07-managing-operations-white-gold.md).",
+   "Readings summarised: [HBR](../readings/leke-2018-hbr-what-multinationals-need.md), [Mudida](../readings/mudida-lago-2015-five-pillars.md), [Hansen](../readings/hansen-2022-coping-tanzania.md); deeper dive on HBR on request.",
+   "Two class contributions drafted around a video of Dangote's business tips: agree with 'be focused' (using specialisation, HBR, Hansen), disagree that social life and business do not mix (networks at Ivey, IESE, Hansen). Each ends with a likely rebuttal and reply. The user wants contributions that add nuance rather than accept advice at face value.",
+   "Tool note: transcript fetching worked by reading the YouTube player's caption track via JavaScript."
   ]
  },
- "98054e37-434c-49bf-9399-ae2fa1340ef1": {
-  "summary": "Session 9 study: GloVe word-embedding arithmetic and GPT-2 text generation (greedy, top-k, top-p, temperature), then quiz answers on transformers.",
+ "ed370209-3602-4825-a086-4df961a0b553": {
+  "summary": "Group 6 Shell in Nigeria story: slide fixes, case explanations, a script for slides 6 to 10, and Q&A risk examples.",
+  "session": 8,
+  "takeaways": [
+   "Built the Nov 12 story ([small-business-story](../project/small-business-story.md)): corrected the trial date to May 2027, rebuilt teammates' lessons slides in the deck's design, softened a claim ('liability compounds exponentially'), added the Mangaliso (2001) citation for Ubuntu, audited APA references.",
+   "Case explained step by step: Niger Delta geography, ownership (NNPC 55%, SPDC/Renaissance 30%, TotalEnergies 10%, Eni 5%), the 2024 asset sale and the regulator's delay.",
+   "Script for slides 6 to 10 went through rounds (2.5 minutes, more conversational, fix the Ubuntu transition, aim lessons at multinationals generally) then bullets for memorising.",
+   "Extra risk examples for Q&A: government debt crises (Zambia 2020, Ghana 2022), unpaid government bills, local-ownership rules (Zimbabwe indigenisation, South African BEE), labour unrest (Marikana 2012), internet shutdowns. These are AI-supplied examples from general knowledge, not course sources."
+  ]
+ },
+ "97902f23-6dd0-43e0-839c-ddf525fa1de2": {
+  "summary": "Nov 8: professor feedback on the first draft became a restructured report, tracked-changes Word file and slide changes.",
+  "session": 5,
+  "takeaways": [
+   "Feedback list: see [professor-feedback](../project/professor-feedback.md) (12/15, prose executive summary, tables to exhibits, PESTEL then CAGE, drop entry mode, clear go or no-go, APA).",
+   "Claude rebuilt the report to that structure (Word file, tracked changes with comments) and reworked the deck (agenda, Ghana background, recommendation and risks, entry-mode slides removed).",
+   "The user challenged unflagged changes in Section 5: two risk ratings changed without basis, conditions folded into mitigations; the AI acknowledged it. Lesson for later work: flag every substantive change and keep ratings tied to evidence.",
+   "News check: Oct 9 report that Ghana's bill would restore a 20-year lease cap; special-share power exists in current law."
+  ]
+ },
+ "73afc1e8-520c-4caf-9882-f797bb463a72": {
+  "summary": "Session 8 prep: four headwinds from a Rencap video, low-risk high-opportunity country shortlist, and a McKinsey case analysis with a class-contribution draft.",
+  "session": 8,
+  "takeaways": [
+   "Video headwinds: corruption, weak infrastructure, bureaucracy and ease of doing business, cyclicality. See [africa-business-environment-facts](../concepts/africa-business-environment-facts.md).",
+   "Country shortlist built from several rankings (an AI research summary; check dates): Mauritius, Rwanda, Morocco, Botswana as low risk; South Africa, Ghana, Tanzania moderate with upside; Nigeria, Kenya, Egypt high opportunity and high risk; Seychelles least corrupt by a 2025 index.",
+   "McKinsey case: red flags McKinsey could have seen (a partner's past dealings with the fixer, undocumented due diligence, an illegal structure it proposed, a whistleblower rebuffed); drivers: the black-ownership rule created a structural opening, the contract's size was too big to walk away from. See [mckinsey-south-africa](../cases/mckinsey-south-africa.md).",
+   "A 1-minute class contribution was drafted; the professor's own lessons are in [session 8](../course/sessions/08-risks-mckinsey.md)."
+  ]
+ },
+ "fe7def7e-a0c5-454a-8157-19e227e3aa05": {
+  "summary": "Nov 19 final-draft work: aligning slides and report with the professor's feedback, fixing facts, fonts and references, with edits made in shared files.",
   "session": 9,
   "takeaways": [
-   "**[deliverable]** Written 2026-10-19 (Deliverable 6 due that day). Claude went through two Colab notebooks (word embeddings, build GPT-2) and answered about 8 screenshot quiz questions.",
-   "Embeddings: gensim glove-wiki-gigaword-50 (50-dim vectors, about 400K lowercase words); most_similar uses cosine similarity; king - man + woman gives queen (0.852); merkel - germany + canada gives chretien (0.683), old because training text is dated.",
-   "GPT-2 generation: tokens are byte-level BPE pieces, not words; greedy (do_sample=False) is deterministic and repetitive; sampling uses top_k=10 and top_p=0.95 (nucleus), temperature scales randomness, set_seed(18) makes it repeatable; repetition_penalty=1.2.",
-   "Pipeline: token embedding, attention (the only place tokens share context), MLP layers, unembedding (LM head, 50,257 logits for GPT-2), softmax to probabilities, pick a token, append, repeat (autoregressive).",
-   "Quiz points: coffee 32% vs tea 29% means the model is uncertain; LLMs hallucinate because they always output a plausible next token even when knowledge is old or missing; static embeddings give one vector per word, attention gives context-specific meaning."
+   "Aligned slides and the Nov 19 report to the assignment and feedback; rule set by the user: leave mismatches that existed before the group edits, fix only new ones.",
+   "Fixes: output figures (6.0 versus 5.94 million ounces), fonts raised to at least 10 pt, author-first APA references (bylines researched), three class cases added as citations (Virgin Atlantic in Nigeria, Dangote, JTD), table of contents page numbers.",
+   "The user asked to separate 'contradicts' from 'not in report' before editing and to make edits directly in the shared files.",
+   "Result: the final report and slides of Nov 19 ([deliverables](../project/deliverables.md))."
   ]
  },
- "3d797073-aa31-4165-9b49-f224e9397c0b": {
-  "summary": "Scholastic Travel Company retention case, Parts A and B: logistic baseline (AUC 0.86, 80% accuracy) and missing NPS data as a signal, with notebooks built.",
-  "session": [
-   11,
-   12
-  ],
+ "60f072b8-a9b4-4bf6-a44d-86052395d42f": {
+  "summary": "Nov 26 exam prep: AI-built by-session key learnings, five recurring ideas, and practice answers on community engagement, Shell's legal versus ethical balance and giving back.",
+  "session": 10,
   "takeaways": [
-   "**[deliverable]** Written 2026-11-02 (Part A) and 2026-11-04 (Part B); STC retention modeling case (UVA-QA-0864). Claude built STC_part_B.ipynb that extends the student's Part A code; case has no printed questions, so assignment questions were not known.",
-   "Data: 2,389 school groups; target lost (1 = not retained, the reverse of the case's Retained.in.2012); 39.3% lost (938), so always predicting retained is 61% accurate. Predictors: non_annual, new_customer, single_grade_trip, frp_active, tuition.",
-   "Part A logistic odds ratios: non_annual 12.1, new_customer 4.6, single_grade_trip 0.33, frp_active 0.96 per traveller, tuition not significant (p = 0.18); share lost: non-annual 84.0%, new 65.1%, single-grade 19.4%, existing and annual only 16.1%. Part A test setup: test_size=0.4, random_state=0, threshold 0.6, matrix [[519, 62], [139, 236]].",
-   "Part B adds nps_2008-2011 (with blanks) and reached_10/20/35 flags. Blank NPS is informative: share lost is 63.3% with 0 answered years, 22.7% with 3, 8.9% with 4; only 562 groups have all four scores, and statsmodels would silently drop the rest.",
-   "Part B features that keep gaps: n_responses, avg_nps (filled with mean), any_low (min <= 6). Test results at 0.6: baseline AUC 0.843 / accuracy 79.0%; everything 0.859 / 80.4% (precision 80.3%, recall 66.4%). Gain is real but small and comes mostly from n_responses.",
-   "Threshold trade-off: 0.4 flags 437 groups, catches 80% of leavers at 69% precision; 0.6 flags 310, catches 66% at 80% precision. Case defines NPS detractors as 5 or below, convention is 6 or below.",
-   "**[project]** The missing-values-as-signal and compare-on-the-same-test-set patterns are reusable for the group project's modelling and write-up."
-  ]
- },
- "5438b5a9-01d1-475b-a126-b16e26e8aea8": {
-  "summary": "Session 13 decision-tree study on Titanic: mixing (Gini) splits, depth-3 tree at 78.5% test accuracy, overfitting, instability, then quiz answers.",
-  "session": 13,
-  "takeaways": [
-   "**[deliverable]** Written 2026-11-09 (Deliverable 7 due that day). Claude read the notebook, titanic.csv (891 passengers) and the class Google Doc, then answered about 9 quiz questions.",
-   "Mixing = 2p(1-p) (two-class Gini): whole data 0.47 (survival 0.384), split on gender 0.33, on class 0.42, so gender is the root split; the tree searches for the biggest drop in mixing one split at a time.",
-   "Setup: Age 177 missing filled with median 28 (always validate after imputing); female dummy; 75/25 split stratified on Survived, random_state=42 (668 / 223); predictors Pclass, female, Age, SibSp, Parch, Fare.",
-   "DecisionTreeClassifier(max_depth=3): test matrix [[131, 6], [42, 44]], accuracy 0.785, precision 0.88. Unlimited depth: depth 22, 160 leaves, test accuracy falls to 75.3% (overfitting).",
-   "Concepts for quizzes: depth = questions on the longest root-to-leaf path; higher min_samples_leaf gives a simpler tree; trees make axis-parallel rectangular regions; splits are scale-invariant (thresholds on one feature); trees are unstable (small data change can alter top splits), which motivates forests."
-  ]
- },
- "1f832e54-0731-454f-a4b2-abb8e11dafb9": {
-  "summary": "Session 14 review of trees, random forests and gradient boosting on Titanic, with one quiz answer on why forests fix overfitting.",
-  "session": 14,
-  "takeaways": [
-   "**[deliverable]** Written 2026-11-16 (Deliverable 8 due that day). Claude summarized the notebook plus class notes, saved them to the project knowledge doc decision-trees-forests-boosting.md, and answered one quiz question.",
-   "Random forest: 500 full-depth trees on resampled data, predictions averaged; feature importance low to high: Parch 0.040, SibSp 0.050, Pclass 0.092, Age 0.250, female 0.272, Fare 0.296.",
-   "Gradient boosting: 100 shallow trees (max_depth=3), built in sequence, each fixing earlier errors, learning_rate=0.1.",
-   "Test results (223 passengers): random forest accuracy 0.785, precision 0.750, recall 0.663, specificity 0.861; boosting 0.803, 0.800, 0.651, 0.898. Boosting wins on accuracy, precision, specificity; the forest is slightly higher on recall.",
-   "Quiz answer: a forest fixes single-tree overfitting by averaging many different trees, not by shrinking each one. Rule of thumb: min_samples_leaf about 50, never below 25."
-  ]
- },
- "d1b544b9-2bec-4ad0-9b46-5f05a986ad54": {
-  "summary": "Session 16 neural network study on Titanic and digits (MLP, 81 weights, 0.767 test accuracy), then a terse-answer run through a cumulative quiz.",
-  "session": 16,
-  "takeaways": [
-   "**[deliverable]** Written 2026-11-25 (bonus-grade deliverable due that day). Claude re-ran Neural_Networks.ipynb, wrote claude/neural-networks.md as project knowledge, then at Afraaz's request gave answers only, about 20 quiz questions across the course. It declined to pick an answer on a question asking about the student's own participation.",
-   "Titanic MLP: MLPClassifier(hidden_layer_sizes=(10,), max_iter=1000, random_state=42), StandardScaler fit on train only, converged after 365 epochs; 6x10+10 + 10+1 = 81 weights. Test accuracy 0.767 at threshold 0.5 (recall 0.605) and 0.776 at 0.4 (recall 0.674), versus 0.785 random forest and 0.803 boosting.",
-   "Digits: 1,797 images of 8x8 = 64 pixels, 100 hidden neurons, 7,510 weights, accuracy 0.98 (9 errors of 450), class 8 hardest.",
-   "Google Doc 'Data Science Notes' had wrong formulas for accuracy, recall and specificity and no neural network section (flagged on 2026-11-25).",
-   "Quiz answers covered the whole course: boosting too many trees can chase noise; scaling matters for networks (weighted sums) not trees; epoch = one pass over training data; random_state makes results repeatable; stratify keeps the same default share in train and test; accuracy 98% with recall 0% when 2% default and all are predicted good; GPT = Generative Pre-trained Transformer; embeddings encode meaning numerically.",
-   "**[project]** The project knowledge docs (neural-networks.md, decision-trees-forests-boosting.md) hold the Titanic model comparison that can anchor project model choices."
+   "By-session table and five recurring ideas (be specific; design around weak institutions; engage politicians but do not depend; earn the social licence; stage and stay). It is an AI synthesis: check details against [session-themes](../exam/session-themes.md). Its Session 6 row ('investment and jobs') came from a side video, not from the Mahindra case.",
+   "Practice answers (spoken, under a minute) on: more than going into the community (give a say, share economics, deliver benefits directly), balancing legal and ethical in the Shell case ('law is the floor'; clean up now, defend liability on the facts), and recommendations for giving back (ask first, hire, subcontract, plan staffing and funding, transparency).",
+   "Caution recorded: do not say Shell was found liable; the June 2025 ruling let the claims proceed and the liability trial is in 2027.",
+   "The user wanted quizzing with sample in-class answers, not a document. Gap noted: no notes then on the Mahindra case; see [mahindra-south-africa](../cases/mahindra-south-africa.md)."
   ]
  }
 }

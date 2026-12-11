@@ -10,9 +10,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = "context/claude-project/_raw/claude-project-export.json"
 OUT = os.path.join(ROOT, "chats")
 META = os.path.join(ROOT, "tools", "chats_meta.json")
-UPDATED = "2026-12-02"
+UPDATED = "2026-12-11"
 ATT_MAX, FILE_LIMIT, PART_SIZE = 4000, 30 * 1024, 25 * 1024
-KNOW = ["neural-networks.md", "decision-trees-forests-boosting.md"]
+# Hand-written notes for the Claude Code sessions (their transcripts live in context/claude-code-sessions/).
+CODE = [("2026-10-01", "2026-10-01-claude-code-group-project-first-draft", "Claude Code: group project first draft", 5,
+         "Claude Code built the Oct 1 Ghana research notes, first-draft report and deck from the brief and the group outline; HANDOFF lists four brief corrections."),
+        ("2026-10-01", "2026-10-01-claude-code-sections-2-4-in-my-voice", "Claude Code: sections 2-4 in my voice", 5,
+         "Rewrote report Sections 2 to 4 in the user's own writing style as a separate file, leaving the original untouched.")]
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+PHONE = re.compile(r"\+?\d?[\s.-]?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}")
+
+
+def scrub(s):
+    return PHONE.sub("[phone]", EMAIL.sub("[email]", s))
 
 
 def slug(s):
@@ -80,7 +90,7 @@ def render_msg(m):
     for f in m.get("files") or []:
         if f.get("file_name") not in att_names and f.get("file_kind") != "image":
             out += [f"> [file: {f.get('file_name')}]", ""]
-    return "\n".join(out).rstrip() + "\n"
+    return scrub("\n".join(out).rstrip() + "\n")
 
 
 def split_parts(turns):
@@ -148,17 +158,20 @@ def main():
     mem = (proj.get("memory") or "").strip()
     pt = (data.get("project") or {}).get("prompt_template") or ""
     idx = [fm({"type": "index", "title": "Claude project chats",
-               "summary": "Eight claude.ai Data Sci project chats as Markdown, oldest first, each with takeaways before the transcript.",
+               "summary": "Thirteen claude.ai chats of the Doing Business in Africa project and two Claude Code sessions, oldest first, takeaways before the transcript.",
                "updated": UPDATED}), "", "# Claude project chats", "",
            "| Date | Chat | Session | Summary |", "|---|---|---|---|"]
+    for d, n, t, s, summ in CODE:
+        rows.append((d, n, t, s, summ, 0))
+    rows.sort(key=lambda r: (r[0], r[1]))
     for d, n, t, s, summ, _ in rows:
         sess = ", ".join(map(str, s)) if isinstance(s, list) else (s or "")
         idx.append(f"| {d} | [{t}]({n}.md) | {sess} | {summ} |")
     idx += ["", "## Project memory and instructions", "",
             f"Project memory: {'`' + mem[:300] + '`' if mem else 'empty (the export has no memory text)'}. "
             f"Custom instructions (prompt template): {'`' + pt[:300] + '`' if pt else 'none set'}.", "",
-            "## Knowledge docs", ""]
-    idx += [f"- [{k}](../context/claude-project/knowledge/claude/{k})" for k in KNOW]
+            "## Knowledge docs", "", "None: the project has no knowledge docs or uploaded files.", "",
+            "Emails and phone numbers inside transcripts are masked as [email] and [phone]."]
     open(os.path.join(OUT, "INDEX.md"), "w", encoding="utf-8").write("\n".join(idx) + "\n")
     for r in rows:
         print(r[5], r[1])
