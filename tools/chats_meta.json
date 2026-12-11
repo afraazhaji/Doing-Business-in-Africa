@@ -1,0 +1,103 @@
+{
+ "0dd2ba71-75e0-447a-9347-4faed0a93f40": {
+  "summary": "Summary of Deloitte's 'Data as a Strategic Asset' (four-phase journey) plus answers to a few end-of-class quiz questions on it.",
+  "session": null,
+  "takeaways": [
+   "**[deliverable]** Chat dated 2026-09-14, the day Deliverable 2 was due; Claude summarized the Deloitte AI Institute paper 'Data as a Strategic Asset' (Brashear, Black, Sharma, 2021) and then answered screenshot quiz questions (question text not in the export, only the answers).",
+   "Core thesis: data is an appreciating asset that generates returns, not a costly byproduct; most firms modernize infrastructure and then stall because governance, data products, talent and ownership are weak.",
+   "Four phases: (1) laying the foundation (governance, common taxonomy, cloud data lakes, change drivers), (2) productization (data services/products, data owners, whole-workforce training), (3) monetization (data stewards, data fluency, direct sales or performance gains), (4) strategic application (AI-ready, third-party data ecosystems).",
+   "Four next-step guidelines: form with function, move fast sustainably, build capabilities and implement disruptive tools, focus on the future.",
+   "Quiz answer given: the course slide's opening point is 'the current hype and scale around data generation, which the following slides then complicate'; Claude flagged that the course slides, not the PDF, were the source and could not fully verify."
+  ]
+ },
+ "4ac72e4a-2b5e-4ca3-bd3a-82ba84fabd61": {
+  "summary": "Capital Bikeshare case briefing and Colab pandas analysis: 76% member share, rentals down 2% year on year, 5pm peak 1,117 per hour, summer double winter.",
+  "session": 6,
+  "takeaways": [
+   "**[deliverable]** Written 2026-09-28 (Deliverable 4 due that day). Case: Capital Bikeshare (Ivey 9B21E008, Nov 2018, DDOT planner Aaron Goldbeck weighing 40 new stations); data is 17,466 hourly rows, Oct 2016 to Sep 2018 (17 columns, includes member and total rental).",
+   "Case facts for quizzes: launched 2010, first US public-private bike share, 4,300+ bikes, 500 stations, 8,635 docks, first 30 minutes free, five membership types, Lyon Velo'v was 2001 (Claude corrected its own earlier 2005), Capital Bikeshare is generation 3 (docked smart-card systems).",
+   "Cleaning: no missing values or duplicates; 2 rows with pressure = 0 dropped; new column casual = rental - member. Code uses only class tools (read_csv, describe, isna, filters, dict + plt.bar) plus one new idea, groupby.",
+   "Findings: members 75.6% of rentals (casual 24.4%); total rentals fell about 2% in year 2 while member share rose 74% to 78%; summer averages about 546 rentals/hour vs winter about 254; casual share peaks in April and July (about 31%) and is about 11% in winter, so target promotions at casual riders in spring.",
+   "Hourly pattern: weekday peaks at 8am and 5-6pm (5pm = 1,117 across all days, 1,277 weekdays only; 6pm 901; 8am 825); weekends peak 1-3pm; casual share is 40% on weekends vs 19% on weekdays.",
+   "Weather: rain cuts demand from about 428 to about 160 per hour; temperature correlates +0.44 with rentals, humidity -0.30; weather category 4 looks high (394) only because it includes haze on hot days; hot hours are confounded with summer afternoons.",
+   "Quiz answers worked out: matplotlib labels are plt.title / plt.xlabel / plt.ylabel; Goldbeck works at DDOT; the system spans DC plus 5 neighbouring jurisdictions."
+  ]
+ },
+ "5121b0b7-f393-45e1-8faa-7490fc758c11": {
+  "summary": "Sessions 7-8 loan-default study: logistic regression and SVM notebooks run, cost-based thresholds, confusion-matrix metrics, then a 13-question quiz answered.",
+  "session": [
+   7,
+   8
+  ],
+  "takeaways": [
+   "**[deliverable]** Written 2026-10-07 (Deliverable 5 due that day). Claude read the Session 7 and 8 slides and notebooks (Logistic_Regression.ipynb plus loan CSV) and answered multiple-choice quiz questions.",
+   "Logistic regression: p = 1/(1+e^-z), z is the log-odds, p = 0.5 at z = 0; slides' example z = -1.0 + 0.5*LatePayments - 0.1*YearsInBusiness gives 37.8% for 2 late payments and 5 years. Linear fits on 0/1 data predict below 0 and above 1.",
+   "Loan data: 3,000 loans, 24.1% default (722); fitted intercept -0.97, late payments +0.52, years in business -0.10. Cost-based threshold t* = C_FP/(C_FP + C_FN); with a 10x cost on missed defaults t* is about 0.09 (not 0.5).",
+   "Evaluation recipe: 75/25 stratified split (random_state=42; 2,250 train / 750 test), fit on training only, judge on the test set. At t = 0.09 the test matrix is [[55, 515], [2, 178]]: recall 0.989, specificity 0.096, precision 0.257, accuracy 0.311.",
+   "SVM (Session 8): maximize the margin; support vectors define the line; C is the error tolerance penalty (small underfits, large overfits); RBF kernel gives curves; gamma small underfits, large overfits; always StandardScaler, fit on train and only transform test.",
+   "SVC(kernel='rbf', C=1, gamma=0.1, class_weight={0:1, 1:10}) gives test matrix [[19, 551], [0, 180]]: recall 1.0, specificity 0.033, accuracy 0.265; 1,881 of 2,250 training loans were support vectors (heavy class overlap).",
+   "Accuracy trap: if 5% of loans default, 'approve everyone' is 95% accurate with recall 0. A false negative here is approving a loan that later defaults."
+  ]
+ },
+ "98054e37-434c-49bf-9399-ae2fa1340ef1": {
+  "summary": "Session 9 study: GloVe word-embedding arithmetic and GPT-2 text generation (greedy, top-k, top-p, temperature), then quiz answers on transformers.",
+  "session": 9,
+  "takeaways": [
+   "**[deliverable]** Written 2026-10-19 (Deliverable 6 due that day). Claude went through two Colab notebooks (word embeddings, build GPT-2) and answered about 8 screenshot quiz questions.",
+   "Embeddings: gensim glove-wiki-gigaword-50 (50-dim vectors, about 400K lowercase words); most_similar uses cosine similarity; king - man + woman gives queen (0.852); merkel - germany + canada gives chretien (0.683), old because training text is dated.",
+   "GPT-2 generation: tokens are byte-level BPE pieces, not words; greedy (do_sample=False) is deterministic and repetitive; sampling uses top_k=10 and top_p=0.95 (nucleus), temperature scales randomness, set_seed(18) makes it repeatable; repetition_penalty=1.2.",
+   "Pipeline: token embedding, attention (the only place tokens share context), MLP layers, unembedding (LM head, 50,257 logits for GPT-2), softmax to probabilities, pick a token, append, repeat (autoregressive).",
+   "Quiz points: coffee 32% vs tea 29% means the model is uncertain; LLMs hallucinate because they always output a plausible next token even when knowledge is old or missing; static embeddings give one vector per word, attention gives context-specific meaning."
+  ]
+ },
+ "3d797073-aa31-4165-9b49-f224e9397c0b": {
+  "summary": "Scholastic Travel Company retention case, Parts A and B: logistic baseline (AUC 0.86, 80% accuracy) and missing NPS data as a signal, with notebooks built.",
+  "session": [
+   11,
+   12
+  ],
+  "takeaways": [
+   "**[deliverable]** Written 2026-11-02 (Part A) and 2026-11-04 (Part B); STC retention modeling case (UVA-QA-0864). Claude built STC_part_B.ipynb that extends the student's Part A code; case has no printed questions, so assignment questions were not known.",
+   "Data: 2,389 school groups; target lost (1 = not retained, the reverse of the case's Retained.in.2012); 39.3% lost (938), so always predicting retained is 61% accurate. Predictors: non_annual, new_customer, single_grade_trip, frp_active, tuition.",
+   "Part A logistic odds ratios: non_annual 12.1, new_customer 4.6, single_grade_trip 0.33, frp_active 0.96 per traveller, tuition not significant (p = 0.18); share lost: non-annual 84.0%, new 65.1%, single-grade 19.4%, existing and annual only 16.1%. Part A test setup: test_size=0.4, random_state=0, threshold 0.6, matrix [[519, 62], [139, 236]].",
+   "Part B adds nps_2008-2011 (with blanks) and reached_10/20/35 flags. Blank NPS is informative: share lost is 63.3% with 0 answered years, 22.7% with 3, 8.9% with 4; only 562 groups have all four scores, and statsmodels would silently drop the rest.",
+   "Part B features that keep gaps: n_responses, avg_nps (filled with mean), any_low (min <= 6). Test results at 0.6: baseline AUC 0.843 / accuracy 79.0%; everything 0.859 / 80.4% (precision 80.3%, recall 66.4%). Gain is real but small and comes mostly from n_responses.",
+   "Threshold trade-off: 0.4 flags 437 groups, catches 80% of leavers at 69% precision; 0.6 flags 310, catches 66% at 80% precision. Case defines NPS detractors as 5 or below, convention is 6 or below.",
+   "**[project]** The missing-values-as-signal and compare-on-the-same-test-set patterns are reusable for the group project's modelling and write-up."
+  ]
+ },
+ "5438b5a9-01d1-475b-a126-b16e26e8aea8": {
+  "summary": "Session 13 decision-tree study on Titanic: mixing (Gini) splits, depth-3 tree at 78.5% test accuracy, overfitting, instability, then quiz answers.",
+  "session": 13,
+  "takeaways": [
+   "**[deliverable]** Written 2026-11-09 (Deliverable 7 due that day). Claude read the notebook, titanic.csv (891 passengers) and the class Google Doc, then answered about 9 quiz questions.",
+   "Mixing = 2p(1-p) (two-class Gini): whole data 0.47 (survival 0.384), split on gender 0.33, on class 0.42, so gender is the root split; the tree searches for the biggest drop in mixing one split at a time.",
+   "Setup: Age 177 missing filled with median 28 (always validate after imputing); female dummy; 75/25 split stratified on Survived, random_state=42 (668 / 223); predictors Pclass, female, Age, SibSp, Parch, Fare.",
+   "DecisionTreeClassifier(max_depth=3): test matrix [[131, 6], [42, 44]], accuracy 0.785, precision 0.88. Unlimited depth: depth 22, 160 leaves, test accuracy falls to 75.3% (overfitting).",
+   "Concepts for quizzes: depth = questions on the longest root-to-leaf path; higher min_samples_leaf gives a simpler tree; trees make axis-parallel rectangular regions; splits are scale-invariant (thresholds on one feature); trees are unstable (small data change can alter top splits), which motivates forests."
+  ]
+ },
+ "1f832e54-0731-454f-a4b2-abb8e11dafb9": {
+  "summary": "Session 14 review of trees, random forests and gradient boosting on Titanic, with one quiz answer on why forests fix overfitting.",
+  "session": 14,
+  "takeaways": [
+   "**[deliverable]** Written 2026-11-16 (Deliverable 8 due that day). Claude summarized the notebook plus class notes, saved them to the project knowledge doc decision-trees-forests-boosting.md, and answered one quiz question.",
+   "Random forest: 500 full-depth trees on resampled data, predictions averaged; feature importance low to high: Parch 0.040, SibSp 0.050, Pclass 0.092, Age 0.250, female 0.272, Fare 0.296.",
+   "Gradient boosting: 100 shallow trees (max_depth=3), built in sequence, each fixing earlier errors, learning_rate=0.1.",
+   "Test results (223 passengers): random forest accuracy 0.785, precision 0.750, recall 0.663, specificity 0.861; boosting 0.803, 0.800, 0.651, 0.898. Boosting wins on accuracy, precision, specificity; the forest is slightly higher on recall.",
+   "Quiz answer: a forest fixes single-tree overfitting by averaging many different trees, not by shrinking each one. Rule of thumb: min_samples_leaf about 50, never below 25."
+  ]
+ },
+ "d1b544b9-2bec-4ad0-9b46-5f05a986ad54": {
+  "summary": "Session 16 neural network study on Titanic and digits (MLP, 81 weights, 0.767 test accuracy), then a terse-answer run through a cumulative quiz.",
+  "session": 16,
+  "takeaways": [
+   "**[deliverable]** Written 2026-11-25 (bonus-grade deliverable due that day). Claude re-ran Neural_Networks.ipynb, wrote claude/neural-networks.md as project knowledge, then at Afraaz's request gave answers only, about 20 quiz questions across the course. It declined to pick an answer on a question asking about the student's own participation.",
+   "Titanic MLP: MLPClassifier(hidden_layer_sizes=(10,), max_iter=1000, random_state=42), StandardScaler fit on train only, converged after 365 epochs; 6x10+10 + 10+1 = 81 weights. Test accuracy 0.767 at threshold 0.5 (recall 0.605) and 0.776 at 0.4 (recall 0.674), versus 0.785 random forest and 0.803 boosting.",
+   "Digits: 1,797 images of 8x8 = 64 pixels, 100 hidden neurons, 7,510 weights, accuracy 0.98 (9 errors of 450), class 8 hardest.",
+   "Google Doc 'Data Science Notes' had wrong formulas for accuracy, recall and specificity and no neural network section (flagged on 2026-11-25).",
+   "Quiz answers covered the whole course: boosting too many trees can chase noise; scaling matters for networks (weighted sums) not trees; epoch = one pass over training data; random_state makes results repeatable; stratify keeps the same default share in train and test; accuracy 98% with recall 0% when 2% default and all are predicted good; GPT = Generative Pre-trained Transformer; embeddings encode meaning numerically.",
+   "**[project]** The project knowledge docs (neural-networks.md, decision-trees-forests-boosting.md) hold the Titanic model comparison that can anchor project model choices."
+  ]
+ }
+}
