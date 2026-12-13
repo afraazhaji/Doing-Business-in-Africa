@@ -6038,8 +6038,8 @@
  {
   "path": "course/INDEX.md",
   "kind": "md",
-  "bytes": 808,
-  "approx_tokens": 202,
+  "bytes": 815,
+  "approx_tokens": 203,
   "title": "Course index",
   "summary": "Entry point for the course layer: syllabus, eleven sessions and the Canvas assignments.",
   "type": "index",
@@ -6151,8 +6151,8 @@
  {
   "path": "course/sessions/02-challenges-dangote.md",
   "kind": "md",
-  "bytes": 3351,
-  "approx_tokens": 837,
+  "bytes": 3417,
+  "approx_tokens": 854,
   "title": "Session 2: Challenges of doing business in Africa (Dangote)",
   "summary": "Why firms fail or win in weak-institution Africa: Virgin Nigeria's collapse versus Dangote's integrated model, with Group 1's small business story. No recording captured.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 904,
-  "approx_tokens": 226,
+  "bytes": 928,
+  "approx_tokens": 232,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6303,6 +6303,18 @@
   "session": 1,
   "text_sibling": null,
   "source": "course/sessions/01-context-of-africa.md"
+ },
+ {
+  "path": "course/study/session-02-study.md",
+  "kind": "md",
+  "bytes": 8556,
+  "approx_tokens": 2139,
+  "title": "Study doc, Session 2: Challenges of doing business in Africa",
+  "summary": "Exam study sheet for Session 2: Virgin Nigeria's failure versus Dangote's integration, the obsolescing bargain, the professor's 11-item checklist, keywords, answer patterns, self-test.",
+  "type": "session",
+  "session": 2,
+  "text_sibling": null,
+  "source": "course/sessions/02-challenges-dangote.md"
  },
  {
   "path": "course/syllabus.md",

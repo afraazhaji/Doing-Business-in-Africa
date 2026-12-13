@@ -38,5 +38,6 @@ Thu Sep 17, 2026, 8:00 am ET. Dates live in [STATUS](../../STATUS.md).
 
 ## Related
 
+- Exam study doc: [Session 2 study](../study/session-02-study.md)
 - Study chat: [Virgin Nigeria's collapse and institutional weakness](../../chats/2026-09-17-virgin-nigeria-s-collapse-and-institutional-weakness.md)
 - Concepts: [infrastructure-gaps](../../concepts/infrastructure-gaps.md), [fdi-and-development-effects](../../concepts/fdi-and-development-effects.md)
