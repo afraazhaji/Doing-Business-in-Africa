@@ -37,5 +37,6 @@ Thu Sep 10, 2026, 8:00 am ET (Canvas calendar). Dates and grades live in [STATUS
 
 ## Related
 
+- Exam study doc: [Session 1 study](../study/session-01-study.md)
 - Study chat: [Africa's economic horizon analysis](../../chats/2026-09-10-africa-s-economic-horizon-analysis.md)
 - Exam angle: [session-themes](../../exam/session-themes.md)

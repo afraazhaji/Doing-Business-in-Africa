@@ -1,0 +1,24 @@
+---
+type: index
+title: Study docs index
+summary: One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.
+updated: 2026-12-13
+---
+
+# Study docs
+
+One study doc per session, written while studying for the final exam ([STATUS](../../STATUS.md)). Each holds: my takeaways, key takeaways, keywords, answer patterns, self-test.
+
+| # | Session | Study doc |
+|---|---|---|
+| 1 | Context of Africa | [session-01-study](session-01-study.md) |
+| 2 | Challenges: Dangote | not yet written |
+| 3 | Opportunities: JTD | not yet written |
+| 4 | Regional integration | not yet written |
+| 6 | FDI entry: Mahindra | not yet written |
+| 7 | Managing operations | not yet written |
+| 8 | Risks: McKinsey | not yet written |
+| 9 | CSR: Barrick | not yet written |
+| 10 | Recap | not yet written |
+
+Session note index: [sessions](../sessions/INDEX.md).

@@ -6038,8 +6038,8 @@
  {
   "path": "course/INDEX.md",
   "kind": "md",
-  "bytes": 728,
-  "approx_tokens": 182,
+  "bytes": 808,
+  "approx_tokens": 202,
   "title": "Course index",
   "summary": "Entry point for the course layer: syllabus, eleven sessions and the Canvas assignments.",
   "type": "index",
@@ -6139,8 +6139,8 @@
  {
   "path": "course/sessions/01-context-of-africa.md",
   "kind": "md",
-  "bytes": 3045,
-  "approx_tokens": 761,
+  "bytes": 3111,
+  "approx_tokens": 777,
   "title": "Session 1: Discovering the context of Africa",
   "summary": "Syllabus walk-through, then the critical facts of Africa's business environment: informal economy, Ubuntu, culture, and McKinsey's growth outlook. No recording or slides captured.",
   "type": "session",
@@ -6279,6 +6279,30 @@
   "session": null,
   "text_sibling": null,
   "source": null
+ },
+ {
+  "path": "course/study/INDEX.md",
+  "kind": "md",
+  "bytes": 904,
+  "approx_tokens": 226,
+  "title": "Study docs index",
+  "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
+  "type": "index",
+  "session": null,
+  "text_sibling": null,
+  "source": null
+ },
+ {
+  "path": "course/study/session-01-study.md",
+  "kind": "md",
+  "bytes": 6648,
+  "approx_tokens": 1662,
+  "title": "Study doc, Session 1: Discovering the context of Africa",
+  "summary": "Exam study sheet for Session 1: my takeaways, key takeaways checked against the readings, keyword glossary, answer patterns and self-test. Informality, Ubuntu, culture, 54 markets.",
+  "type": "session",
+  "session": 1,
+  "text_sibling": null,
+  "source": "course/sessions/01-context-of-africa.md"
  },
  {
   "path": "course/syllabus.md",
