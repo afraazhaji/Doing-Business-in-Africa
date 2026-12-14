@@ -6211,8 +6211,8 @@
  {
   "path": "course/sessions/07-managing-operations-white-gold.md",
   "kind": "md",
-  "bytes": 2784,
-  "approx_tokens": 696,
+  "bytes": 2851,
+  "approx_tokens": 712,
   "title": "Session 7: Managing operations, negotiating and conflict (White Gold in Benin)",
   "summary": "Operating in Africa: HBR on succeeding there, IESE's five pillars, Tanzanian coping strategies, and the CBT cotton-supply crisis in Benin. Group 5's story. Recording locked.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1230,
-  "approx_tokens": 307,
+  "bytes": 1254,
+  "approx_tokens": 313,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6391,14 +6391,26 @@
  {
   "path": "course/study/session-06-study.md",
   "kind": "md",
-  "bytes": 8460,
-  "approx_tokens": 2115,
+  "bytes": 9144,
+  "approx_tokens": 2286,
   "title": "Study doc, Session 6: FDI entry strategies and locations",
   "summary": "Exam study sheet for Session 6: entry modes, what the three readings say about choosing them, the Mahindra South Africa case, answer pattern and self-test.",
   "type": "session",
   "session": 6,
   "text_sibling": null,
   "source": "course/sessions/06-fdi-entry-mahindra.md"
+ },
+ {
+  "path": "course/study/session-07-study.md",
+  "kind": "md",
+  "bytes": 8149,
+  "approx_tokens": 2037,
+  "title": "Study doc, Session 7: Managing operations in Africa",
+  "summary": "Study sheet for Session 7: HBR imagination and commitment, the five pillars, Hansen's coping strategies, the White Gold in Benin case, answer pattern, self-test.",
+  "type": "session",
+  "session": 7,
+  "text_sibling": null,
+  "source": "course/sessions/07-managing-operations-white-gold.md"
  },
  {
   "path": "course/syllabus.md",

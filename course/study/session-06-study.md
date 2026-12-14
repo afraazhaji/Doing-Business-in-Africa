@@ -18,6 +18,11 @@ Entry mode and location are decisions about **risk, commitment, control and fit*
 
 **Context (class notes):** the world went from a Triad (USA, Europe, Japan) to multipolar FDI. Africa's share of global FDI flows rose from 7.8% (2013) to 17.1% (2014) per EY, as cited in Lu et al.
 
+## My takeaways (my words, checked against the sources)
+
+1. **There are different modes of entry, and the choice changes the risk and the chance of success.** Right. Modes trade off commitment, control, speed and risk. No mode is best everywhere: Chen (institutions improving vs factor markets), Lu (political hazard), Oguji (unsure target or market), Mahindra (volume).
+2. **Decisions before entering heavily shape risk and success.** Right, with refinements: a mode moves risk around (a JV shares it but adds partner risk); location, partner and timing matter too; **staging** manages it; and success also depends on what happens after entry (Virgin Nigeria, Dangote in Tanzania).
+
 ## 1. The entry-mode menu
 
 Export or import (Mahindra's start), contract assembly, own plant (greenfield), joint venture, and acquisition: **partial** (less than 100%, at least 15%, no legal option to buy the rest), **staged** (phased, with call options or earn-outs toward full ownership), **full** (100%).

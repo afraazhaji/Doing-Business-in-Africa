@@ -30,4 +30,6 @@ Thu Nov 5, 2026, 8:00 am ET. Group 5's small business story.
 
 ## Related chats
 
+- Exam study doc: [Session 7 study](../study/session-07-study.md)
+
 - [Session 7 readings summary](../../chats/2026-11-05-session-7-readings-summary.md) (also drafts of in-class contributions, for example on Dangote's tips)
