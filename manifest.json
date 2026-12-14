@@ -6187,8 +6187,8 @@
  {
   "path": "course/sessions/05-group-project-presentations.md",
   "kind": "md",
-  "bytes": 1547,
-  "approx_tokens": 386,
+  "bytes": 1614,
+  "approx_tokens": 403,
   "title": "Session 5: Group project presentations",
   "summary": "All six groups presented first-draft group projects. Group 6 presented Agnico Eagle in Ghana and was told 12 of 15.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1068,
-  "approx_tokens": 267,
+  "bytes": 1146,
+  "approx_tokens": 286,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6363,6 +6363,18 @@
   "session": 4,
   "text_sibling": null,
   "source": "course/sessions/04-regional-integration-afcfta.md"
+ },
+ {
+  "path": "course/study/session-05-study.md",
+  "kind": "md",
+  "bytes": 6500,
+  "approx_tokens": 1625,
+  "title": "Study doc, Session 5: Group project presentations",
+  "summary": "Study sheet for Session 5: the country-and-industry method (PESTEL, CAGE, Five Forces), the go/no-go structure, and Group 6's Ghana recommendation as a model.",
+  "type": "session",
+  "session": 5,
+  "text_sibling": null,
+  "source": "course/sessions/05-group-project-presentations.md"
  },
  {
   "path": "course/syllabus.md",

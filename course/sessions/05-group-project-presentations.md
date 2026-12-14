@@ -23,3 +23,5 @@ Thu Oct 8, 2026, 8:00 am ET. Project title: "Doing Business in Africa". Groups 1
 ## Relevance to the exam
 
 The professor wants "country and industry" macro-level analysis, not firm-level. Entry-mode analysis was removed from Group 6's report on his say-so. See [format-and-strategy](../../exam/format-and-strategy.md) for how that connects to exam answers.
+
+- Exam study doc: [Session 5 study](../study/session-05-study.md)
