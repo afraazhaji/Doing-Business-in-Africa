@@ -9,7 +9,7 @@ Everything an agent can help with is in scope: exam prep, quizzing me, explainin
 
 1. [STATUS.md](STATUS.md): the exam, what is submitted, gaps.
 2. The folder's `INDEX.md`: one line per file with a summary.
-3. The one file you need. Notes stay under about 8 KB; longer content is split into `.parts/`.
+3. The one file you need. Notes can be as long as they need to be.
 
 | Looking for | Go to |
 |---|---|
