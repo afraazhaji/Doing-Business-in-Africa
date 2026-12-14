@@ -17,6 +17,21 @@ Closed book, so learn this and rebuild it on the page. Rules from the professor:
 1. **Who decides, and what?** Name the firm, the country, the sector and the choice (enter, stay, exit, partner, integrate, respond to a crisis).
 2. **Mark the case** with tags: **I** institutional gap, **G** government or political, **C** community or culture, **P** partner or people, **M** money or currency, **X** ethics or legal. Then read the six questions and match tags to questions.
 3. **Session title check:** which theme is this (context, challenges, opportunities, integration, entry, operations, risk, CSR)? Name it in your first line.
+4. **Read for signals.** Underline what you see, then jump to the step. Pick the one or two that bind; you do not need all of them.
+
+| Signal in the case | Meaning | Go to |
+|---|---|---|
+| Big market, growth numbers, a rival entering | Opportunity, uneven geography | Step 2 |
+| A new country or industry to judge | Environment and industry scan | Step 3 |
+| Outages, slow permits, weak courts, informal trade | Institutional gaps | Step 4 table |
+| A deal that depends on a minister or one leader; a coming election | Political dependence, obsolescing bargain | Step 5 |
+| A mandated or well-connected partner; a payment with no clear work; a hinted "fee"; a partner nobody can explain | Red flags, moral responsibility | Step 5, McKinsey, partner vetting |
+| Protests, community, staff or union friction, language | Social licence, Ubuntu, culture | Step 6 |
+| A supplier breaking terms, scarce inputs, a hard exit | Control the source, skin in the game | Step 7, White Gold |
+| A choice between building, buying, partnering or waiting | Entry form and staging | entry-mode-decision-guide |
+| Revenue in a volatile or colonially pegged currency | Currency risk | Step 4 table, Step 5 risk map |
+
+Worked practice answers for partner and bribery pressure: [practice-questions](practice-questions.md), questions 5 to 8.
 
 ## Step 2. Is the opportunity real? (Session 3)
 

@@ -6475,8 +6475,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 10853,
-  "approx_tokens": 2713,
+  "bytes": 12173,
+  "approx_tokens": 3043,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",
