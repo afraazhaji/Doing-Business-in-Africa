@@ -20,25 +20,26 @@ Closed book, so learn this and rebuild it on the page. Rules from the professor:
 
 ## Step 2. Diagnose institutional weaknesses
 
-Find each gap, state its cost, pick a response. The 11-item list is the professor's slide ([Session 2](../course/sessions/02-challenges-dangote.md)); the extra rows are from later sessions.
+Find each gap, state its cost, pick a fix. The 11-item list is the professor's slide ([Session 2](../course/sessions/02-challenges-dangote.md)); extra rows are from later sessions. **Solutions seen:** D = a firm did it, S = a reading or exhibit says it, C = class proposed it. Full detail: [case-solutions-bank](case-solutions-bank.md).
 
-| Gap to spot | Typical symptom | Response | Example |
-|---|---|---|---|
-| Weak legal enforcement | Contracts ignored, slow courts (3 to 5 years) | Incentive-proof deals, staged capital, treaty or ratified terms | Virgin's terminal deal; White Gold suppliers |
-| Property rights | Land or licence disputes | Community agreement, written title, partner | White Gold; Cameroon plant stoppage |
-| Policy uncertainty | New government drops promises | Ties to the next government, no single-leader dependence | Dangote Tanzania gas |
-| Electricity | Outages, generators | Captive power, flexible fuel | Dangote power plants |
-| Transport and logistics | Roads, ports, borders | Own fleet, hubs, regional routes | Dangote 12,000 trucks; Benin transit |
-| Information disclosure | Poor data, hidden owners | Local partner, due diligence, on-the-ground research | McKinsey partner vetting |
-| Skills | Few managers and technicians | Train, subcontract locally, partner with schools | JTD |
-| Credit and start-up cost | No loans, slow registration | Own capital, supplier credit, local partners | Mudida and Lago finance pillar |
-| Tax burden / corruption | Bribes, informal payments | Integrity limits, no direct billing, escalate red flags | McKinsey; Session 8 |
-| Low cross-border trade | Tariffs, non-tariff barriers, language | AfCFTA, regional hub, bridge language | Songwe; Kiswahili case |
-| Informality | Cash, unregistered suppliers and shops | Adapt, use as distribution, formalise gradually | Indomie; Makochekanwa |
-| Currency / repatriation | Devaluation, controls | Local-currency costs, hedge, stage profits | 1995 CFA franc devaluation |
-| Social licence | Protests despite permits | Consult, share benefits, fix harm, write it down | Barrick vs JTD |
+| Gap to spot | Symptom | Solutions seen in the cases |
+|---|---|---|
+| Weak legal enforcement | Contracts ignored, slow courts (3 to 5 years) | C: deals that survive the incentive shift; staged capital; treaty or ratified terms (Agnico). D: Dangote held out 42 months for Benue. Failure: Virgin's terminal deal |
+| Property rights | Land or licence disputes | C: community agreement before capital. D: Dangote built Cameroon plant despite a stoppage. White Gold: suppliers sold elsewhere |
+| Policy uncertainty | New government drops promises | D: Dangote renegotiated Tanzania gas, turbines late 2018. C: ties at several levels, never one leader. S: scan and bargain with each new government (Amankwah-Amoah) |
+| Electricity | Outages, generators | D: Dangote captive power plants, coal-or-gas flexibility, own coal mines |
+| Transport, logistics | Roads, ports, borders | D: 12,000 trucks, truck assembly JV; accepted trackers in Benin. Option: regional hub (Mahindra) |
+| Information, hidden owners | Opaque partners | S: partner with well-connected locals (Mudida). McKinsey failed: no vetting |
+| Skills | Few managers, technicians | D: JTD master-apprentice training, local subcontracting. S: partner with schools (Mudida) |
+| Credit, start-up cost | No loans, slow registration | S: partner with locals, consider acquiring mid-sized local firms (Mudida). D: JTD self-funded for six years |
+| Corruption, partners | Bribes, mandated partners | D (McKinsey): apology, repayment, exit state work, risk committee. C: vet owners, no direct billing, audit rights, escalate red flags |
+| Low cross-border trade, language | Non-tariff barriers, many languages | S: AfCFTA, common language (Kiswahili, 25-year roadmap), regional hub |
+| Informality | Cash, informal suppliers and shops | C: hire from, sell to, buy from it, formalise later. S: Indomie's local brand and on-foot distribution. Failure: Uber and cash |
+| Supplier or contract failure | Suppliers sell elsewhere | S: buy from other countries or invest upstream and train growers (White Gold). Exit is hard |
+| Currency, repatriation | Devaluation, controls | C: 1995 CFA franc devaluation halved the currency. Mine: local-currency costs, hedging |
+| Social licence | Protests despite permits | D (JTD): "family", roads, local subcontracts. C (Barrick): town halls, liaisons, community seats, no riot police. S: move from transactional to transformational |
 
-**General responses to any gap:** integrate (Dangote), partner (with vetting), avoid, diversify, or stage the commitment. **Trade-offs:** capital, focus, speed, control.
+**General fixes for any gap:** integrate (Dangote), partner with vetting, avoid, diversify, or stage the commitment. **Trade-offs:** capital, focus, speed, control.
 
 ## Step 3. Government and political check
 
@@ -89,12 +90,8 @@ If a question has two parts, give each part its own letters. Three or four of th
 
 ## Pitfalls
 
-- Starting with definitions or numbers instead of the decision.
-- A bare yes or no (earns about 25 to 30%).
-- Citing a case with no named fact. One fact per example.
-- Treating Africa as one place or Ubuntu as universal.
-- Forgetting to restate the question.
+Starting with definitions instead of the decision; a bare yes or no (about 25 to 30%); a case with no named fact; treating Africa as one place or Ubuntu as universal; not restating the question.
 
 ## Related
 
-[case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [five pillars](../concepts/five-pillars-of-managing-in-africa.md) · [CAGE](../concepts/cage-distance.md) · [political risk](../concepts/political-risk-and-connections.md) · [social licence](../concepts/social-license-to-operate.md) · [partners](../concepts/partner-selection-and-local-partners.md) · [entry modes](../concepts/market-entry-modes-and-staging.md) · [institutions](../concepts/institutions-and-institutional-voids.md)
+[case-solutions-bank](case-solutions-bank.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [five pillars](../concepts/five-pillars-of-managing-in-africa.md) · [CAGE](../concepts/cage-distance.md) · [political risk](../concepts/political-risk-and-connections.md) · [social licence](../concepts/social-license-to-operate.md) · [partners](../concepts/partner-selection-and-local-partners.md) · [entry modes](../concepts/market-entry-modes-and-staging.md) · [institutions](../concepts/institutions-and-institutional-voids.md)
