@@ -6331,8 +6331,8 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 1010,
-  "approx_tokens": 252,
+  "bytes": 1154,
+  "approx_tokens": 288,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
@@ -6363,6 +6363,18 @@
   "session": 10,
   "text_sibling": null,
   "source": "cases/INDEX.md"
+ },
+ {
+  "path": "exam/case-solutions-bank.md",
+  "kind": "md",
+  "bytes": 6503,
+  "approx_tokens": 1625,
+  "title": "Solutions bank: what firms did and what the class proposed, by problem",
+  "summary": "Solutions seen in the course cases grouped by problem type, marked as actual firm action, class proposal or inference, with the case to cite.",
+  "type": "exam",
+  "session": 10,
+  "text_sibling": null,
+  "source": "exam/case-lessons-cheatsheet.md"
  },
  {
   "path": "exam/format-and-strategy.md",
