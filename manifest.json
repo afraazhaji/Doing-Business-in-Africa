@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1014,
-  "approx_tokens": 253,
+  "bytes": 1068,
+  "approx_tokens": 267,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6329,6 +6329,18 @@
   "source": "course/sessions/03-opportunities-jtd.md"
  },
  {
+  "path": "course/study/session-04-barriers-playbook.md",
+  "kind": "md",
+  "bytes": 5307,
+  "approx_tokens": 1326,
+  "title": "Session 4 barriers playbook: how to spot trade problems and fix them",
+  "summary": "Warning signs that cross-border trade will be costly, and fixes at bloc, industry and firm level, drawn from Songwe, the Kiswahili article and the cases.",
+  "type": "session",
+  "session": 4,
+  "text_sibling": null,
+  "source": "course/study/session-04-study.md"
+ },
+ {
   "path": "course/study/session-04-deep-dive.md",
   "kind": "md",
   "bytes": 9296,
@@ -6343,8 +6355,8 @@
  {
   "path": "course/study/session-04-study.md",
   "kind": "md",
-  "bytes": 6746,
-  "approx_tokens": 1686,
+  "bytes": 7745,
+  "approx_tokens": 1936,
   "title": "Study doc, Session 4: Regional integration and trade",
   "summary": "Exam study sheet for Session 4: the integration ladder, AfCFTA's aims, gains and risks, non-tariff barriers, the Kiswahili common-language framework, keywords and self-test.",
   "type": "session",

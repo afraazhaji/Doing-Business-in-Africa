@@ -16,6 +16,13 @@ Session note: [Session 4](../sessions/04-regional-integration-afcfta.md). A subs
 
 Africa is fragmented into small markets, so AfCFTA aims to pool them. But **tariffs are the smaller problem**. Non-tariff barriers, infrastructure and language decide whether it works.
 
+## My takeaways (my words, checked against the sources)
+
+1. **The session is about free trade agreements and removing barriers to cross-border trade.** Right, with a refinement: cutting tariffs is only the first rung. AfCFTA is a free trade area, and the larger costs are non-tariff (about 14.3% vs a 6.9% average tariff).
+2. **NTBs are the roadblocks importers and exporters face, not the border itself.** Right: certificates and re-testing, but also standards, slow customs, infrastructure and language, at and behind the border.
+3. **A political union is the end stage, like the US states.** A good illustration of the end point; the US is a federation. The EU is only a partial case. (general knowledge)
+4. **Language is a barrier too** (Kiswahili article), and **benefits come with costs and doubts:** modest GDP gain (0.5% by 2045), lost tariff revenue, weak implementation history.
+
 ## 1. The integration ladder (my class notes)
 
 Free trade area, then customs union, common market, economic union, political union (each stage contains the one before). **AfCFTA is a free trade area:** tariffs fall among members, but each keeps its own external tariffs. Name the stage before arguing.
@@ -79,6 +86,6 @@ Free trade area; customs union; common market; economic union; political union; 
 
 ## Links
 
-Deeper dive (ladder examples, NTBs, acronyms, phases, pillar examples): [session-04-deep-dive](session-04-deep-dive.md).
+Deeper dive (ladder examples, NTBs, acronyms, phases, pillar examples): [session-04-deep-dive](session-04-deep-dive.md). Warning signs and fixes for trade barriers: [session-04-barriers-playbook](session-04-barriers-playbook.md).
 
 [regional integration](../../concepts/regional-integration.md) · [language and culture](../../concepts/language-and-culture.md) · [54 markets](../../concepts/africa-54-markets.md) · [Mahindra](../../cases/mahindra-south-africa.md) · [Kenya](../../countries/kenya.md) · [Tanzania](../../countries/tanzania.md)
