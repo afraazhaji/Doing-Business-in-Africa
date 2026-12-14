@@ -6038,7 +6038,7 @@
  {
   "path": "course/INDEX.md",
   "kind": "md",
-  "bytes": 814,
+  "bytes": 815,
   "approx_tokens": 203,
   "title": "Course index",
   "summary": "Entry point for the course layer: syllabus, eleven sessions and the Canvas assignments.",
@@ -6247,8 +6247,8 @@
  {
   "path": "course/sessions/10-recap-learning-reports-exam-briefing.md",
   "kind": "md",
-  "bytes": 2329,
-  "approx_tokens": 582,
+  "bytes": 2393,
+  "approx_tokens": 598,
   "title": "Session 10: Recap, learning reports and the exam briefing",
   "summary": "Six groups presented learning reports; the professor briefed the final exam (new case, six questions, lettered answers) and closed on Africa versus China.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1370,
-  "approx_tokens": 342,
+  "bytes": 1412,
+  "approx_tokens": 353,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6439,14 +6439,26 @@
  {
   "path": "course/study/session-09-study.md",
   "kind": "md",
-  "bytes": 15420,
-  "approx_tokens": 3855,
+  "bytes": 16576,
+  "approx_tokens": 4144,
   "title": "Study doc, Session 9: Corporate social responsibility in Africa",
   "summary": "Study sheet for Session 9: the professor's CSR framing and lessons, the Barrick Tanzania case, the engagement ladder, eco-centric CSR, answer pattern, self-test.",
   "type": "session",
   "session": 9,
   "text_sibling": null,
   "source": "course/sessions/09-csr-barrick.md"
+ },
+ {
+  "path": "course/study/session-10-study.md",
+  "kind": "md",
+  "bytes": 9097,
+  "approx_tokens": 2274,
+  "title": "Study doc, Session 10: Recapitulation and the exam briefing",
+  "summary": "Study sheet for Session 10: the professor's exam briefing with fact checks, seven recurring themes, the corruption debate, a one-page course map, self-test.",
+  "type": "session",
+  "session": 10,
+  "text_sibling": null,
+  "source": "course/sessions/10-recap-learning-reports-exam-briefing.md"
  },
  {
   "path": "course/syllabus.md",
@@ -6487,8 +6499,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 13246,
-  "approx_tokens": 3311,
+  "bytes": 13678,
+  "approx_tokens": 3419,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",

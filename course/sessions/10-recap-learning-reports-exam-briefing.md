@@ -19,6 +19,10 @@ Thu Nov 26, 2026, 8:00 am ET. Recording: [2026-11-26](../../context/recordings/2
 3. **Corruption debate** after Group 4: the professor asked how a manager competes when rivals bribe and courts are corrupt. No clean answer; he noted home-country law (OECD countries, Canada, US) can prosecute foreign bribery. See [corruption-and-anti-bribery-law](../../concepts/corruption-and-anti-bribery-law.md).
 4. **Closing remarks:** Africa today resembles China 40 years ago (cheap labour, early joint-venture rules); he sketched the Thucydides trap in US-China relations, and argued that high birth rates are an obstacle to African development. Treat these as his views, not course theory.
 
+## Study doc
+
+[Session 10 study](../study/session-10-study.md)
+
 ## Professor logistics
 
 - Questions for him by email before the end of the first week of December; he is away after that but reachable by Zoom for emergencies during the exam.

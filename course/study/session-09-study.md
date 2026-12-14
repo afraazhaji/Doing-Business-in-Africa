@@ -16,6 +16,15 @@ Session note: [Session 9](../sessions/09-csr-barrick.md). Second session with a 
 
 **Legal is not the same as ethical or accepted.** In weak institutions, a company can follow every rule and still fail, because what matters is **social legitimacy** earned with the community. CSR is judged by real poverty alleviation, not by initiatives announced.
 
+## My takeaways (my words, checked against the sources)
+
+1. **Social legitimacy is earned when giving is focused and intentional, aimed at what the community needs and prioritises, not scattered initiatives that do not directly help.** Mostly right and supported by the case (projects without local ownership lost interest) and a student's point that initiatives can serve the board's image. Three additions:
+   - **How you find the priority matters as much as the priority.** The case quote: "very good projects... still unhappy... need serious engagement". Consultation comes first; focus follows.
+   - **Giving cannot cancel ongoing harm** (pollution, force, skipped safety).
+   - **Legitimacy needs shared control and consistency over time** (the transformational level; distrust lasts generations).
+2. **Formula (mine):** legitimacy = the right things (aligned with priorities) + the right way (consulted, shared control, local ownership) + no ongoing harm + sustained over time.
+3. **Barrick through Carroll's pyramid (outside the course):** it gave and relied on legal permission but neglected the ethical layer and consultation (section 6 below).
+
 ## 1. The professor's framing (recording)
 
 - **The paradox:** the richest countries in minerals are among the poorest, with weak institutions. The DRC is the richest in mineral resources and one of the poorest. Niger has uranium used by Western countries, yet over three quarters of its people lack electricity.

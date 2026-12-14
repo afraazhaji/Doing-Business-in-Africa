@@ -20,6 +20,6 @@ One study doc per session, written while studying for the final exam ([STATUS](.
 | 7 | Managing operations | [session-07-study](session-07-study.md), [skin in the game and CSR pyramid](session-07-skin-in-the-game.md) |
 | 8 | Risks: McKinsey | [session-08-study](session-08-study.md) |
 | 9 | CSR: Barrick | [session-09-study](session-09-study.md) |
-| 10 | Recap | not yet written |
+| 10 | Recap and exam briefing | [session-10-study](session-10-study.md) |
 
 Session note index: [sessions](../sessions/INDEX.md).

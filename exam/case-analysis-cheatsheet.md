@@ -87,6 +87,7 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 - **Connections are useful and expire.** They belong to a person or an administration, not the institution. Use them to enter, then protect the investment with owned assets, written agreements, and relationships at several levels. Cite Amankwah-Amoah (political capital depletes) and Dangote (lobbied, but also fought back).
 - **Never rely on one leader or one party.** Set integrity limits.
 - **Risk map (Session 8, professor):** corruption, coups, leadership change, friend-and-enemy politics, currency (the 1995 CFA franc devaluation), climate, language fragmentation, infrastructure, bureaucracy, cyclicality. **Do a risk assessment; it does not mean you do not go.** Price it, stage it, vet partners.
+- **Corruption dilemma (Nov 26 debate):** if rivals bribe and courts are corrupt, there is no clean answer; protect yourself with integrity limits set in advance, partner vetting and headquarters oversight; home-country anti-bribery law (OECD countries, Canada, US) can prosecute foreign bribery, which is both a risk and a reason to refuse.
 - **His four lessons:** political connections can come back to haunt you; corruption can be endemic and cleverly organised; multinationals carry moral responsibility for who they do business with; do not ignore red flags. Dilemma he posed: corruption at the top means you either get involved or use local partners, and the second still carries responsibility.
 
 ## Step 6. People and culture check
@@ -135,4 +136,4 @@ Two-part question: letters for each part. Three or four expected points, well or
 
 ## Related
 
-[case-solutions-bank](case-solutions-bank.md) · [entry modes](entry-mode-decision-guide.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [concepts](../concepts/INDEX.md) · [Session 3 study](../course/study/session-03-study.md)
+[case-solutions-bank](case-solutions-bank.md) · [entry modes](entry-mode-decision-guide.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [concepts](../concepts/INDEX.md) · [Session 3 study](../course/study/session-03-study.md) · [Session 10 study (briefing, themes, course map)](../course/study/session-10-study.md)
