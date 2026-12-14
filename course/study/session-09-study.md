@@ -69,6 +69,31 @@ Session note: [Session 9](../sessions/09-csr-barrick.md). Second session with a 
 - **Actions:** MNCs and SMEs adopt eco-centric CSR and report on biodiversity targets (3, 13, 21) in ESG reporting; biodiversity impact assessments; use indigenous and local knowledge; governments set policy; research on the value of ecosystem services.
 - **Use:** add an environmental stakeholder to CSR answers (Lake Victoria pollution at Barrick) and ask for measurable ESG reporting.
 
+## 5. Questions answered: FFU, enforcement among SMEs, and AfCFTA
+
+**What is the FFU?** The **Field Force Unit**, Tanzania's anti-riot police force. Barrick relied on it to put down protests at the mine sites; communities saw it as brutal (deaths, long prison terms for community leaders, intimidation reported in the case). Relying on it is one of Barrick's mistakes.
+
+**How would an inclusive CSR model be enforced, especially among SMEs?** The Akoto and Takyi paper proposes a model, not an existing rule, and says little specific to SMEs.
+- **Proposed in the paper:**
+  - Governments, the AU and the AfCFTA Secretariat require MNCs and SMEs to adopt the eco-centric CSR framework.
+  - A reporting regime with biodiversity targets 3, 13 and 21 in ESG reporting.
+  - Capacity-building for local businesses and communities.
+  - Firms adopt eco-centric policies, run biodiversity impact assessments with mitigation and invest in nature-based solutions.
+  - Universities teach eco-centric business models.
+  - The paper's caveat: infrastructure gaps and informal economies make ESG reporting hard.
+- **How enforcement could work (my synthesis, using the three pillars):**
+  - **Regulative:** a legal requirement with penalties. The problem is the Session 2 theme: weak enforcement, and SMEs that are small, unregistered and poor at record-keeping (Makochekanwa).
+  - **Normative:** trade associations and chambers set codes (as in the Kiswahili article); universities and business schools shape expectations.
+  - **Cognitive:** success stories and peers make it look normal.
+  - **Supply-chain pull:** MNCs make suppliers meet standards as a condition of buying (the buyer-pressure idea raised in class). It reaches SMEs that regulators cannot.
+  - **For SMEs:** simpler, phased reporting; technical help; incentives such as access to finance or procurement preference, so compliance does not push small firms out. This is my suggestion, not in the paper.
+
+**Is it part of AfCFTA?** Not currently; it is a proposal.
+- Akoto and Takyi recommend an Afro-centric ESG standard, such as an "AfCFTA Ecological or Biodiversity Benchmark", and address recommendations to the AfCFTA Secretariat.
+- Songwe (Session 4) also suggests "greening" AfCFTA: environmental goods in liberalisation schedules and harmonised environmental standards under the African Quality Standards Agenda.
+- AfCFTA's current Phase II and III protocols cover investment, IP, competition policy and e-commerce, not CSR or biodiversity.
+- **Exam line:** AfCFTA raises trade and pressure on resources, so CSR and biodiversity standards should be tied into it, but today that is a proposal, not a rule.
+
 ## Case questions (Canvas) and angles (mostly my inference from the case and the class discussion)
 
 1. **Barrick's alternatives?** Keep the current model; adopt a consultative, partnership model with community representation (transformational); use force less; work with government and NGOs; or scale back or exit.
@@ -79,7 +104,7 @@ Session note: [Session 9](../sessions/09-csr-barrick.md). Second session with a 
 
 ## Keywords
 
-CSR; social licence to operate; social legitimacy; legal vs ethical; consultation; community liaison; transactional, transitional, transformational engagement; teach to fish; poverty alleviation; resource curse; extractive industry; deniability; layered supply chain; child labour; FFU; weak labour regulation; Ujamaa; Lake Victoria Zone; North Mara; performative CSR; eco-centric CSR; biodiversity; ESG; SDGs; galamsey; local ownership.
+CSR; social licence to operate; social legitimacy; legal vs ethical; consultation; community liaison; transactional, transitional, transformational engagement; teach to fish; poverty alleviation; resource curse; extractive industry; deniability; layered supply chain; child labour; FFU (Field Force Unit, Tanzania's anti-riot police); weak labour regulation; Ujamaa; Lake Victoria Zone; North Mara; performative CSR; eco-centric CSR; biodiversity; ESG; SDGs; galamsey; local ownership.
 
 ## Answer pattern
 

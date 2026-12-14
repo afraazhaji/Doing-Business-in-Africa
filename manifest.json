@@ -6439,8 +6439,8 @@
  {
   "path": "course/study/session-09-study.md",
   "kind": "md",
-  "bytes": 11621,
-  "approx_tokens": 2905,
+  "bytes": 14333,
+  "approx_tokens": 3583,
   "title": "Study doc, Session 9: Corporate social responsibility in Africa",
   "summary": "Study sheet for Session 9: the professor's CSR framing and lessons, the Barrick Tanzania case, the engagement ladder, eco-centric CSR, answer pattern, self-test.",
   "type": "session",
@@ -6487,8 +6487,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 12778,
-  "approx_tokens": 3194,
+  "bytes": 13017,
+  "approx_tokens": 3254,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",
@@ -6511,8 +6511,8 @@
  {
   "path": "exam/case-solutions-bank.md",
   "kind": "md",
-  "bytes": 8228,
-  "approx_tokens": 2057,
+  "bytes": 8563,
+  "approx_tokens": 2140,
   "title": "Solutions bank: what firms did and what the class proposed, by problem",
   "summary": "Solutions seen in the course cases grouped by problem type, marked as actual firm action, class proposal or inference, with the case to cite.",
   "type": "exam",
