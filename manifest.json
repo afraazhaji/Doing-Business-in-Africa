@@ -6367,8 +6367,8 @@
  {
   "path": "course/study/session-05-study.md",
   "kind": "md",
-  "bytes": 6500,
-  "approx_tokens": 1625,
+  "bytes": 8232,
+  "approx_tokens": 2058,
   "title": "Study doc, Session 5: Group project presentations",
   "summary": "Study sheet for Session 5: the country-and-industry method (PESTEL, CAGE, Five Forces), the go/no-go structure, and Group 6's Ghana recommendation as a model.",
   "type": "session",
@@ -6391,8 +6391,8 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 1154,
-  "approx_tokens": 288,
+  "bytes": 1271,
+  "approx_tokens": 317,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
@@ -6401,10 +6401,22 @@
   "source": null
  },
  {
+  "path": "exam/analysis-frameworks.md",
+  "kind": "md",
+  "bytes": 4802,
+  "approx_tokens": 1200,
+  "title": "Analysis frameworks: PESTEL, CAGE, Five Forces and the report structure",
+  "summary": "The professor's project framework (PESTEL, CAGE, Five Forces, other components, recommendation) turned into exam lenses, with what to look for and how to compress it.",
+  "type": "exam",
+  "session": 5,
+  "text_sibling": null,
+  "source": "project/professor-feedback.md"
+ },
+ {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 8826,
-  "approx_tokens": 2206,
+  "bytes": 9476,
+  "approx_tokens": 2369,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",

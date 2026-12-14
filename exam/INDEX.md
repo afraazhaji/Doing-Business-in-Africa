@@ -16,5 +16,6 @@ Read in this order for a fast review:
 5. [practice-questions](practice-questions.md): 17 decision questions with lettered model answers.
 6. [case-analysis-cheatsheet](case-analysis-cheatsheet.md): step-by-step framework for the new case, with an institutional-gap table.
 7. [case-solutions-bank](case-solutions-bank.md): fixes seen in the cases, by problem type, marked as firm action, class proposal or inference.
+8. [analysis-frameworks](analysis-frameworks.md): PESTEL, CAGE, Five Forces and the report structure as exam lenses.
 
 Then drill [concepts](../concepts/INDEX.md) self-tests and re-read the readings you cite most ([readings](../readings/INDEX.md)).

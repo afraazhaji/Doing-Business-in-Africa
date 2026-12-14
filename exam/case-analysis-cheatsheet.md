@@ -4,7 +4,7 @@ title: "Case analysis cheat sheet: how to attack the new exam case"
 summary: "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence."
 session: 10
 source: exam/format-and-strategy.md
-links: [format-and-strategy.md, ../course/study/session-02-study.md, ../course/study/session-03-study.md]
+links: [format-and-strategy.md, analysis-frameworks.md, ../course/study/session-02-study.md, ../course/study/session-03-study.md]
 updated: 2026-12-14
 ---
 
@@ -37,9 +37,13 @@ Closed book, so learn this and rebuild it on the page. Rules from the professor:
 - **Share the gains:** hire, train, subcontract locally (JTD "family").
 - **Strong home base, then expand with partners** (McKinsey).
 
-If asked "should it enter or expand?", start here, then run Steps 3 to 6 for the risks.
+If asked "should it enter or expand?", start here, then run Steps 3 to 7 for the risks.
 
-## Step 3. Diagnose institutional weaknesses
+## Step 3. Country and industry scan (project method)
+
+The professor's project asked for macro-level analysis: **PESTEL** (political, economic, social, technological, environmental, legal), then **CAGE**, then **Five Forces** for the industry, then a recommendation (decision, reasons, each risk with a mitigation). He did not say these are required on the exam, so use them as lenses: pick the two or three factors that decide the answer, give one case fact each, end with a verdict. Detail and template: [analysis-frameworks](analysis-frameworks.md).
+
+## Step 4. Diagnose institutional weaknesses
 
 Find each gap, state its cost, pick a fix. Most rows come from the professor's Session 2 slide; informality, supplier failure, currency and social licence come from later sessions. **Solutions seen:** D = a firm did it, S = a reading or exhibit says it, C = class proposed it. Full detail: [case-solutions-bank](case-solutions-bank.md).
 
@@ -62,19 +66,19 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 
 **General fixes for any gap:** integrate (Dangote), partner with vetting, avoid, diversify, or stage the commitment. **Trade-offs:** capital, focus, speed, control.
 
-## Step 4. Government and political check
+## Step 5. Government and political check
 
 - **Obsolescing bargain:** you hold leverage before you invest and lose it after. Ask who can change terms, and when (new government, election, visible profits).
 - **Connections are useful and expire.** They belong to a person or an administration, not the institution. Use them to enter, then protect the investment with owned assets, written agreements, and relationships at several levels. Cite Amankwah-Amoah (political capital depletes) and Dangote (lobbied, but also fought back).
 - **Never rely on one leader or one party.** Set integrity limits.
 
-## Step 5. People and culture check
+## Step 6. People and culture check
 
 - **Ubuntu:** community before individual. Consult, hire locally, share benefits. Add one caveat (West): a lens, not a guarantee.
 - **54 markets:** choose a country and sector. Don't copy a model across borders (M-Pesa Kenya to Tanzania).
 - **CAGE:** score Cultural, Administrative, Geographic, Economic distance with one fact each, then pick the one or two that bind.
 
-## Step 6. Operations checklist (five pillars, Mudida and Lago)
+## Step 7. Operations checklist (five pillars, Mudida and Lago)
 
 1. **Strategy:** country by country, re-test before copying.
 2. **Operations:** extend the perimeter (control inputs and distribution), accept redundancy.
@@ -86,7 +90,7 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 
 **Entry mode (only if asked):** pick one with a reason (volume, institutions, control, speed), name what you give up, set milestones for the next step, name the fallback (Mahindra, Chen). Stage capital.
 
-## Step 7. Answer in A to D
+## Step 8. Answer in A to D
 
 - **A. Recommendation first.** One clear decision.
 - **B. Why.** Cite the case fact plus a reading.
@@ -99,11 +103,12 @@ Two-part question: letters for each part. Three or four expected points, well or
 
 | If the question asks... | Use |
 |---|---|
-| What challenges will the firm face? | Step 3 table |
+| What challenges will the firm face? | Step 4 table |
 | Why did it fail or succeed? | Obsolescing bargain, integrate vs rely on ties (Virgin vs Dangote) |
 | Should it partner? | Vetting steps, McKinsey, Mudida |
 | Local protests or community? | Social licence, Ubuntu, Barrick vs JTD |
 | Should it enter or expand? | Step 2 opportunity, 54 markets, CAGE, staging |
+| Is the market or industry attractive? | Step 3, analysis-frameworks |
 | Ethics or corruption? | Integrity limits, escalate red flags, accountability follows you home (Shell) |
 
 **Pitfalls:** opening with definitions, a bare yes or no (about 25 to 30%), a case with no named fact, treating Africa or Ubuntu as uniform, not restating the question.

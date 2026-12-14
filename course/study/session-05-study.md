@@ -62,6 +62,17 @@ The exam briefing asks for the same: restate the question, lettered points A to 
 
 **Facts to be careful with:** the group's brief had four corrections (GoldBod buys 30%, not 20%; GIPC is now GIPA; no Canada-Ghana treaty; the lease cap is unresolved). Check [structure-and-key-facts](../../project/structure-and-key-facts.md) before quoting numbers.
 
+## What Group 6 presented on Oct 8 (first-draft deck, 17 slides)
+
+From the group's slide file (dated Oct 8) and an Oct 8 rehearsal chat. The final report later changed some of this.
+- **Answer on slide 2:** enter Ghana, with a Ghanaian partner, by acquisition. It would be Agnico Eagle's first African mine.
+- **Agenda:** business environment; investment and trade policy; starting in Ghana; industry and competition; conclusion and recommendation.
+- **Facts shown:** 6% GDP growth (2025); 9th consecutive credible election; youth unemployment 32.4%; inflation 5.0% (Aug 2026); five sequential approvals taking about 216 days; state take about 57 to 60%; 6.0 Moz output in 2025; artisanal and small-scale miners 52%; ownership shifting from Western majors to Chinese and Ghana-focused firms. Figures as shown on the slides.
+- **Five Forces in the draft:** rivalry moderate-high, entrants low-moderate, substitutes low, suppliers moderate, buyers (GoldBod) rising. The final report re-rated these (suppliers high, entrants medium, buyers medium, rivalry high for assets).
+- **Recommendation slides:** an entry-mode table (greenfield, sole acquisition, joint venture or partnered acquisition on speed, political risk, legitimacy), the same four conditions as the final report, and a three-phase plan: prepare (0 to 12 months), enter (12 to 24 months), grow (years 2 to 5), walking away if the lease is shorter than reserve life.
+- **What changed:** the professor had the entry-mode analysis dropped. The four conditions and the walk-away rule stayed.
+- **Oct 8 chat:** a voice rehearsal of Sections 2 to 4: the GoldBod 30% rule (the 0.55% is a discount, not a payment), licensing steps, and no Canada-Ghana investment or tax treaty.
+
 ## Go or no-go answer template
 
 - **A. Recommendation:** go, no-go or go with conditions, in one line.
