@@ -16,6 +16,11 @@ Session note: [Session 3](../sessions/03-opportunities-jtd.md). No recording or 
 
 The opportunity is **large, unmet and uneven**. The winners combine **imagination** (see needs as markets) with **long-term commitment**. JTD shows it: patient, locally embedded, and sharing benefits.
 
+## My takeaways (my words, checked against the sources)
+
+1. **Give back in a way that also benefits the company.** Teach to fish, don't just give the fish. Group 5 used this for JTD; JTD subcontracts to locals, trains apprentices and says charity alone does not change lives. Matches the Barrick exhibit: transactional (one-way, firm in control) vs transformational (shared control, joint benefits). Caveat: JTD's pay gap (local ¥30,000 to 50,000 vs Chinese staff at least ¥300,000) shows the model is not perfectly even.
+2. **Expand within your own value chain.** JTD's plan moves along the stone chain (mining, industrial park, brand); Su called farming incidental and set up a separate team so it would not distract. Dangote integrated along cement. Catch: the Dangote case leaves "stick to the knitting vs diversify" open, and JTD still did unrelated farm deals to build goodwill. Better wording: expand along the chain where the market fails, and ring-fence goodwill side projects.
+
 ## 1. Leke and Signe 2019: five opportunities
 
 [Reading note](../../readings/leke-signe-2019-spotlighting-opportunities.md).
@@ -27,7 +32,7 @@ The opportunity is **large, unmet and uneven**. The winners combine **imaginatio
 
 **Facts:** more than 400 African firms earn $1bn-plus, faster-growing and more profitable than global peers. Six of the ten fastest-growing economies in 2018 were African (Ghana first).
 
-**Uneven (use it to avoid "Africa as one"):** nine countries make three quarters of GDP. By 2030 Nigeria, Egypt and South Africa hold nearly half of household consumption (20%, 17%, 11%). McKinsey's stability index sorts countries into stable growers, vulnerable growers and slow growers (about a third each). Think cities too: nearly 90 will have a million-plus people, and big-city per-person consumption is nearly double the national average.
+**Uneven (use it to avoid "Africa as one"):** nine countries make three quarters of GDP. By 2030 Nigeria, Egypt and South Africa hold nearly half of household consumption (20%, 17%, 11%). McKinsey's stability index sorts countries into stable growers, vulnerable growers and slow growers (about a third each). Think cities too: nearly 90 will have a million-plus people.
 
 **How winners win:** they see challenges as spurs for innovation and build in long-term resilience. Dangote's model (integration, own power, government engagement, an internal academy) and Paga (8m users, $2bn a year) are the examples. Aliko Dangote's viewpoint: perceived risk often exceeds real risk, so learn the local context. SME obstacle number one is access to finance (about 75% self-financed, 10% bank loans).
 
@@ -36,7 +41,7 @@ The opportunity is **large, unmet and uneven**. The winners combine **imaginatio
 ## 2. Supplementary readings (McKinsey 2016, EY 2023)
 
 - **McKinsey (MGI):** growth slowed from 5.4% (2000 to 2010) to 3.3% (2010 to 2015), but this reflects oil exporters and Arab Spring countries; the rest of Africa grew 4.4%. Spending of $5.6 trillion by 2025 ($2.1tn households, $3.5tn business). Manufacturing could go from $500bn to $930bn. Six "white space" sectors: wholesale and retail, food and agri-processing, health care, financial services, light manufacturing, construction. Advice: strong home base, long-term view, partnerships, be ready to integrate what is usually outsourced. Six government priorities include infrastructure and regional integration.
-- **EY 2023:** FDI recovered in 2022 (projects up 64%; 733 projects, $194bn, 154,000 jobs). Egypt led by value ($107bn), South Africa by project count (157). CleanTech was the top sector. Reform matters: Kenya and Rwanda improved; Nigeria and South Africa were slow.
+- **EY 2023:** FDI recovered in 2022 (projects up 64%; $194bn). Egypt led by value ($107bn), South Africa by project count (157). Reform matters: Kenya and Rwanda improved; Nigeria and South Africa were slow.
 
 ## 3. JTD Group (Ivey case W28533)
 
