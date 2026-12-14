@@ -22,7 +22,7 @@ Thu Sep 24, 2026, 8:00 am ET. Group 2 presented its small business story.
 
 ## Key ideas
 
-- The opportunity is real but unevenly spread: five opportunity areas (consumers, industrialisation, tourism and others), more than 400 African firms with $1 billion-plus revenue ([Leke and Signe](../../readings/leke-signe-2019-spotlighting-opportunities.md)). See [opportunities-and-growth-sectors](../../concepts/opportunities-and-growth-sectors.md).
+- The opportunity is real but unevenly spread: five opportunities (growing urban population, industrialisation, infrastructure gap, agriculture and resource innovation, digital and mobile), more than 400 African firms with $1 billion-plus revenue ([Leke and Signe](../../readings/leke-signe-2019-spotlighting-opportunities.md)). See [opportunities-and-growth-sectors](../../concepts/opportunities-and-growth-sectors.md).
 - JTD shows patient, community-embedded entry: six years to first output, training locals, subcontracting to local people, "family member" (jia ji ren) framing. See [ubuntu](../../concepts/ubuntu.md), [csr-and-community-engagement](../../concepts/csr-and-community-engagement.md).
 - JTD's Chinese-versus-local pay and routine gaps (about 30 Chinese and 150 local staff in South Africa) show the people-management side: [hr-and-labour-management](../../concepts/hr-and-labour-management.md).
 - Nov 26: Group 1 and Group 5 held JTD up as the contrast to Barrick (welcomed because it behaved like family; teach-to-fish skills transfer).
@@ -33,4 +33,5 @@ Thu Sep 24, 2026, 8:00 am ET. Group 2 presented its small business story.
 
 ## Related
 
+- Exam study doc: [Session 3 study](../study/session-03-study.md)
 - Study chat: [Reading summary and key points](../../chats/2026-09-24-reading-summary-and-key-points.md) (it also records a correction: a claim about JTD's worker origins was the AI's inference, not the case)

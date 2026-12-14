@@ -6038,7 +6038,7 @@
  {
   "path": "course/INDEX.md",
   "kind": "md",
-  "bytes": 815,
+  "bytes": 814,
   "approx_tokens": 203,
   "title": "Course index",
   "summary": "Entry point for the course layer: syllabus, eleven sessions and the Canvas assignments.",
@@ -6163,8 +6163,8 @@
  {
   "path": "course/sessions/03-opportunities-jtd.md",
   "kind": "md",
-  "bytes": 2648,
-  "approx_tokens": 662,
+  "bytes": 2782,
+  "approx_tokens": 695,
   "title": "Session 3: Business opportunities and attracting investors (JTD)",
   "summary": "Africa opportunity readings and the JTD Group case on a Chinese stone miner in South Africa and Namibia. No recording captured.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 928,
-  "approx_tokens": 232,
+  "bytes": 952,
+  "approx_tokens": 238,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6315,6 +6315,18 @@
   "session": 2,
   "text_sibling": null,
   "source": "course/sessions/02-challenges-dangote.md"
+ },
+ {
+  "path": "course/study/session-03-study.md",
+  "kind": "md",
+  "bytes": 8241,
+  "approx_tokens": 2060,
+  "title": "Study doc, Session 3: Potential of business opportunities in Africa",
+  "summary": "Exam study sheet for Session 3: the five opportunities, growth data, how winners enter, JTD's patient community-embedded model, keywords, answer patterns, self-test.",
+  "type": "session",
+  "session": 3,
+  "text_sibling": null,
+  "source": "course/sessions/03-opportunities-jtd.md"
  },
  {
   "path": "course/syllabus.md",
@@ -6691,8 +6703,8 @@
  {
   "path": "readings/leke-signe-2019-spotlighting-opportunities.md",
   "kind": "md",
-  "bytes": 2169,
-  "approx_tokens": 542,
+  "bytes": 2252,
+  "approx_tokens": 563,
   "title": "Leke and Signe 2019, Spotlighting opportunities for business in Africa",
   "summary": "Book chapter naming five business opportunities in Africa and strategies; source of the $6.66 trillion consumer and business spending by 2030 figure.",
   "type": "reading",

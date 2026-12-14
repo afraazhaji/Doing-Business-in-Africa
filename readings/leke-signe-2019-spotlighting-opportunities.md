@@ -21,7 +21,7 @@ Africa's potential as a growth market is underestimated. More than 400 African c
 
 - Opportunity 1: a fast-growing population and consumer market; consumer and business spending to reach $6.66 trillion by 2030, up from $4 trillion in 2015.
 - Opportunity 2: industrialisation; industries could roughly double production to near $1 trillion within a decade, much of it import substitution.
-- Three more opportunities follow (tourism, innovation and digital among them, inferred from the footnotes; I read the first two closely).
+- The other three: infrastructure gap (about 600 million lack grid power; investment about $80 billion a year), agricultural and resource innovation, and digital and mobile access (over 120 million mobile money accounts).
 - Practitioner viewpoints and an African stability index frame country choice.
 
 ## How to use it in an exam answer
