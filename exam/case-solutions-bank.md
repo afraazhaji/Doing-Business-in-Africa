@@ -30,6 +30,7 @@ Use with the [case-analysis-cheatsheet](case-analysis-cheatsheet.md): the table 
 ## 3. Contracts and suppliers fail
 - **Why:** suppliers sold elsewhere when prices rose (White Gold).
 - **Fixes (options in the case):** buy cotton contracts from other countries, or invest in cotton production and control the source.
+- **Skin in the game (Source, mine):** control the chain or give the partner a stake (training, subcontracting), so keeping the deal pays more than breaking it; keep alternatives ([session-07-skin-in-the-game](../course/study/session-07-skin-in-the-game.md)).
 - **Exit is hard (Did):** Benin was unlikely to let funds leave, and the Chinese state refused an earlier bankruptcy request. Cite when a question asks about exit.
 
 ## 4. Partner and corruption trouble
@@ -49,6 +50,9 @@ Use with the [case-analysis-cheatsheet](case-analysis-cheatsheet.md): the table 
 - **Did (JTD):** masters train apprentices, piecework pay, a union liaison, local hiring. Pay gaps (local about 30,000 to 50,000 yuan versus Chinese staff at least 300,000) and clashes over weekly pay, tea breaks and overtime show the limits.
 - **Language (Source):** Kiswahili as a common trade language using regulative, normative and cognitive levers, with a 25-year roadmap ([Kiswahili](../cases/kiswahili-afcfta.md)).
 - **Adapt the product (Source, HBR):** local-looking brand, low price, feet-on-the-street distribution (Indomie, SABMiller).
+
+## 6b. Cross-border trade barriers
+- **Warning signs and fixes** (bloc, industry, firm level): [session-04-barriers-playbook](../course/study/session-04-barriers-playbook.md). Examples: harmonise standards and customs forms (Songwe), a common trade language (Kiswahili), accept trackers to reopen a transit route (Dangote in Benin), use a hub (Mahindra).
 
 ## 7. Informality and payments
 - **Class (Group 1):** hire from, sell to and buy from the informal sector, then formalise over time.

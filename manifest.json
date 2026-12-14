@@ -6463,8 +6463,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 9639,
-  "approx_tokens": 2409,
+  "bytes": 10179,
+  "approx_tokens": 2544,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",
@@ -6487,8 +6487,8 @@
  {
   "path": "exam/case-solutions-bank.md",
   "kind": "md",
-  "bytes": 6503,
-  "approx_tokens": 1625,
+  "bytes": 7119,
+  "approx_tokens": 1779,
   "title": "Solutions bank: what firms did and what the class proposed, by problem",
   "summary": "Solutions seen in the course cases grouped by problem type, marked as actual firm action, class proposal or inference, with the case to cite.",
   "type": "exam",

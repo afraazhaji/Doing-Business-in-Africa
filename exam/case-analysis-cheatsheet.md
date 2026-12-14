@@ -58,9 +58,9 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 | Skills | Few managers, technicians | D: JTD master-apprentice training, local subcontracting. S: partner with schools (Mudida) |
 | Credit, start-up cost | No loans, slow registration | S: partner with locals, consider acquiring mid-sized local firms (Mudida). D: JTD self-funded for six years |
 | Corruption, partners | Bribes, mandated partners | D (McKinsey): apology, repayment, exit state work, risk committee. C: vet owners, no direct billing, audit rights, escalate red flags |
-| Low cross-border trade, language | Non-tariff barriers, many languages | S: AfCFTA, common language (Kiswahili, 25-year roadmap), regional hub |
+| Low cross-border trade, language | Non-tariff barriers, many languages | S: AfCFTA, common language (Kiswahili, 25-year roadmap), regional hub. Warning signs and fixes: [playbook](../course/study/session-04-barriers-playbook.md) |
 | Informality | Cash, informal suppliers and shops | C: hire from, sell to, buy from it, formalise later. S: Indomie's local brand and on-foot distribution. Failure: Uber and cash |
-| Supplier or contract failure | Suppliers sell elsewhere | S: buy from other countries or invest upstream and train growers (White Gold). Exit is hard |
+| Supplier or contract failure | Suppliers sell elsewhere | S: buy from other countries or invest upstream and train growers (White Gold). Skin in the game: control the chain or give the partner a stake. Exit is hard |
 | Currency, repatriation | Devaluation, controls | C: 1995 CFA franc devaluation halved the currency. Mine: local-currency costs, hedging |
 | Social licence | Protests despite permits | D (JTD): "family", roads, local subcontracts. C (Barrick): town halls, liaisons, community seats, no riot police. S: move from transactional to transformational |
 
@@ -77,6 +77,7 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 - **Ubuntu:** community before individual. Consult, hire locally, share benefits. Add one caveat (West): a lens, not a guarantee.
 - **54 markets:** choose a country and sector. Don't copy a model across borders (M-Pesa Kenya to Tanzania).
 - **CAGE:** score Cultural, Administrative, Geographic, Economic distance with one fact each, then pick the one or two that bind.
+- **Three pillars when law is weak:** regulative (rules, penalties), normative (expected obligations, standards), cognitive (shared habits, symbols). Where courts are weak, enforce through relationships and shared identity ([skin in the game](../course/study/session-07-skin-in-the-game.md)).
 
 ## Step 7. Operations checklist (five pillars, Mudida and Lago)
 
@@ -106,7 +107,7 @@ Two-part question: letters for each part. Three or four expected points, well or
 | What challenges will the firm face? | Step 4 table |
 | Why did it fail or succeed? | Obsolescing bargain, integrate vs rely on ties (Virgin vs Dangote) |
 | Should it partner? | Vetting steps, McKinsey, Mudida |
-| Local protests or community? | Social licence, Ubuntu, Barrick vs JTD |
+| Local protests or community? | Social licence, Ubuntu, Barrick vs JTD; CSR pyramid, African order (outside the course) |
 | Should it enter or expand? | Step 2 opportunity, 54 markets, CAGE, staging |
 | Is the market or industry attractive? | Step 3, analysis-frameworks |
 | In what form should it enter or invest? | entry-mode-decision-guide |
@@ -116,4 +117,4 @@ Two-part question: letters for each part. Three or four expected points, well or
 
 ## Related
 
-[case-solutions-bank](case-solutions-bank.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [concepts](../concepts/INDEX.md) · [Session 3 study](../course/study/session-03-study.md)
+[case-solutions-bank](case-solutions-bank.md) · [entry modes](entry-mode-decision-guide.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [concepts](../concepts/INDEX.md) · [Session 3 study](../course/study/session-03-study.md)
