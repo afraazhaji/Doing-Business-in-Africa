@@ -16,6 +16,11 @@ Session note: [Session 7](../sessions/07-managing-operations-white-gold.md). No 
 
 Running operations in weak institutions means **designing around gaps, building relationships, and controlling what you cannot trust a contract to deliver**. A contract is only as strong as the incentive behind it.
 
+## My takeaways (my words, checked against the sources)
+
+1. **Skin in the game keeps contracts in place.** Control the chain or give partners a stake (training, subcontracting), so keeping the deal pays more than breaking it. Caveat: keep alternatives.
+2. **It links to the three pillars.** Where the regulative pillar (law, courts) is weak, relationships (normative) and shared identity (cognitive) substitute for it. Detail, plus Carroll's CSR pyramid and the African version (outside the course): [session-07-skin-in-the-game](session-07-skin-in-the-game.md).
+
 ## 1. HBR (Leke, Chironga and Desvaux 2018)
 
 [Reading note](../../readings/leke-2018-hbr-what-multinationals-need.md). Success needs two things: **imagination** to see unmet needs as opportunities, and **long-term commitment** to build scale.

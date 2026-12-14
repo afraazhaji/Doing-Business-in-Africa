@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1254,
-  "approx_tokens": 313,
+  "bytes": 1322,
+  "approx_tokens": 330,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6401,10 +6401,22 @@
   "source": "course/sessions/06-fdi-entry-mahindra.md"
  },
  {
+  "path": "course/study/session-07-skin-in-the-game.md",
+  "kind": "md",
+  "bytes": 4444,
+  "approx_tokens": 1111,
+  "title": "Session 7 companion: skin in the game, the three pillars and the CSR pyramid",
+  "summary": "How giving partners a stake keeps contracts in place, how the three pillars replace weak law, and Carroll's CSR pyramid in Africa (outside the course).",
+  "type": "session",
+  "session": 7,
+  "text_sibling": null,
+  "source": "course/study/session-07-study.md"
+ },
+ {
   "path": "course/study/session-07-study.md",
   "kind": "md",
-  "bytes": 8149,
-  "approx_tokens": 2037,
+  "bytes": 8713,
+  "approx_tokens": 2178,
   "title": "Study doc, Session 7: Managing operations in Africa",
   "summary": "Study sheet for Session 7: HBR imagination and commitment, the five pillars, Hansen's coping strategies, the White Gold in Benin case, answer pattern, self-test.",
   "type": "session",
