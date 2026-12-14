@@ -79,4 +79,6 @@ Free trade area; customs union; common market; economic union; political union; 
 
 ## Links
 
+Deeper dive (ladder examples, NTBs, acronyms, phases, pillar examples): [session-04-deep-dive](session-04-deep-dive.md).
+
 [regional integration](../../concepts/regional-integration.md) · [language and culture](../../concepts/language-and-culture.md) · [54 markets](../../concepts/africa-54-markets.md) · [Mahindra](../../cases/mahindra-south-africa.md) · [Kenya](../../countries/kenya.md) · [Tanzania](../../countries/tanzania.md)

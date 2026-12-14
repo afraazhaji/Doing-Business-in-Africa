@@ -14,7 +14,7 @@ One study doc per session, written while studying for the final exam ([STATUS](.
 | 1 | Context of Africa | [session-01-study](session-01-study.md) |
 | 2 | Challenges: Dangote | [session-02-study](session-02-study.md) |
 | 3 | Opportunities: JTD | [session-03-study](session-03-study.md) |
-| 4 | Regional integration | [session-04-study](session-04-study.md) |
+| 4 | Regional integration | [session-04-study](session-04-study.md), [deep dive](session-04-deep-dive.md) |
 | 6 | FDI entry: Mahindra | not yet written |
 | 7 | Managing operations | not yet written |
 | 8 | Risks: McKinsey | not yet written |
