@@ -94,6 +94,14 @@ Session note: [Session 9](../sessions/09-csr-barrick.md). Second session with a 
 - AfCFTA's current Phase II and III protocols cover investment, IP, competition policy and e-commerce, not CSR or biodiversity.
 - **Exam line:** AfCFTA raises trade and pressure on resources, so CSR and biodiversity standards should be tied into it, but today that is a proposal, not a rule.
 
+## 6. Barrick through Carroll's CSR pyramid (outside the course)
+
+Carroll's layers are economic, legal, ethical and philanthropic (Visser's African order, as I recall and to be verified: economic, philanthropic, legal, ethical); see [session-07-skin-in-the-game](session-07-skin-in-the-game.md).
+- **Barrick did philanthropy** (schools, health, training, infrastructure) and **leaned on the legal layer** ("we have authorisation"). So the failure was not "no philanthropy".
+- **What was missing is the ethical layer and legitimacy:** no consultation, pollution, force, exploiting weak labour rules. Philanthropy done to people, top-down and transactional, did not create legitimacy.
+- **So social legitimacy is closer to ethical plus well-delivered, shared philanthropy than to philanthropy alone.** Communities were not asking for donations; they wanted consultation, jobs, a clean lake and respect.
+- **Lesson:** the legal layer protects you from the government, not from the community. Put the ethical layer and consultation first, and make giving transformational (shared control).
+
 ## Case questions (Canvas) and angles (mostly my inference from the case and the class discussion)
 
 1. **Barrick's alternatives?** Keep the current model; adopt a consultative, partnership model with community representation (transformational); use force less; work with government and NGOs; or scale back or exit.
