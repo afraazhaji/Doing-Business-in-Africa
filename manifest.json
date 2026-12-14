@@ -6331,14 +6331,26 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 876,
-  "approx_tokens": 219,
+  "bytes": 1010,
+  "approx_tokens": 252,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
   "session": null,
   "text_sibling": null,
   "source": null
+ },
+ {
+  "path": "exam/case-analysis-cheatsheet.md",
+  "kind": "md",
+  "bytes": 7426,
+  "approx_tokens": 1856,
+  "title": "Case analysis cheat sheet: how to attack the new exam case",
+  "summary": "Step-by-step framework for the exam case: find the decision, diagnose institutional gaps, check people and risk, then answer in A to D with evidence.",
+  "type": "exam",
+  "session": 10,
+  "text_sibling": null,
+  "source": "exam/format-and-strategy.md"
  },
  {
   "path": "exam/case-lessons-cheatsheet.md",
