@@ -34,4 +34,6 @@ Thu Oct 22, 2026, 8:00 am ET. Group 4's small business story. (The calendar has 
 
 ## Related chats
 
+- Exam study doc: [Session 6 study](../study/session-06-study.md)
+
 - [YouTube transcript extraction](../../chats/2026-10-22-youtube-transcript-extraction.md): a video on investors that "have to come" versus those with "choices"; the chat records which points were the AI's own additions.

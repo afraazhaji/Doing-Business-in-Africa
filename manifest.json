@@ -134,8 +134,8 @@
  {
   "path": "cases/mahindra-south-africa.md",
   "kind": "md",
-  "bytes": 3256,
-  "approx_tokens": 814,
+  "bytes": 3321,
+  "approx_tokens": 830,
   "title": "Case: Mahindra and Mahindra in South Africa",
   "summary": "Indian carmaker importing SUVs into South Africa weighs contract assembly, its own plant, waiting, or a regional export hub. Session 6.",
   "type": "case",
@@ -1260,8 +1260,8 @@
  {
   "path": "concepts/partner-selection-and-local-partners.md",
   "kind": "md",
-  "bytes": 2483,
-  "approx_tokens": 620,
+  "bytes": 2520,
+  "approx_tokens": 630,
   "title": "Partner selection and local partners",
   "summary": "A local partner brings knowledge, legitimacy and networks; choose and vet partners as carefully as the market. McKinsey's required partner became the liability.",
   "type": "concept",
@@ -6199,8 +6199,8 @@
  {
   "path": "course/sessions/06-fdi-entry-mahindra.md",
   "kind": "md",
-  "bytes": 2728,
-  "approx_tokens": 682,
+  "bytes": 2795,
+  "approx_tokens": 698,
   "title": "Session 6: FDI entry strategies and locations (Mahindra in South Africa)",
   "summary": "Acquisition versus greenfield, partial and staged entry, using the Mahindra and Mahindra South Africa case. Group 4 story; no recording.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1146,
-  "approx_tokens": 286,
+  "bytes": 1170,
+  "approx_tokens": 292,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6375,6 +6375,18 @@
   "session": 5,
   "text_sibling": null,
   "source": "course/sessions/05-group-project-presentations.md"
+ },
+ {
+  "path": "course/study/session-06-study.md",
+  "kind": "md",
+  "bytes": 8233,
+  "approx_tokens": 2058,
+  "title": "Study doc, Session 6: FDI entry strategies and locations",
+  "summary": "Exam study sheet for Session 6: entry modes, what the three readings say about choosing them, the Mahindra South Africa case, answer pattern and self-test.",
+  "type": "session",
+  "session": 6,
+  "text_sibling": null,
+  "source": "course/sessions/06-fdi-entry-mahindra.md"
  },
  {
   "path": "course/syllabus.md",

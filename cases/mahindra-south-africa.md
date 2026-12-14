@@ -13,7 +13,7 @@ Ivey case 9B11M106 (Chandrasekhar and Schaan, 2011). Casebook pp. 38-54 ([full t
 
 ## Situation (May 2011)
 
-M&M (Mumbai) entered South Africa in 2005 through a 51% subsidiary with a local 49% partner, importing built-up SUVs and pickups (Bolero, Scorpio, Xylo, Thar) priced 20 to 30% below rivals, aimed at farmers, small business and mining. In five years it sold 11,000 vehicles (turnover $40.3 million, March 2010) for about 1.2% share and a goal of 5%. Brand equity trailed Toyota, Nissan and others; the order cycle from India took over two months, a handicap for government contracts. South African auto industry: about 7.5% of GDP, hit by sales drops of 5.1% (2007), 21.1% (2008), 25.9% (2009), then recovering; import duty 25% on built units versus 20% on kits; local-content incentives under the APDP.
+M&M (Mumbai) entered South Africa in 2005 through a 51% subsidiary with a local 49% partner (M&M bought the partner out in Aug 2009 to control the business), importing built-up SUVs and pickups (Bolero, Scorpio, Xylo, Thar) priced 20 to 30% below rivals, aimed at farmers, small business and mining. In five years it sold 11,000 vehicles (turnover $40.3 million, March 2010) for about 1.2% share and a goal of 5%. Brand equity trailed Toyota, Nissan and others; the order cycle from India took over two months, a handicap for government contracts. South African auto industry: about 7.5% of GDP, hit by sales drops of 5.1% (2007), 21.1% (2008), 25.9% (2009), then recovering; import duty 25% on built units versus 20% on kits; local-content incentives under the APDP.
 
 ## Options for Shah
 

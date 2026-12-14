@@ -17,7 +17,7 @@ Local partners (joint venture partners, local black-owned firms under South Afri
 
 - [McKinsey](../cases/mckinsey-south-africa.md): required partner; Letsema, Regiments, Trillian; weak due diligence; consequences. Group 2 (Nov 26): ticking the box on a required partner without vetting; "choose partners as carefully as markets".
 - [Mudida and Lago](../readings/mudida-lago-2015-five-pillars.md): partner with well-connected local players; consider acquiring mid-sized local businesses; choose trustworthy long-term partners.
-- [CBT](../cases/white-gold-benin.md): a state-owned Chinese parent and a state partner; [Mahindra](../cases/mahindra-south-africa.md): 51% with a 49% local partner, and M&M's habit of control; [Dangote](../cases/dangote-group.md): JV truck plant.
+- [CBT](../cases/white-gold-benin.md): a state-owned Chinese parent and a state partner; [Mahindra](../cases/mahindra-south-africa.md): 51% with a 49% local partner at entry in 2005, bought out in 2009, and M&M's habit of control; [Dangote](../cases/dangote-group.md): JV truck plant.
 - Group 4 (Nov 26): local partners bring knowledge, legitimacy and networks; "done well, the greatest asset; done badly, the greatest liability".
 
 ## How the professor framed it
