@@ -32,5 +32,6 @@ Thu Oct 1, 2026, 8:00 am ET. Group 3's small business story. A Canvas announceme
 
 ## Related
 
+- Exam study doc: [Session 4 study](../study/session-04-study.md)
 - Study chat: [Reading comprehension guide](../../chats/2026-10-01-reading-comprehension-guide.md)
 - Project chat the same day: [Assignment breakdown](../../chats/2026-10-01-assignment-breakdown-and-requirements.md)
