@@ -15,7 +15,7 @@ The social licence is the informal acceptance of a firm by the communities affec
 
 ## Where it shows up
 
-- [Barrick](../cases/barrick-tanzania.md): every legal step done, yet unrest; money paid to government never reached communities; Daniel Chikezie (Nov 22) lists lessons: legal approval is not acceptance, how CSR is delivered matters more than how much, the company gets blamed for government failures.
+- [Barrick](../cases/barrick-tanzania.md): every legal step done, yet unrest; the government had no practical strategy to use mining revenue for affected communities (case); Daniel Chikezie (Nov 22) lists lessons: legal approval is not acceptance, how CSR is delivered matters more than how much, the company gets blamed for government failures.
 - [JTD](../cases/jtd-group.md): welcomed as "family"; [Shell](../project/small-business-story.md): clean up early.
 - Nov 26: Group 1 chose it as the most important of four lessons (legal licences are procedural; "legal papers are nothing but the social contract" came up in Group 6's talk); Group 3 also saw social legitimacy as most important; Group 6 (Agnico Eagle: community agreement before capital).
 - [Akoto and Takyi](../readings/akoto-takyi-2025-biodiversity-inclusive-csr.md): biodiversity as a stakeholder.

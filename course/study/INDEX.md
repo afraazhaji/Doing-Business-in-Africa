@@ -19,7 +19,7 @@ One study doc per session, written while studying for the final exam ([STATUS](.
 | 6 | FDI entry: Mahindra | [session-06-study](session-06-study.md), [entry modes glossary](session-06-entry-modes-glossary.md) |
 | 7 | Managing operations | [session-07-study](session-07-study.md), [skin in the game and CSR pyramid](session-07-skin-in-the-game.md) |
 | 8 | Risks: McKinsey | [session-08-study](session-08-study.md) |
-| 9 | CSR: Barrick | not yet written |
+| 9 | CSR: Barrick | [session-09-study](session-09-study.md) |
 | 10 | Recap | not yet written |
 
 Session note index: [sessions](../sessions/INDEX.md).

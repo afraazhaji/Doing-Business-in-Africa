@@ -17,7 +17,7 @@ Back to [practice-questions](../practice-questions.md). Scenarios are invented.
 
 **A. Stop treating it as a security problem.** Barrick leaned on an anti-riot police unit seen as brutal, which deepened anger (Barrick case; Session 9: stop relying on police).
 **B. Consult and give a voice.** Hold town halls with translators, name liaisons and put community representatives on decisions; the problem was no consultation despite government authorisation.
-**C. Make benefits reach people.** Money paid to government for public projects never reached communities; deliver benefits directly (local jobs, procurement, skills) and warn residents before blasting.
+**C. Make benefits reach people.** In Barrick the government had no practical strategy to use mining revenue for affected communities; deliver benefits directly (local jobs, procurement, skills) and warn residents before blasting.
 **D. Repair harm and measure results.** Address pollution and safety (Lake Victoria), compensate, and judge success by poverty reduction not programmes announced (professor, Nov 19).
 
 ## Q10. Designing the CSR programme

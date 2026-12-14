@@ -23,9 +23,13 @@ Thu Nov 19, 2026, 8:00 am ET (the syllabus mislabels this "Session No10"). Teach
 - Video 1: child labour in DRC cobalt mining; layered supply chain (local traders, a dominant Chinese exporter, battery makers) gives multinationals deniability.
 - Video 2: South African mining communities (ActionAid research across eight communities: 79% received no benefits, 73% had no household member employed by mines). Marikana housing promise and a titanium-mine consent case came up.
 - Student proposals: vertical integration, buyer pressure (an Apple-style refusal), wages (called a band-aid), safety and compensation. The professor pushed "teach someone to fish" (capacity over handouts) and noted that infrastructure investment is risky because a coup can wipe it out.
-- Barrick discussion: roughly $2 million paid to government for public projects never reached communities; pollution of Lake Victoria; Nile perch harming fisheries; blasting; few local jobs. Critiques: no consultation (company pointed to government authorisation), a performative environmental programme, initiatives aimed at satisfying the board.
+- Barrick discussion: a student recalled roughly $2 million paid to government that never reached communities (not in the case); pollution of Lake Victoria; Nile perch harming fisheries; blasting; few local jobs. Critiques: no consultation (company pointed to government authorisation), a performative environmental programme, initiatives aimed at satisfying the board.
 - Recommended: town halls with translators, community liaisons, community seats in decisions, advance warning before blasting, real wages, skills, roads, stop leaning on riot police.
 - **Professor's lessons:** legal is not the same as ethical or acceptable; long mining abuse history means distrust lasting generations; CSR must be judged by real poverty alleviation, not initiatives announced.
+
+## Study doc
+
+[Session 9 study](../study/session-09-study.md)
 
 ## Concepts
 

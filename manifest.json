@@ -86,8 +86,8 @@
  {
   "path": "cases/barrick-tanzania.md",
   "kind": "md",
-  "bytes": 3779,
-  "approx_tokens": 944,
+  "bytes": 3883,
+  "approx_tokens": 970,
   "title": "Case: Barrick Gold Corporation in Tanzania",
   "summary": "Gold miner with extensive CSR still faces protests and violence at North Mara; Exhibit 1 contrasts transactional, transitional and transformational engagement. Session 9.",
   "type": "case",
@@ -1307,8 +1307,8 @@
  {
   "path": "concepts/social-license-to-operate.md",
   "kind": "md",
-  "bytes": 2571,
-  "approx_tokens": 642,
+  "bytes": 2615,
+  "approx_tokens": 653,
   "title": "Social license to operate",
   "summary": "Community acceptance beyond legal permits; the professor's Barrick lesson: legal is not social. Earn it with consultation, benefits that reach people, and presence.",
   "type": "concept",
@@ -6235,8 +6235,8 @@
  {
   "path": "course/sessions/09-csr-barrick.md",
   "kind": "md",
-  "bytes": 3314,
-  "approx_tokens": 828,
+  "bytes": 3399,
+  "approx_tokens": 849,
   "title": "Session 9: CSR and responsible business (Barrick Tanzania)",
   "summary": "Last teaching session: mining, resource wealth and poverty, two videos, and Barrick's North Mara conflict. Professor's lesson: legal approval is not social acceptance.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1346,
-  "approx_tokens": 336,
+  "bytes": 1370,
+  "approx_tokens": 342,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6437,6 +6437,18 @@
   "source": "course/sessions/08-risks-mckinsey.md"
  },
  {
+  "path": "course/study/session-09-study.md",
+  "kind": "md",
+  "bytes": 11621,
+  "approx_tokens": 2905,
+  "title": "Study doc, Session 9: Corporate social responsibility in Africa",
+  "summary": "Study sheet for Session 9: the professor's CSR framing and lessons, the Barrick Tanzania case, the engagement ladder, eco-centric CSR, answer pattern, self-test.",
+  "type": "session",
+  "session": 9,
+  "text_sibling": null,
+  "source": "course/sessions/09-csr-barrick.md"
+ },
+ {
   "path": "course/syllabus.md",
   "kind": "md",
   "bytes": 5133,
@@ -6475,8 +6487,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 12173,
-  "approx_tokens": 3043,
+  "bytes": 12778,
+  "approx_tokens": 3194,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",
@@ -6487,8 +6499,8 @@
  {
   "path": "exam/case-lessons-cheatsheet.md",
   "kind": "md",
-  "bytes": 5067,
-  "approx_tokens": 1266,
+  "bytes": 5100,
+  "approx_tokens": 1275,
   "title": "Case lessons cheatsheet",
   "summary": "One table: each case or story, its country, the lesson, the concept and when to cite it as an example in an exam answer.",
   "type": "exam",
@@ -6499,8 +6511,8 @@
  {
   "path": "exam/case-solutions-bank.md",
   "kind": "md",
-  "bytes": 7534,
-  "approx_tokens": 1883,
+  "bytes": 8228,
+  "approx_tokens": 2057,
   "title": "Solutions bank: what firms did and what the class proposed, by problem",
   "summary": "Solutions seen in the course cases grouped by problem type, marked as actual firm action, class proposal or inference, with the case to cite.",
   "type": "exam",
@@ -6523,8 +6535,8 @@
  {
   "path": "exam/format-and-strategy.md",
   "kind": "md",
-  "bytes": 4981,
-  "approx_tokens": 1245,
+  "bytes": 5018,
+  "approx_tokens": 1254,
   "title": "Final exam: format, grading and strategy",
   "summary": "The professor's Nov 26 exam briefing: one new case, six questions at 5 points, lettered justified answers using readings and past cases; plus a template.",
   "type": "exam",
@@ -6583,8 +6595,8 @@
  {
   "path": "exam/practice-questions.parts/03-community-informal-and-people.md",
   "kind": "md",
-  "bytes": 3754,
-  "approx_tokens": 938,
+  "bytes": 3782,
+  "approx_tokens": 945,
   "title": "Practice questions 9-12: community, CSR, informal economy, people",
   "summary": "Four decision questions with lettered model answers: community protest at a mine, designing CSR, selling through the informal economy, and staffing.",
   "type": "exam",

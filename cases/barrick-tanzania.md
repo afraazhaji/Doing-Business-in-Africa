@@ -28,7 +28,7 @@ Prep questions: Barrick's alternatives; challenges for extractive firms in devel
 
 ## Class (Nov 19 recording)
 
-Weak consultation (company pointed to government authorisation), a roughly $2 million payment to government that never reached communities (from the Wispr auto-summary; not found word for word in the transcript), performative environmental work, initiatives aimed at the board. Fixes: town halls with translators, liaisons, community seats in decisions, blasting warnings, fair pay, skills, roads, no riot-police reliance. **Professor's lesson:** legal is not social acceptance; CSR is judged by real poverty alleviation. Nov 22 takeaways by Daniel Chikezie and Nov 26 learning reports by Groups 1, 5 and 6 build on it ([peer-takeaways](../exam/peer-takeaways.md)).
+Weak consultation (company pointed to government authorisation), a student's recollection of a roughly $2 million payment to government that never reached communities (said in class by a student, not in the case; the case says the government had no practical strategy to use mining revenue for affected communities), performative environmental work, initiatives aimed at the board. Fixes: town halls with translators, liaisons, community seats in decisions, blasting warnings, fair pay, skills, roads, no riot-police reliance. **Professor's lesson:** legal is not social acceptance; CSR is judged by real poverty alleviation. Nov 22 takeaways by Daniel Chikezie and Nov 26 learning reports by Groups 1, 5 and 6 build on it ([peer-takeaways](../exam/peer-takeaways.md)).
 
 ## Exam use
 

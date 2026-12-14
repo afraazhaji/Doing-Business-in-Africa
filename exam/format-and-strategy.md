@@ -44,7 +44,7 @@ Date and room live in [STATUS](../STATUS.md). Source: the professor's briefing a
 >
 > **B. Share economics, not charity.** Commit local jobs and local procurement, as JTD subcontracted logistics and processing to locals, so benefits reach people directly, not via the government.
 >
-> **C. Put it in writing.** Sign a community agreement before committing capital and publish promises and results, because money paid to government in Barrick never reached the communities.
+> **C. Put it in writing.** Sign a community agreement before committing capital and publish promises and results, because in Barrick the government had no practical strategy to use mining revenue for the affected communities.
 >
 > **D. Stage and monitor.** Release capital in stages tied to community milestones and track the social licence like a risk (Mudida and Lago: stakeholder engagement pillar).
 

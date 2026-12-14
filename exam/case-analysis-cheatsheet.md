@@ -94,6 +94,7 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 - **Ubuntu:** community before individual. Consult, hire locally, share benefits. Add one caveat (West): a lens, not a guarantee.
 - **54 markets:** choose a country and sector. Don't copy a model across borders (M-Pesa Kenya to Tanzania).
 - **CAGE:** score Cultural, Administrative, Geographic, Economic distance with one fact each, then pick the one or two that bind.
+- **Social licence and CSR (Session 9, professor):** legal is not the same as ethical or accepted, so a permit is not social legitimacy. Consult directly (town halls with local translators, community liaisons, community seats in decisions), share benefits that build capability (teach to fish, not handouts), fix harm (pollution, safety, compensation), do not rely on force, and judge CSR by real poverty reduction, not initiatives announced. Ladder: transactional, transitional, transformational. Add the environment as a stakeholder (Akoto). Layered supply chains do not remove responsibility (cobalt).
 - **Three pillars when law is weak:** regulative (rules, penalties), normative (expected obligations, standards), cognitive (shared habits, symbols). Where courts are weak, enforce through relationships and shared identity ([skin in the game](../course/study/session-07-skin-in-the-game.md)).
 
 ## Step 7. Operations checklist (five pillars, Mudida and Lago)

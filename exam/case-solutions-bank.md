@@ -41,9 +41,11 @@ Use with the [case-analysis-cheatsheet](case-analysis-cheatsheet.md): the table 
 - **Vetting (Mine, from the case):** check ownership and political ties, require references and audit rights, no direct billing, escalate red flags, keep an exit clause. A mandatory partner rule does not remove responsibility (professor).
 
 ## 5. Community protest and weak social licence
-- **What went wrong (Did):** Barrick had legal approval but weak consultation, relied on the anti-riot Field Force Unit, and money paid to government did not reach communities ([Barrick](../cases/barrick-tanzania.md)).
+- **What went wrong (Did):** Barrick had legal approval but weak consultation, relied on the anti-riot Field Force Unit, and the government had no practical strategy to use mining revenue for affected communities ([Barrick](../cases/barrick-tanzania.md)).
 - **Class fixes:** town halls with translators, community liaisons, community seats in decisions, blasting warnings, fair pay, skills, roads, no police reliance.
 - **What worked (Did):** JTD aimed to be treated as "family", funded roads and schools, subcontracted logistics and processing to locals, and trained apprentices ([JTD](../cases/jtd-group.md)).
+- **Professor's mistakes to avoid (Class):** not consulting because "we have legal authorisation"; suppressing protest with force; exploiting weak labour regulation (skipping protective gear). His fixes: town halls with local translators, educated locals as liaisons, community representatives in decisions, no reliance on the FFU, warnings before blasting ([session-09-study](../course/study/session-09-study.md)).
+- **Environment and supply chains (Source):** treat biodiversity as a stakeholder with impact assessments and ESG reporting (Akoto and Takyi); in layered chains such as cobalt, deniability does not remove responsibility (professor's video).
 - **Engagement ladder (Source, case exhibit):** transactional, then transitional, then transformational. Aim for the third.
 - **Shell (Class, Group 6):** clean up early, price legacy and exit, expect liability at home ([accountability](../concepts/accountability-follows-you-home.md)).
 
