@@ -1,16 +1,16 @@
 ---
 type: exam
 title: "Case analysis cheat sheet: how to attack the new exam case"
-summary: "Step-by-step framework for the exam case: find the decision, diagnose institutional gaps, check people and risk, then answer in A to D with evidence."
+summary: "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence."
 session: 10
 source: exam/format-and-strategy.md
-links: [format-and-strategy.md, ../course/study/session-02-study.md]
+links: [format-and-strategy.md, ../course/study/session-02-study.md, ../course/study/session-03-study.md]
 updated: 2026-12-14
 ---
 
 # Case analysis cheat sheet
 
-Closed book, so learn this and rebuild it on the page. Rules from the professor: restate each question, answer in points A to D (4 to 6 lines each), justify everything, cite a reading or past case ([format-and-strategy](format-and-strategy.md)). Questions ask for **decisions**, not definitions. Dates in [STATUS](../STATUS.md).
+Closed book, so learn this and rebuild it on the page. Rules from the professor: restate each question, answer in points A to D (4 to 6 lines each), justify everything, cite a reading or past case ([format-and-strategy](format-and-strategy.md)). Questions ask for **decisions**, not definitions.
 
 ## Step 1. Read the case (15 min)
 
@@ -18,9 +18,30 @@ Closed book, so learn this and rebuild it on the page. Rules from the professor:
 2. **Mark the case** with tags: **I** institutional gap, **G** government or political, **C** community or culture, **P** partner or people, **M** money or currency, **X** ethics or legal. Then read the six questions and match tags to questions.
 3. **Session title check:** which theme is this (context, challenges, opportunities, integration, entry, operations, risk, CSR)? Name it in your first line.
 
-## Step 2. Diagnose institutional weaknesses
+## Step 2. Is the opportunity real? (Session 3)
 
-Find each gap, state its cost, pick a fix. The 11-item list is the professor's slide ([Session 2](../course/sessions/02-challenges-dangote.md)); extra rows are from later sessions. **Solutions seen:** D = a firm did it, S = a reading or exhibit says it, C = class proposed it. Full detail: [case-solutions-bank](case-solutions-bank.md).
+**Five opportunities** (Leke and Signe 2019):
+1. **Population and urbanisation:** 1.2bn to 1.7bn by 2030, over 80% of growth in cities; spending $6.66tn by 2030.
+2. **Industrialisation:** output to nearly $1tn, three quarters import substitution.
+3. **Infrastructure gap:** about 600m lack grid power; whoever solves it earns (about $80bn a year invested).
+4. **Agriculture and resources:** innovation turns wealth into shared development.
+5. **Digital and mobile:** over 120m mobile money accounts.
+
+**It is uneven:** size by country, city and sector (nine countries hold three quarters of GDP; stable, vulnerable and slow growers).
+
+**How winners win:**
+- **Imagination:** see unmet needs as markets (Paga, Indomie).
+- **Long-term commitment:** JTD took six years to first output, self-funded.
+- **Build resilience into the model:** Dangote's integration, own power, government engagement, training academy.
+- **Perceived risk often exceeds real risk** (Aliko Dangote): learn the local context first.
+- **Share the gains:** hire, train, subcontract locally (JTD "family").
+- **Strong home base, then expand with partners** (McKinsey).
+
+If asked "should it enter or expand?", start here, then run Steps 3 to 6 for the risks.
+
+## Step 3. Diagnose institutional weaknesses
+
+Find each gap, state its cost, pick a fix. Most rows come from the professor's Session 2 slide; informality, supplier failure, currency and social licence come from later sessions. **Solutions seen:** D = a firm did it, S = a reading or exhibit says it, C = class proposed it. Full detail: [case-solutions-bank](case-solutions-bank.md).
 
 | Gap to spot | Symptom | Solutions seen in the cases |
 |---|---|---|
@@ -41,20 +62,19 @@ Find each gap, state its cost, pick a fix. The 11-item list is the professor's s
 
 **General fixes for any gap:** integrate (Dangote), partner with vetting, avoid, diversify, or stage the commitment. **Trade-offs:** capital, focus, speed, control.
 
-## Step 3. Government and political check
+## Step 4. Government and political check
 
 - **Obsolescing bargain:** you hold leverage before you invest and lose it after. Ask who can change terms, and when (new government, election, visible profits).
 - **Connections are useful and expire.** They belong to a person or an administration, not the institution. Use them to enter, then protect the investment with owned assets, written agreements, and relationships at several levels. Cite Amankwah-Amoah (political capital depletes) and Dangote (lobbied, but also fought back).
 - **Never rely on one leader or one party.** Set integrity limits.
 
-## Step 4. People and culture check
+## Step 5. People and culture check
 
 - **Ubuntu:** community before individual. Consult, hire locally, share benefits. Add one caveat (West): a lens, not a guarantee.
-- **Relationships first:** socialising before business, consensus is not slowness (Ravindran).
 - **54 markets:** choose a country and sector. Don't copy a model across borders (M-Pesa Kenya to Tanzania).
 - **CAGE:** score Cultural, Administrative, Geographic, Economic distance with one fact each, then pick the one or two that bind.
 
-## Step 5. Operations checklist (five pillars, Mudida and Lago)
+## Step 6. Operations checklist (five pillars, Mudida and Lago)
 
 1. **Strategy:** country by country, re-test before copying.
 2. **Operations:** extend the perimeter (control inputs and distribution), accept redundancy.
@@ -66,32 +86,28 @@ Find each gap, state its cost, pick a fix. The 11-item list is the professor's s
 
 **Entry mode (only if asked):** pick one with a reason (volume, institutions, control, speed), name what you give up, set milestones for the next step, name the fallback (Mahindra, Chen). Stage capital.
 
-## Step 6. Answer in A to D
+## Step 7. Answer in A to D
 
 - **A. Recommendation first.** One clear decision.
 - **B. Why.** Cite the case fact plus a reading.
 - **C. How.** Concrete steps (consult, partner, stage, agreement).
 - **D. Risk and exit.** Trigger points, what you would do if it goes wrong.
 
-If a question has two parts, give each part its own letters. Three or four of the expected points, organised, can earn full marks.
+Two-part question: letters for each part. Three or four expected points, well organised, can earn full marks.
 
 ## Quick lookup: question type to tool
 
 | If the question asks... | Use |
 |---|---|
-| What challenges will the firm face? | Step 2 table |
+| What challenges will the firm face? | Step 3 table |
 | Why did it fail or succeed? | Obsolescing bargain, integrate vs rely on ties (Virgin vs Dangote) |
 | Should it partner? | Vetting steps, McKinsey, Mudida |
 | Local protests or community? | Social licence, Ubuntu, Barrick vs JTD |
-| Should it enter or expand? | 54 markets, CAGE, staging |
-| Supply or contract trouble? | Contract is only as strong as incentives; control the source (White Gold) |
+| Should it enter or expand? | Step 2 opportunity, 54 markets, CAGE, staging |
 | Ethics or corruption? | Integrity limits, escalate red flags, accountability follows you home (Shell) |
-| Regional trade? | Integration ladder, AfCFTA is a free trade area, language |
 
-## Pitfalls
-
-Starting with definitions instead of the decision; a bare yes or no (about 25 to 30%); a case with no named fact; treating Africa as one place or Ubuntu as universal; not restating the question.
+**Pitfalls:** opening with definitions, a bare yes or no (about 25 to 30%), a case with no named fact, treating Africa or Ubuntu as uniform, not restating the question.
 
 ## Related
 
-[case-solutions-bank](case-solutions-bank.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [five pillars](../concepts/five-pillars-of-managing-in-africa.md) · [CAGE](../concepts/cage-distance.md) · [political risk](../concepts/political-risk-and-connections.md) · [social licence](../concepts/social-license-to-operate.md) · [partners](../concepts/partner-selection-and-local-partners.md) · [entry modes](../concepts/market-entry-modes-and-staging.md) · [institutions](../concepts/institutions-and-institutional-voids.md)
+[case-solutions-bank](case-solutions-bank.md) · [case-lessons-cheatsheet](case-lessons-cheatsheet.md) · [session-themes](session-themes.md) · [practice-questions](practice-questions.md) · [concepts](../concepts/INDEX.md) · [Session 3 study](../course/study/session-03-study.md)
