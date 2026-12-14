@@ -4,7 +4,7 @@ title: "Case analysis cheat sheet: how to attack the new exam case"
 summary: "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence."
 session: 10
 source: exam/format-and-strategy.md
-links: [format-and-strategy.md, analysis-frameworks.md, ../course/study/session-02-study.md, ../course/study/session-03-study.md]
+links: [format-and-strategy.md, analysis-frameworks.md, entry-mode-decision-guide.md, ../course/study/session-02-study.md, ../course/study/session-03-study.md]
 updated: 2026-12-14
 ---
 
@@ -88,7 +88,7 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 
 **Partner vetting:** ownership, political ties, track record, references, audit rights, exit clause. A mandatory partner rule does not remove your responsibility (McKinsey).
 
-**Entry mode (only if asked):** pick one with a reason (volume, institutions, control, speed), name what you give up, set milestones for the next step, name the fallback (Mahindra, Chen). Stage capital.
+**Entry mode (only if asked):** pick one with a reason (volume, institutions, control, speed), name what you give up, set milestones, name the fallback. Pros, cons, conditions and scenarios for each mode: [entry-mode-decision-guide](entry-mode-decision-guide.md).
 
 ## Step 8. Answer in A to D
 
@@ -109,6 +109,7 @@ Two-part question: letters for each part. Three or four expected points, well or
 | Local protests or community? | Social licence, Ubuntu, Barrick vs JTD |
 | Should it enter or expand? | Step 2 opportunity, 54 markets, CAGE, staging |
 | Is the market or industry attractive? | Step 3, analysis-frameworks |
+| In what form should it enter or invest? | entry-mode-decision-guide |
 | Ethics or corruption? | Integrity limits, escalate red flags, accountability follows you home (Shell) |
 
 **Pitfalls:** opening with definitions, a bare yes or no (about 25 to 30%), a case with no named fact, treating Africa or Ubuntu as uniform, not restating the question.

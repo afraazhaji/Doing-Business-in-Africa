@@ -16,7 +16,7 @@ One study doc per session, written while studying for the final exam ([STATUS](.
 | 3 | Opportunities: JTD | [session-03-study](session-03-study.md) |
 | 4 | Regional integration | [session-04-study](session-04-study.md), [deep dive](session-04-deep-dive.md), [barriers playbook](session-04-barriers-playbook.md) |
 | 5 | Group project presentations | [session-05-study](session-05-study.md) |
-| 6 | FDI entry: Mahindra | [session-06-study](session-06-study.md) |
+| 6 | FDI entry: Mahindra | [session-06-study](session-06-study.md), [entry modes glossary](session-06-entry-modes-glossary.md) |
 | 7 | Managing operations | not yet written |
 | 8 | Risks: McKinsey | not yet written |
 | 9 | CSR: Barrick | not yet written |

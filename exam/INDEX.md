@@ -17,5 +17,6 @@ Read in this order for a fast review:
 6. [case-analysis-cheatsheet](case-analysis-cheatsheet.md): step-by-step framework for the new case, with an institutional-gap table.
 7. [case-solutions-bank](case-solutions-bank.md): fixes seen in the cases, by problem type, marked as firm action, class proposal or inference.
 8. [analysis-frameworks](analysis-frameworks.md): PESTEL, CAGE, Five Forces and the report structure as exam lenses.
+9. [entry-mode-decision-guide](entry-mode-decision-guide.md): each entry mode with pros, cons, conditions and when to pick it.
 
 Then drill [concepts](../concepts/INDEX.md) self-tests and re-read the readings you cite most ([readings](../readings/INDEX.md)).

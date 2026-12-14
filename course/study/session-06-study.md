@@ -92,4 +92,6 @@ FDI; Triad vs multipolar; entry mode; greenfield; acquisition (partial, staged, 
 
 ## Links
 
+Entry modes explained in plain language: [session-06-entry-modes-glossary](session-06-entry-modes-glossary.md). When to pick each (pros, cons, conditions): [entry-mode-decision-guide](../../exam/entry-mode-decision-guide.md).
+
 [market entry modes](../../concepts/market-entry-modes-and-staging.md) · [partners](../../concepts/partner-selection-and-local-partners.md) · [political risk](../../concepts/political-risk-and-connections.md) · [China in Africa](../../concepts/china-in-africa.md) · [South Africa](../../countries/south-africa.md) · [Egypt](../../countries/egypt.md)
