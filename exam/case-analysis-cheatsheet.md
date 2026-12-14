@@ -71,6 +71,8 @@ Find each gap, state its cost, pick a fix. Most rows come from the professor's S
 - **Obsolescing bargain:** you hold leverage before you invest and lose it after. Ask who can change terms, and when (new government, election, visible profits).
 - **Connections are useful and expire.** They belong to a person or an administration, not the institution. Use them to enter, then protect the investment with owned assets, written agreements, and relationships at several levels. Cite Amankwah-Amoah (political capital depletes) and Dangote (lobbied, but also fought back).
 - **Never rely on one leader or one party.** Set integrity limits.
+- **Risk map (Session 8, professor):** corruption, coups, leadership change, friend-and-enemy politics, currency (the 1995 CFA franc devaluation), climate, language fragmentation, infrastructure, bureaucracy, cyclicality. **Do a risk assessment; it does not mean you do not go.** Price it, stage it, vet partners.
+- **His four lessons:** political connections can come back to haunt you; corruption can be endemic and cleverly organised; multinationals carry moral responsibility for who they do business with; do not ignore red flags. Dilemma he posed: corruption at the top means you either get involved or use local partners, and the second still carries responsibility.
 
 ## Step 6. People and culture check
 

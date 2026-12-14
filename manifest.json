@@ -26,8 +26,8 @@
  {
   "path": "CLAUDE.md",
   "kind": "md",
-  "bytes": 4971,
-  "approx_tokens": 1242,
+  "bytes": 4943,
+  "approx_tokens": 1235,
   "title": "Doing Business in Africa: BUS 4668 Course Repo",
   "summary": null,
   "type": null,
@@ -6223,8 +6223,8 @@
  {
   "path": "course/sessions/08-risks-mckinsey.md",
   "kind": "md",
-  "bytes": 3830,
-  "approx_tokens": 957,
+  "bytes": 3897,
+  "approx_tokens": 974,
   "title": "Session 8: Managing risks, from networking to political connections (McKinsey)",
   "summary": "Risks of doing business in Africa, Group 6's Shell story, risk videos and the McKinsey bribery case. Professor's lesson: connections can haunt you.",
   "type": "session",
@@ -6283,8 +6283,8 @@
  {
   "path": "course/study/INDEX.md",
   "kind": "md",
-  "bytes": 1322,
-  "approx_tokens": 330,
+  "bytes": 1346,
+  "approx_tokens": 336,
   "title": "Study docs index",
   "summary": "One exam study doc per session: my takeaways, key takeaways, keywords, answer patterns and self-tests. Built session by session.",
   "type": "index",
@@ -6425,6 +6425,18 @@
   "source": "course/sessions/07-managing-operations-white-gold.md"
  },
  {
+  "path": "course/study/session-08-study.md",
+  "kind": "md",
+  "bytes": 10335,
+  "approx_tokens": 2583,
+  "title": "Study doc, Session 8: Managing risks and political connections",
+  "summary": "Exam study sheet for Session 8: the risk map, the professor's McKinsey analysis and four lessons, the three readings, currency risk, answer pattern and self-test.",
+  "type": "session",
+  "session": 8,
+  "text_sibling": null,
+  "source": "course/sessions/08-risks-mckinsey.md"
+ },
+ {
   "path": "course/syllabus.md",
   "kind": "md",
   "bytes": 5133,
@@ -6463,8 +6475,8 @@
  {
   "path": "exam/case-analysis-cheatsheet.md",
   "kind": "md",
-  "bytes": 10179,
-  "approx_tokens": 2544,
+  "bytes": 10853,
+  "approx_tokens": 2713,
   "title": "Case analysis cheat sheet: how to attack the new exam case",
   "summary": "Framework for the exam case: find the decision, size the opportunity, diagnose institutional gaps, check people and risk, answer in A to D with evidence.",
   "type": "exam",
@@ -6487,8 +6499,8 @@
  {
   "path": "exam/case-solutions-bank.md",
   "kind": "md",
-  "bytes": 7119,
-  "approx_tokens": 1779,
+  "bytes": 7534,
+  "approx_tokens": 1883,
   "title": "Solutions bank: what firms did and what the class proposed, by problem",
   "summary": "Solutions seen in the course cases grouped by problem type, marked as actual firm action, class proposal or inference, with the case to cite.",
   "type": "exam",

@@ -33,4 +33,6 @@ Thu Nov 12, 2026, 8:00 am ET. Group 6 presented the small business story (Shell 
 
 ## Related chats
 
+- Exam study doc: [Session 8 study](../study/session-08-study.md)
+
 [Video risk summary](../../chats/2026-11-12-video-risk-summary.md); [Risks of doing business in Africa](../../chats/2026-11-05-risks-of-doing-business-in-africa.md) (the Shell story build)

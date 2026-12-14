@@ -36,7 +36,8 @@ Use with the [case-analysis-cheatsheet](case-analysis-cheatsheet.md): the table 
 ## 4. Partner and corruption trouble
 - **What went wrong (Did):** McKinsey took a mandated Black-owned partner, then Regiments and Trillian, with weak vetting. It let Regiments bill directly and ignored red flags.
 - **Response (Did):** suspended state-owned-enterprise work, offered to repay nine months of Eskom fees, apologised, set up a local risk committee and policy review ([McKinsey](../cases/mckinsey-south-africa.md)).
-- **Class fixes:** apology, repayment, exit from state work, headquarters oversight, discipline of those involved.
+- **Class fixes:** apology, repayment, exit from state work, headquarters oversight, discipline of those involved. The professor: repaying the money avoids making things worse; ignoring public red flags is the core failure ([session-08-study](../course/study/session-08-study.md)).
+- **Risk assessment (Source, Mshelia and Anchor):** firms rely mostly on qualitative, local-knowledge assessment; high political risk can be offset by financial and economic attractiveness, so price and stage the risk rather than avoid the market.
 - **Vetting (Mine, from the case):** check ownership and political ties, require references and audit rights, no direct billing, escalate red flags, keep an exit clause. A mandatory partner rule does not remove responsibility (professor).
 
 ## 5. Community protest and weak social licence
