@@ -6475,8 +6475,8 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 1541,
-  "approx_tokens": 385,
+  "bytes": 1755,
+  "approx_tokens": 438,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
@@ -6651,6 +6651,18 @@
   "session": 10,
   "text_sibling": null,
   "source": "context/canvas/_raw/pages.json"
+ },
+ {
+  "path": "mindmap/index.html",
+  "kind": "html",
+  "bytes": 101560,
+  "approx_tokens": 25390,
+  "title": "index.html",
+  "summary": null,
+  "type": null,
+  "session": null,
+  "text_sibling": null,
+  "source": null
  },
  {
   "path": "project/INDEX.md",

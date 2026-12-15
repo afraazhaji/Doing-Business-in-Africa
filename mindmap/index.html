@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doing Business in Africa: course mind map</title>
+<!--
+  BUS 4668 course mind map. One self-contained file: no network requests, no libraries.
+  Layout of this file: CSS, HTML shell, DATA constant (course content), then the script:
+    1 data model   2 force simulation   3 camera   4 drawing   5 interaction   6 panel/search/toggles   7 boot
+  Course content lives only in the DATA constant below; edit it there (or regenerate it).
+-->
+<style>
+:root{
+  --bg:#1e1e1e; --bg2:#161616; --panel:rgba(30,30,30,.92); --border:#333; --text:#dcddde; --muted:#9a9ca1;
+  --gold:#ffd666; --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg2);color:var(--text);font:14px/1.45 var(--font)}
+#stage{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 45%,var(--bg) 0%,var(--bg) 40%,var(--bg2) 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}
+canvas:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* floating toolbar (top-left) */
+#toolbar{position:absolute;top:12px;left:12px;width:300px;max-width:calc(100vw - 24px);padding:12px;background:rgba(30,30,30,.88);
+  border:1px solid var(--border);border-radius:8px;z-index:5;backdrop-filter:blur(4px)}
+#toolbar h1{margin:0;font-size:15px;line-height:1.3;font-weight:650}
+#toolbar .sub{margin:3px 0 10px;font-size:12px;color:var(--muted);line-height:1.4}
+.row{display:flex;gap:8px;align-items:center}
+#q{flex:1;min-width:0;padding:7px 9px;background:#262626;border:1px solid #444;border-radius:6px}
+#q::placeholder{color:#8a8c91}
+#count{font-size:12px;color:var(--muted);margin-top:5px;min-height:17px}
+#optbtn{display:none}
+#opts{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+#opts .line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+#opts label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#opts select{background:#262626;border:1px solid #444;border-radius:5px;padding:3px 4px}
+.btn{background:#2c2c2c;border:1px solid #484848;border-radius:6px;padding:5px 10px;cursor:pointer}
+.btn:hover{background:#383838}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;font-size:12.5px;border-radius:999px;background:#2a2a2a;border:1px solid #484848;cursor:pointer}
+.chip[aria-expanded="false"]{opacity:.55;text-decoration:line-through}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.hint{font-size:11.5px;color:var(--muted)}
+
+/* legend (bottom-left) */
+#legend{position:absolute;left:12px;bottom:12px;padding:9px 11px;background:rgba(30,30,30,.88);border:1px solid var(--border);
+  border-radius:8px;z-index:4;font-size:12px;max-width:calc(100vw - 24px)}
+#legend .lrow{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+#legend .lrow+.lrow{margin-top:6px}
+.sw{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:2px 0;cursor:pointer}
+.sw[aria-pressed="false"]{opacity:.45}
+.ln{display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
+.ln i{display:inline-block;width:22px;height:0;border-top:1.5px solid rgba(255,255,255,.55)}
+.ln i.cross{border-top:1.5px dashed rgba(255,214,102,.9)}
+.ln i.exam{border-top:1.5px dashed rgba(220,221,222,.7)}
+.mk{color:var(--muted)}
+
+/* detail panel (right; bottom sheet on narrow screens) */
+#panel{position:absolute;top:0;right:0;bottom:0;width:360px;max-width:100vw;background:var(--panel);border-left:1px solid var(--border);
+  z-index:8;overflow-y:auto;transform:translateX(102%);transition:transform .22s ease;visibility:hidden;backdrop-filter:blur(6px)}
+#panel.open{transform:none;visibility:visible}
+#panel .bar{height:5px}
+#panel .inner{padding:14px 16px 24px}
+#panel .grp{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+#panel h2{margin:4px 34px 6px 0;font-size:20px;line-height:1.25}
+#panel .close{position:absolute;top:12px;right:10px;width:32px;height:32px;border-radius:6px;background:#2c2c2c;border:1px solid #484848;cursor:pointer;font-size:15px}
+.badge{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid #555;color:var(--text);margin:0 6px 6px 0}
+.badge.warn{border-color:var(--gold);color:var(--gold)}
+.badge.mine{border-color:#9ad0ff;color:#9ad0ff}
+#panel p{margin:8px 0}
+#panel .cite{font-style:italic;color:#c4c6ca}
+#panel h3{margin:18px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+#panel ul{list-style:none;margin:0;padding:0}
+#panel li+li{margin-top:4px}
+.nb{display:block;width:100%;text-align:left;background:#272727;border:1px solid #3a3a3a;border-radius:6px;padding:6px 9px;cursor:pointer}
+.nb:hover{background:#333}
+.nb .nm{display:flex;align-items:center;gap:7px}
+.nb .why{display:block;font-size:12px;color:var(--muted);margin:2px 0 0 17px}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;background:#2d2d2d;border:1px solid #444;margin-right:4px}
+
+#tip{position:fixed;z-index:9;pointer-events:none;max-width:280px;padding:7px 10px;background:#111;border:1px solid #444;border-radius:6px;font-size:12.5px;display:none}
+#tip b{display:block;margin-bottom:2px}
+
+@media (max-width:700px){
+  #toolbar{width:calc(100vw - 24px);padding:9px 11px}
+  #toolbar .sub{margin-bottom:8px}
+  #optbtn{display:inline-block}
+  #opts[hidden]{display:none}
+  #panel{top:auto;left:0;width:100%;height:60vh;border-left:0;border-top:1px solid var(--border);border-radius:12px 12px 0 0;transform:translateY(102%)}
+  #legend{font-size:11.5px;padding:6px 9px}
+  #legend .lrow+.lrow{margin-top:3px}
+}
+@media (prefers-reduced-motion:reduce){#panel{transition:none}}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" tabindex="0" role="application" aria-label="Course mind map. Press slash to search, plus and minus to zoom, arrow keys to pan, zero to reset. A list of all nodes follows the map."></canvas>
+</div>
+
+<div id="toolbar">
+  <h1>Doing Business in Africa: course mind map</h1>
+  <p class="sub">Click a node, drag to move, scroll to zoom, search to find a term.</p>
+  <div class="row">
+    <input id="q" type="search" placeholder="Search terms (press /)" aria-label="Search the mind map" autocomplete="off">
+    <button id="optbtn" class="btn" type="button" aria-expanded="false" aria-controls="opts">Options</button>
+  </div>
+  <div id="count" aria-live="polite"></div>
+  <div id="opts">
+    <div class="line">
+      <label><input type="checkbox" id="t-cross" checked> Cross-links</label>
+      <label><input type="checkbox" id="t-exam" checked> Exam rules</label>
+      <label>Labels
+        <select id="labelmode" aria-label="Label mode">
+          <option value="auto">Auto (by zoom)</option><option value="all">All</option><option value="nuclei">Nuclei only</option>
+        </select></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Collapse or expand a nucleus"></div>
+    <div class="line"><button id="reset" class="btn" type="button">Reset view</button><span class="hint">Shortcut: 0</span></div>
+  </div>
+</div>
+
+<div id="legend" aria-label="Legend">
+  <div class="lrow" id="lg-groups" role="group" aria-label="Nuclei: click to collapse or expand"></div>
+  <div class="lrow">
+    <span class="ln"><i></i>tree link</span><span class="ln"><i class="cross"></i>cross-link</span><span class="ln"><i class="exam"></i>exam rules</span>
+    <span class="mk">&#9873; outside course</span><span class="mk">&#9998; my synthesis</span>
+  </div>
+</div>
+
+<ul id="nodelist" class="sr-only" role="listbox" aria-label="All visible nodes"></ul>
+
+<aside id="panel" role="dialog" aria-labelledby="p-title" aria-modal="false"></aside>
+<div id="tip" role="presentation"></div>
+
+<script>
+/* ===== DATA: course content, copied verbatim from the generated data file ===== */
+const DATA = {
+"meta":{"title":"BUS 4668 Doing Business in Africa: course mind map","groups":["opportunities","weaknesses","solutions","operating"],"note":"Organised by idea, not session. Tags S1-S10 are optional session markers."},
+"nodes":[
+{"id":"opp","label":"Opportunities","group":"opportunities","level":0,"summary":"Africa's opportunity is large, unmet and uneven. Winners size it by country, city and sector, then commit with imagination and patience.","cite":"Leke and Signe; JTD","tags":[],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak","label":"Weaknesses","group":"weaknesses","level":0,"summary":"Weak institutions make deals fragile: rules are not respected, courts are slow, enforcement is poor. Gaps in rules, infrastructure, money and people, plus political and trade risk.","cite":"Amankwah-Amoah et al.; Dangote","tags":[],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol","label":"Solutions","group":"solutions","level":0,"summary":"Design around the gaps: own the weak link, give partners a stake, choose and stage the entry form, and protect the bargain before capital is sunk.","cite":"Dangote; Mudida and Lago; White Gold; Mahindra","tags":[],"flags":{"outside_course":false,"mine":false}},
+{"id":"op","label":"Operating","group":"operating","level":0,"summary":"Earning the right to operate: legal is not the same as ethical or accepted. Social legitimacy, consultation, real CSR, ethics in who you deal with, and relationships.","cite":"Barrick; JTD; McKinsey","tags":[],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-five","label":"Five opportunities","group":"opportunities","level":1,"summary":"Leke and Signe's five growth areas. Use one number per opportunity to size it precisely.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-urban","label":"Urbanisation","group":"opportunities","level":2,"summary":"About 1.2bn people rising to 1.7bn by 2030, with over 80% of growth in cities. Spending reaches $6.66 trillion by 2030.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-industry","label":"Industrialisation","group":"opportunities","level":2,"summary":"Output could double to nearly $1 trillion in a decade. About three quarters of that is import substitution.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-infragap","label":"Infrastructure gap","group":"opportunities","level":2,"summary":"About 600 million people lack grid power; investment has doubled to about $80bn a year. Whoever solves the gap earns from it.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-agri","label":"Agriculture & resources","group":"opportunities","level":2,"summary":"Innovation can turn natural wealth into shared development (gas demand growing 9% a year to 2025).","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-digital","label":"Digital & mobile","group":"opportunities","level":2,"summary":"Over 120 million mobile money accounts, more than half the world's. Could add $300bn to GDP by 2025.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-uneven","label":"Real but uneven","group":"opportunities","level":1,"summary":"Never treat Africa as one market. Size by country, city and sector.","cite":"Ravindran; Leke and Signe; Mudida and Lago","tags":["S1","S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-54","label":"54 markets","group":"opportunities","level":2,"summary":"Each country has its own politics, economy and society (Anglophone, Francophone, Lusophone). Choose the country first, then the sector.","cite":"Ravindran; Makochekanwa (Zimbabwe about 61% informal vs Mauritius about 23%)","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-concentration","label":"Concentrated growth","group":"opportunities","level":2,"summary":"Nine countries make three quarters of GDP; by 2030 Nigeria, Egypt and South Africa hold nearly half of household consumption. McKinsey's stability index splits stable, vulnerable and slow growers.","cite":"Leke and Signe 2019","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-winners","label":"How winners win","group":"opportunities","level":1,"summary":"Winners combine imagination (see needs as markets) with long-term commitment, and share the gains locally.","cite":"Leke, Chironga and Desvaux (HBR); Leke and Signe","tags":["S3","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-imagination","label":"Imagination","group":"opportunities","level":2,"summary":"See unmet needs as markets and adapt product, price and distribution. Indomie's single-serve packs and feet-on-the-street network; SABMiller's Hero beer priced 25% below its rival.","cite":"HBR (Leke, Chironga and Desvaux 2018); Paga","tags":["S3","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-commitment","label":"Long-term commitment","group":"opportunities","level":2,"summary":"Patient, often self-funded capital. JTD took six years to first output; Aliko Dangote says perceived risk often exceeds real risk, so learn the local context first.","cite":"JTD case; Leke and Signe","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-sharedvalue","label":"Shared value","group":"opportunities","level":2,"summary":"Give back in a way that also benefits the company: hire, train, subcontract and buy locally. JTD's founder: charity does not change lives, business does.","cite":"JTD case","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-ladder","label":"Integration ladder","group":"opportunities","level":1,"summary":"Five stages of regional economic integration; each contains the one before. Name the stage before arguing.","cite":"Class notes (Session 4)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-fta","label":"Free trade area","group":"opportunities","level":2,"summary":"No tariffs among members, but each keeps its own external tariffs. AfCFTA sits here, so rules of origin matter.","cite":"Class notes; Songwe et al.","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-cu","label":"Customs union","group":"opportunities","level":2,"summary":"Adds one common external tariff. Examples like the EAC or SACU are general knowledge.","cite":"Class notes (examples general)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-cm","label":"Common market","group":"opportunities","level":2,"summary":"Adds free movement of labour and capital.","cite":"Class notes (detail general)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-eu","label":"Economic union","group":"opportunities","level":2,"summary":"Adds harmonised economic policy, often one currency.","cite":"Class notes (detail general)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-pu","label":"Political union","group":"opportunities","level":2,"summary":"The end stage: shared government, like the US as a federation. The EU is only a partial case.","cite":"Class notes (examples general)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-afcfta","label":"AfCFTA","group":"opportunities","level":2,"summary":"Signed in Kigali in 2018, trading from 2021: pools small markets into $2.5tn and 1.3bn people and lets Africa negotiate with one voice, like ASEAN. Gains to 2045 are modest (GDP +0.5%) but could multiply 2 to 4 times if NTBs are cut.","cite":"Songwe, Macleod and Karingi 2021","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-sizing","label":"Sizing a market","group":"opportunities","level":1,"summary":"The professor's project method: macro country and industry analysis, then a clear decision with risks and mitigations. Use as lenses on the exam, applied to case facts.","cite":"Project brief and feedback (Group 6 Ghana)","tags":["S5"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-pestel","label":"PESTEL","group":"opportunities","level":2,"summary":"Political, economic, social, technological, environmental, legal factors. Pick the two or three that decide the answer, one case fact each.","cite":"General knowledge, used in the project","tags":["S5"],"flags":{"outside_course":true,"mine":false}},
+{"id":"opp-cage","label":"CAGE distance","group":"opportunities","level":2,"summary":"Score cultural, administrative, geographic and economic distance, one fact each, then pick the one or two that bind. Group 6's Ghana: cultural low, administrative high, geographic high, economic moderate.","cite":"Ravindran; Group 6 project","tags":["S1","S5","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-fiveforces","label":"Five Forces + govt","group":"opportunities","level":2,"summary":"Rate entrants, suppliers, buyers, substitutes and rivalry, then give a verdict (Ghana gold: moderately unattractive). Group 6 added government as a sixth force.","cite":"Group 6 project","tags":["S5"],"flags":{"outside_course":false,"mine":false}},
+{"id":"opp-goconditions","label":"Go with conditions","group":"opportunities","level":2,"summary":"Group 6: enter Ghana gold with a credible Ghanaian partner, if the asset is held via a treaty country, terms are ratified, the asset absorbs a 12% royalty, and a community agreement comes first.","cite":"Group 6 Agnico Eagle in Ghana","tags":["S5"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-informal","label":"Informal economy","group":"weaknesses","level":1,"summary":"Informality is permanent, large and tied to the formal economy. Work with it and formalise gradually.","cite":"Makochekanwa 2020","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-informal-size","label":"Permanent & large","group":"weaknesses","level":2,"summary":"About 35% of GDP (down from about 42% in 1991) but about 80% of non-agricultural jobs. Shrinking slowly, not disappearing; cash economies hurt models like Uber in South Africa (peer story).","cite":"Makochekanwa 2020","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-enforcement","label":"Enforcement, not rules","group":"weaknesses","level":2,"summary":"Informality is driven mainly by weak enforcement, corruption, tax burden and poverty, not just the number of rules.","cite":"Makochekanwa 2020","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-rules","label":"Voids: rules","group":"weaknesses","level":1,"summary":"Professor's checklist of institutional dysfunction, rules group. Rules are not respected, the judicial system is poor, enforcement is weak.","cite":"Professor's Session 2 checklist; Amankwah-Amoah et al.","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-legal","label":"Poor legal enforcement","group":"weaknesses","level":2,"summary":"Contracts are ignored and courts are slow. Pair with Dangote's 42-month Benue delay and Virgin's ignored terminal deal.","cite":"Checklist item 1; Dangote; Virgin Nigeria","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-property","label":"Weak property rights","group":"weaknesses","level":2,"summary":"Land, licence and contract claims are hard to defend. White Gold: suppliers sold the contracted cotton elsewhere.","cite":"Checklist item 3; White Gold","tags":["S2","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-policy","label":"Policy uncertainty","group":"weaknesses","level":2,"summary":"A new government drops its predecessor's promises. Tanzania's new president refused Dangote's cheap-gas deal and banned coal imports.","cite":"Checklist item 6; Dangote (Tanzania)","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-info","label":"Poor disclosure","group":"weaknesses","level":2,"summary":"Opaque partners and hidden owners. McKinsey's mandated partners were politically connected.","cite":"Checklist item 4; McKinsey","tags":["S2","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-infra","label":"Voids: infrastructure","group":"weaknesses","level":1,"summary":"Checklist, infrastructure group. Earlier Nigerian ventures failed from poor power and inconsistent policy (Arthur Andersen, in the Dangote case).","cite":"Professor's checklist; Dangote","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-transport","label":"Poor transport","group":"weaknesses","level":2,"summary":"Roads, ports and borders raise cost. JTD's nearest rail station was about 278 km from its mine.","cite":"Checklist item 2; JTD","tags":["S2","S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-power","label":"Limited electricity","group":"weaknesses","level":2,"summary":"Outages and generators. Energy is almost 40% of cement cost for Dangote.","cite":"Checklist item 8; Dangote","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-crossborder","label":"Low cross-border trade","group":"weaknesses","level":2,"summary":"Transit disputes and borders disconnect markets. Benin held up Dangote's trucks.","cite":"Checklist item 11; Dangote","tags":["S2","S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-money","label":"Voids: money","group":"weaknesses","level":1,"summary":"Checklist, money group: costly to start, hard to borrow, heavy taxes.","cite":"Professor's checklist","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-startup","label":"High start-up cost","group":"weaknesses","level":2,"summary":"Slow registration and many approvals; setting up takes two days in Rwanda and over a year elsewhere (Session 8 video).","cite":"Checklist item 7","tags":["S2","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-credit","label":"Limited credit","group":"weaknesses","level":2,"summary":"SME obstacle number one is access to finance: about 75% self-financed, 10% bank loans. JTD self-funded for six years.","cite":"Checklist item 9; Leke and Signe; JTD","tags":["S2","S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-tax","label":"High tax burden","group":"weaknesses","level":2,"summary":"Tax and social-security wedges push firms into informality.","cite":"Checklist item 10; Makochekanwa","tags":["S1","S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-people","label":"Voids: people","group":"weaknesses","level":1,"summary":"Checklist, people group: few skilled workers and managers, plus labour friction.","cite":"Professor's checklist; Mudida and Lago","tags":["S2","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-skills","label":"Few skilled workers","group":"weaknesses","level":2,"summary":"Few managers and technicians, so top talent costs a premium.","cite":"Checklist item 5; JTD; Mudida and Lago","tags":["S2","S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-labour","label":"Labour friction","group":"weaknesses","level":2,"summary":"JTD's pay gap (locals about ¥30,000 to 50,000 vs Chinese staff at least ¥300,000) and clashes over weekly pay, tea breaks and overtime; strong unions.","cite":"JTD case; White Gold (union, strikes)","tags":["S3","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-political","label":"Political dependence","group":"weaknesses","level":1,"summary":"Deals resting on one leader or government are fragile. Contracts with governments are not cast in stone.","cite":"Amankwah-Amoah et al. 2023","tags":["S2","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-obsolescing","label":"Obsolescing bargain","group":"weaknesses","level":2,"summary":"You hold the leverage before you invest and lose it once capital is sunk and you look profitable. Virgin lost its terminal concession; Dangote lost cheap gas in Tanzania.","cite":"Amankwah-Amoah et al.; Dangote","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-polcapital","label":"Connections expire","group":"weaknesses","level":2,"summary":"Political capital belongs to a person or administration and depletes. Political connections can come back to haunt you.","cite":"Amankwah-Amoah et al. (P2); professor (Session 8)","tags":["S2","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-virgin","label":"Virgin Nigeria","group":"weaknesses","level":2,"summary":"A personal Branson-Obasanjo deal. In 2008 the new president disowned the special terminal deal; rebranding drained resources; collapse in 2012.","cite":"Amankwah-Amoah et al. 2023","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-trade","label":"Trade barriers","group":"weaknesses","level":1,"summary":"Africa is split into small markets; tariffs are the smaller problem.","cite":"Songwe et al. 2021; Kiswahili article","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-ntb","label":"Non-tariff barriers","group":"weaknesses","level":2,"summary":"Standards, certificates, slow customs, infrastructure and language raise costs about 14.3%, against a 6.9% average tariff.","cite":"Songwe et al. 2021","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-small","label":"Small, split markets","group":"weaknesses","level":2,"summary":"55 AU states, 22 with under 10 million people, across 107 intra-African land borders.","cite":"Songwe et al. 2021","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-roo","label":"Rules of origin","group":"weaknesses","level":2,"summary":"In a free trade area goods could enter via the lowest-tariff member, so origin rules are needed; AfCFTA's are still unsettled.","cite":"Songwe et al.; Session 4 deep dive","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-language","label":"Language fragmentation","group":"weaknesses","level":2,"summary":"Over 3,000 languages and no lingua franca raise trade costs and weaken trust.","cite":"Chrysostome et al. 2025 (Kiswahili)","tags":["S4","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-afcfta-costs","label":"AfCFTA costs","group":"weaknesses","level":2,"summary":"Tariff revenue falls 2.9% by 2025 and 8.5% by 2040; earlier integration attempts were never implemented.","cite":"Songwe et al. 2021","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-risk","label":"Risk map","group":"weaknesses","level":1,"summary":"The professor's risk list: corruption, coups, leadership change, friend-and-enemy politics, currency, climate, languages, infrastructure, bureaucracy, cyclicality.","cite":"Professor (Nov 12 recording); Session 8 videos","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-polrisk","label":"Coups & leadership change","group":"weaknesses","level":2,"summary":"The government that was your friend is gone, and everyone knows you were its friend. Your friend's enemy may become your enemy.","cite":"Professor (Session 8)","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-currency","label":"Currency (1995 CFA)","group":"weaknesses","level":2,"summary":"In 1995 France halved the CFA franc used by West and Central African countries: imported inputs doubled overnight. Naira swings too.","cite":"Professor (Session 8)","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"weak-corruption","label":"Endemic corruption","group":"weaknesses","level":2,"summary":"Corruption can be endemic and cleverly organised, up to state capture. Under Zuma the Gupta network held sway.","cite":"Professor; McKinsey case","tags":["S8","S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-design","label":"Design around gaps","group":"solutions","level":1,"summary":"Own or integrate the weak link where markets fail. Trade-offs: capital, focus, speed, control.","cite":"Dangote; Mudida and Lago","tags":["S2","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-dangote","label":"Dangote Group","group":"solutions","level":2,"summary":"Built its own assets around the gaps and fought back when governments broke promises: held out 42 months for Benue, built Cameroon despite a stoppage, installed gas turbines in Tanzania in late 2018.","cite":"Dangote case","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-vertical","label":"Vertical integration","group":"solutions","level":2,"summary":"Quarries, own coal mines, a bag maker, over 12,000 trucks and a truck assembly JV. Integrate while markets fail; unwind as they mature (capital-intensive, against stick to the knitting).","cite":"Dangote case","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-captive","label":"Captive power","group":"solutions","level":2,"summary":"Own power plants that run on coal or gas, so outages and fuel shocks do not stop production.","cite":"Dangote case","tags":["S2"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-perimeter","label":"Extended perimeter","group":"solutions","level":2,"summary":"Take control of what you would normally outsource: power, distribution, even import trading. Accept redundant structures.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-staggered","label":"Staggered operations","group":"solutions","level":2,"summary":"Import first, then control distribution, then add local value, then integrate forward.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-pillars","label":"Five pillars","group":"solutions","level":1,"summary":"Mudida and Lago's five pillars of managing in Africa. A checklist for any operations question.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-p1","label":"1 Strategy","group":"solutions","level":2,"summary":"Country-by-country analysis; re-test the model before copying. M-Pesa found Tanzania harder than Kenya.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-p2","label":"2 Operations","group":"solutions","level":2,"summary":"Weak infrastructure and thin industry: extend the perimeter, stagger, accept redundancy (Coca-Cola's bottler ran 19 factories in 13 countries).","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-p3","label":"3 Finance & resources","group":"solutions","level":2,"summary":"Family wealth is concentrated and bank access poor: partner with well-connected locals; consider buying mid-sized local firms (L'Oréal bought Nice & Lovely).","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-p4","label":"4 People management","group":"solutions","level":2,"summary":"Budget for top managers, partner with schools, offer family health cover and clear careers.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-p5","label":"5 Stakeholder engagement","group":"solutions","level":2,"summary":"Corruption is rejected publicly and tolerated privately: be patient, pick trustworthy partners, be public. Countries are relationship-oriented, not legalistic.","cite":"Mudida and Lago 2015","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-deals","label":"Make deals stick","group":"solutions","level":1,"summary":"A contract is only as strong as the incentive behind it, so change the incentive.","cite":"White Gold; Hansen et al.","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-incentive","label":"Contracts need incentives","group":"solutions","level":2,"summary":"When prices jump, a paper contract will not hold if breaking it pays more. Build deals that survive the shift.","cite":"White Gold case","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-source","label":"Control the source","group":"solutions","level":2,"summary":"Own or invest upstream so supply does not depend on a partner's goodwill. CBT's fourth option: new seed and training for local cotton growers.","cite":"White Gold case","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-skin","label":"Skin in the game","group":"solutions","level":2,"summary":"Give the other side a stake (training, equipment, subcontracts) so keeping the deal pays more than breaking it. A stake is no guarantee: keep alternatives.","cite":"Session 7 companion; JTD; White Gold","tags":["S7"],"flags":{"outside_course":false,"mine":true}},
+{"id":"sol-whitegold","label":"White Gold (CBT)","group":"solutions","level":2,"summary":"Cotton jumped from about ¥18,000 to over ¥30,000 a ton and Benin's suppliers broke CBT's price contract; it stopped for five months. China refused its exit request.","cite":"White Gold in Benin case","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-hansen","label":"Diversify & network","group":"solutions","level":2,"summary":"Local Tanzanian firms reverse textbook advice: diversify instead of focus, network instead of compete, internationalise to overcome weakness.","cite":"Hansen et al.","tags":["S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-pillars3","label":"Three pillars","group":"solutions","level":1,"summary":"Scott's institutional pillars: force it, make it the standard, make it look normal. Where law is weak, the normative and cognitive pillars substitute.","cite":"Chrysostome et al. 2025 (Kiswahili)","tags":["S4","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-regulative","label":"Regulative","group":"solutions","level":2,"summary":"Rules, mandates, penalties and incentives (coercive pressure). Kiswahili on customs forms; tax breaks for users.","cite":"Kiswahili article","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-normative","label":"Normative","group":"solutions","level":2,"summary":"Expected obligations and standards (normative pressure). Role-model countries; Tanzania's chamber requires Kiswahili beside English.","cite":"Kiswahili article","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-cognitive","label":"Cognitive","group":"solutions","level":2,"summary":"Shared, taken-for-granted habits (mimetic pressure). Success stories, trade-fair symbols, Safaricom slogans.","cite":"Kiswahili article","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-kiswahili","label":"Kiswahili roadmap","group":"solutions","level":2,"summary":"A common trade language built through the three pillars over a 25-year, five-phase roadmap, beside local languages. Over 200m speakers; AU working language.","cite":"Chrysostome et al. 2025 (professor first author)","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-modes","label":"Entry modes","group":"solutions","level":1,"summary":"Modes trade off control, flexibility, speed and risk. Pick one with a reason, name what you give up, stage it.","cite":"Oguji and Owusu; Chen et al.; Lu et al.; Mahindra","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-export","label":"Export or import","group":"solutions","level":2,"summary":"Cheapest way to test a market, but import duty (25% on built-up vehicles) and 2+ month lead times.","cite":"Mahindra case","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-assembly","label":"Contract assembly","group":"solutions","level":2,"summary":"A vendor assembles your kits in spare capacity: about 10-day lead time, about 25% cheaper shipping, low control. Fits a few thousand units a year.","cite":"Mahindra case","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-jv","label":"Joint venture","group":"solutions","level":2,"summary":"Local knowledge, legitimacy and shared risk, but shared control and partner risk. Lu: favoured under high political hazard.","cite":"Lu et al. 2018; McKinsey (partner risk)","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-partial","label":"Partial acquisition","group":"solutions","level":2,"summary":"At least 15% and under 100%, with no option to buy the rest. Seen in older deals without earn-outs.","cite":"Oguji and Owusu 2017","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-staged-acq","label":"Staged acquisition","group":"solutions","level":2,"summary":"Buy in phases with call options or earn-outs. Chosen under mild regulation, a target needing work and a fragmented market.","cite":"Oguji and Owusu 2017","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-full","label":"Full acquisition","group":"solutions","level":2,"summary":"100% on day one when you have host-country and target experience and keep top management. Chen: favoured where factor markets improve fast.","cite":"Oguji and Owusu 2017; Chen et al. 2017","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-greenfield","label":"Greenfield / own plant","group":"solutions","level":2,"summary":"Full control and a long-term signal, but slow and fixed-cost heavy (M&M needed about 6,000 units a year). Chen: favoured where formal institutions improve fast.","cite":"Chen et al. 2017; Mahindra case","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-staging","label":"Stage & locate","group":"solutions","level":1,"summary":"Entry is staged, not chosen once: milestones, triggers and a fallback, plus where you sell from.","cite":"Mahindra; JTD; Oguji (Uppsala logic)","tags":["S6","S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-staged","label":"Staged commitment","group":"solutions","level":2,"summary":"Commit more as you learn and as volume justifies it, with walk-away triggers. Mahindra angle: contract assembly now, own plant later.","cite":"Mahindra case; Oguji and Owusu","tags":["S6","S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-hub","label":"Hub strategy","group":"solutions","level":2,"summary":"Serve neighbours from one base (South Africa, 17 first-line markets). Limit: only Egypt and South Africa had sizeable middle classes. A location strategy, not a mode.","cite":"Mahindra case","tags":["S4","S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-wait","label":"Wait and watch","group":"solutions","level":2,"summary":"A stage, not a mode: keep costs low while recovery is uncertain, but keep paying the import duty and lose time.","cite":"Mahindra case","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-mahindra","label":"Mahindra (M&M SA)","group":"solutions","level":2,"summary":"Four options: contract assembly, own plant, wait, hub. 11,000 vehicles in five years sat below the roughly 6,000-a-year own-plant threshold; it bought out its local partner in 2009.","cite":"Mahindra and Mahindra in South Africa case","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-readings","label":"Mode follows institutions","group":"solutions","level":2,"summary":"Chen: greenfield where formal institutions improve fast, acquisition where factor markets do. Lu: JV under high political hazard. Oguji: staged when unsure, full when experienced.","cite":"Chen et al.; Lu et al.; Oguji and Owusu","tags":["S6"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-tradefix","label":"Barrier fixes","group":"solutions","level":1,"summary":"Spot the barrier, say who can fix it (bloc, association or firm), choose the fix.","cite":"Session 4 barriers playbook","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-blocfix","label":"Bloc fixes","group":"solutions","level":2,"summary":"Settle rules of origin, harmonise standards, cut unnecessary NTMs (gains multiply 2 to 4 times), negotiate as one voice.","cite":"Songwe et al. 2021","tags":["S4"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-firmfix","label":"Firm fixes","group":"solutions","level":2,"summary":"Own the weak link, comply to reopen routes (Dangote accepted trackers in Benin), use rail and ports (JTD's Walvis Bay plan). Local clearing partners and early certification are my additions.","cite":"Dangote; JTD; playbook","tags":["S4"],"flags":{"outside_course":false,"mine":true}},
+{"id":"sol-protect","label":"Protect the bargain","group":"solutions","level":1,"summary":"Lock in protection before capital is sunk, and never depend on one leader.","cite":"Amankwah-Amoah et al.; Group 6; Mshelia and Anchor","tags":["S2","S5","S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-treaty","label":"Treaty & ratified terms","group":"solutions","level":2,"summary":"Hold the asset through a treaty country and get fiscal terms ratified by parliament, so a new government cannot easily disown them.","cite":"Group 6 Ghana project","tags":["S5"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-ties","label":"Ties at many levels","group":"solutions","level":2,"summary":"Replace gentlemen's agreements with continuous scanning and bargaining with each new government; relationships across parties and levels.","cite":"Amankwah-Amoah et al. 2023; Group 1","tags":["S2","S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-assess","label":"Assess, don't avoid","group":"solutions","level":2,"summary":"Do a risk assessment; it does not mean you do not go. Firms use qualitative assessment, and high political risk can be offset by economic attractiveness.","cite":"Mshelia and Anchor 2019; professor","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-vetting","label":"Due diligence & vetting","group":"solutions","level":2,"summary":"Check ownership, political ties, track record and references; audit rights, no direct billing, an exit clause. A mandated partner rule does not remove your responsibility.","cite":"McKinsey case; Mudida and Lago","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"sol-governance","label":"Governance protects FDI","group":"solutions","level":2,"summary":"Rising geopolitical risk cuts FDI, but effective governance in the destination protects it.","cite":"Bussy and Zheng 2023","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-legit","label":"Social legitimacy","group":"operating","level":1,"summary":"A permit is not acceptance. In weak institutions a firm can follow every rule and still fail without community legitimacy.","cite":"Barrick; JTD; professor (Nov 19)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-legalethical","label":"Legal ≠ ethical","group":"operating","level":2,"summary":"Being legal does not make something ethical or consistent with CSR; corruption undermines the permit in communities' eyes. Long abuse created distrust that will take generations to change.","cite":"Professor (Session 9)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-licence","label":"Social licence to operate","group":"operating","level":2,"summary":"Community acceptance earned through the right things, done the right way, with no ongoing harm, sustained over time.","cite":"Barrick case; Session 9 study (formula mine)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-barrick","label":"Barrick (North Mara)","group":"operating","level":2,"summary":"Every legal permit but no consultation, pollution, few local jobs and reliance on anti-riot police. An NGO: for communities, legal papers are NOTHING.","cite":"Barrick Gold in Tanzania case","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-jtd","label":"JTD as 'family'","group":"operating","level":2,"summary":"Aimed to be jia ji ren (family member): funded roads and schools, subcontracted logistics and processing to locals, trained apprentices.","cite":"JTD case","tags":["S3"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-consult","label":"Consultation","group":"operating","level":1,"summary":"Consult directly with the community; a weak government may not speak for its people.","cite":"Professor (Session 9); Barrick","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-townhalls","label":"Town halls + translators","group":"operating","level":2,"summary":"Hold town halls with local translators: the community speaks Swahili, not English.","cite":"Professor (Session 9)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-liaisons","label":"Community liaisons","group":"operating","level":2,"summary":"Educated locals from the community act as the relay between firm and community.","cite":"Professor (Session 9)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-seats","label":"Community seats","group":"operating","level":2,"summary":"Community representatives take part in decisions: shared control, the transformational level.","cite":"Professor (Session 9); Barrick exhibit","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-noforce","label":"No force, fix harm","group":"operating","level":2,"summary":"Stop relying on the FFU (Tanzania's anti-riot police); people have the right to protest. Warn before blasting, protect the lake, pay fair compensation.","cite":"Barrick case; professor","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-agreement","label":"Community agreement first","group":"operating","level":2,"summary":"Sign a community agreement before committing capital, and put promises in writing.","cite":"Group 6 Ghana; format-and-strategy example","tags":["S5","S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-csr","label":"CSR that works","group":"operating","level":1,"summary":"How CSR is delivered matters more than how much is spent. Judge it by real poverty alleviation, not initiatives announced.","cite":"Barrick exhibit (Bowen et al.); professor","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-ladder","label":"Engagement ladder","group":"operating","level":2,"summary":"Transactional (giving back, one-way) to transitional (building bridges, two-way) to transformational (shared control, joint benefits). Aim for the third.","cite":"Bowen et al. 2008, Barrick Exhibit 1","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-fish","label":"Teach to fish","group":"operating","level":2,"summary":"Build capability (skills, jobs, local procurement) rather than handouts; people who only get fish come back.","cite":"Professor (Session 9); JTD","tags":["S3","S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-poverty","label":"Measure poverty alleviation","group":"operating","level":2,"summary":"Track real outcomes; initiatives aimed at the board's image are performative. Caveat: a coup can wipe out infrastructure CSR.","cite":"Professor (Session 9)","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-carroll","label":"Carroll's pyramid","group":"operating","level":2,"summary":"Economic, legal, ethical, philanthropic. Barrick gave and leaned on legal permits but skipped the ethical layer. Visser's African order is unverified.","cite":"Not in any course source","tags":["S7","S9"],"flags":{"outside_course":true,"mine":false}},
+{"id":"op-env","label":"Environment & chains","group":"operating","level":1,"summary":"Responsibility extends to nature and to every layer of the supply chain.","cite":"Akoto and Takyi; professor's videos","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-akoto","label":"Biodiversity & ESG","group":"operating","level":2,"summary":"Treat biodiversity as a central stakeholder in an eco-centric CSR model; run impact assessments and report targets in ESG reporting, aligned with the SDGs.","cite":"Akoto and Takyi 2025","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-cobalt","label":"Cobalt: layered chains","group":"operating","level":2,"summary":"Children dig DRC cobalt for about eight pence a day; traders and exporters between mine and phone maker give multinationals deniability. Layers do not remove responsibility.","cite":"Professor's Session 9 video","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-resourcecurse","label":"Resource curse","group":"operating","level":2,"summary":"The DRC is richest in minerals and among the poorest; in Niger over three quarters lack electricity. Barrick: no state plan to use mining revenue for communities.","cite":"Professor (Session 9); Barrick case","tags":["S9"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-smeenforce","label":"Enforcing CSR","group":"operating","level":2,"summary":"Where law is weak, buyers require suppliers to meet standards, associations set codes, incentives help SMEs. Tying it to AfCFTA is only a proposal.","cite":"Akoto and Takyi; Session 9 study (synthesis mine)","tags":["S9"],"flags":{"outside_course":false,"mine":true}},
+{"id":"op-ethics","label":"Ethics & corruption","group":"operating","level":1,"summary":"Multinationals carry moral responsibility for who they do business with; set integrity limits before you go.","cite":"McKinsey; professor (Nov 12, Nov 26)","tags":["S8","S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-moral","label":"Moral responsibility","group":"operating","level":2,"summary":"You are responsible for your partners, especially in a country you know is high-risk. Using local partners ('we did not know') still carries responsibility.","cite":"Professor (Session 8)","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-redflags","label":"Don't ignore red flags","group":"operating","level":2,"summary":"McKinsey's red flags were public (Zuma scandals, the Gupta wedding landing, the Public Protector's report). Escalate them.","cite":"McKinsey case; professor","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-mckinsey","label":"McKinsey in S. Africa","group":"operating","level":2,"summary":"Mandated partner chain (Letsema, Regiments, Trillian); an Eskom deal with no competitive bid; about $100m paid. Apology, repayment offer, exit from state work.","cite":"McKinsey and Company case","tags":["S8"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-dilemma","label":"Corruption dilemma","group":"operating","level":2,"summary":"If rivals bribe and courts are corrupt, there is no clean answer. Preset integrity limits, vetting and HQ oversight; home-country law (OECD, Canada, US) can prosecute foreign bribery.","cite":"Professor (Nov 26 debate)","tags":["S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-accountability","label":"Accountability follows home","group":"operating","level":2,"summary":"Liability and reputation travel: Shell was litigated in London over Nigeria. Clean up early, price legacy and exit.","cite":"Shell story (Group 6); McKinsey","tags":["S10"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-relations","label":"Relationships & culture","group":"operating","level":1,"summary":"Business runs on culture and relationships: relationships come before business, and consensus is not slowness.","cite":"Ravindran; Mangena; Nussbaum; West","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-ubuntu","label":"Ubuntu","group":"operating","level":2,"summary":"A person is a person through other persons: community before the individual. The reason to consult, hire locally and share benefits. West: a lens, evidence is thin.","cite":"Mangena; Nussbaum; West 2014","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-cmp","label":"Common Moral Position","group":"operating","level":2,"summary":"In Ubuntu's ethics the community sets and guards moral standards.","cite":"Mangena","tags":["S1"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-relfirst","label":"Relationships first","group":"operating","level":2,"summary":"Greetings, the chief, socialising before business, consensus decisions. Countries are relationship-oriented, not legalistic.","cite":"Ravindran 2016; Mudida and Lago","tags":["S1","S7"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-exam","label":"Exam rules","group":"operating","level":1,"summary":"The professor's rules for the final case exam (a note cluster, not course theory).","cite":"Professor (Nov 26 briefing)","tags":["S10","exam"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-exam-decide","label":"Decide","group":"operating","level":2,"summary":"Questions ask for decisions: what should we do, what should we recommend? Recommendation first.","cite":"Professor (Nov 26)","tags":["S10","exam"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-exam-ad","label":"Restate, then A to D","group":"operating","level":2,"summary":"Rewrite each question, then distinct points A to D, four to six lines each. A wall of text can get zero.","cite":"Professor (Nov 26)","tags":["S10","exam"],"flags":{"outside_course":false,"mine":false}},
+{"id":"op-exam-justify","label":"Justify & cite","group":"operating","level":2,"summary":"A bare yes or no earns about 25 to 30%. Use a reading to convince, plus one past-case fact as an example.","cite":"Professor (Nov 26)","tags":["S10","exam"],"flags":{"outside_course":false,"mine":false}}
+],
+"links":[
+{"source":"opp","target":"opp-five","type":"tree"},
+{"source":"opp-five","target":"opp-urban","type":"tree"},
+{"source":"opp-five","target":"opp-industry","type":"tree"},
+{"source":"opp-five","target":"opp-infragap","type":"tree"},
+{"source":"opp-five","target":"opp-agri","type":"tree"},
+{"source":"opp-five","target":"opp-digital","type":"tree"},
+{"source":"opp","target":"opp-uneven","type":"tree"},
+{"source":"opp-uneven","target":"opp-54","type":"tree"},
+{"source":"opp-uneven","target":"opp-concentration","type":"tree"},
+{"source":"opp","target":"opp-winners","type":"tree"},
+{"source":"opp-winners","target":"opp-imagination","type":"tree"},
+{"source":"opp-winners","target":"opp-commitment","type":"tree"},
+{"source":"opp-winners","target":"opp-sharedvalue","type":"tree"},
+{"source":"opp","target":"opp-ladder","type":"tree"},
+{"source":"opp-ladder","target":"opp-fta","type":"tree"},
+{"source":"opp-ladder","target":"opp-cu","type":"tree"},
+{"source":"opp-ladder","target":"opp-cm","type":"tree"},
+{"source":"opp-ladder","target":"opp-eu","type":"tree"},
+{"source":"opp-ladder","target":"opp-pu","type":"tree"},
+{"source":"opp-ladder","target":"opp-afcfta","type":"tree"},
+{"source":"opp","target":"opp-sizing","type":"tree"},
+{"source":"opp-sizing","target":"opp-pestel","type":"tree"},
+{"source":"opp-sizing","target":"opp-cage","type":"tree"},
+{"source":"opp-sizing","target":"opp-fiveforces","type":"tree"},
+{"source":"opp-sizing","target":"opp-goconditions","type":"tree"},
+{"source":"weak","target":"weak-informal","type":"tree"},
+{"source":"weak-informal","target":"weak-informal-size","type":"tree"},
+{"source":"weak-informal","target":"weak-enforcement","type":"tree"},
+{"source":"weak","target":"weak-rules","type":"tree"},
+{"source":"weak-rules","target":"weak-legal","type":"tree"},
+{"source":"weak-rules","target":"weak-property","type":"tree"},
+{"source":"weak-rules","target":"weak-policy","type":"tree"},
+{"source":"weak-rules","target":"weak-info","type":"tree"},
+{"source":"weak","target":"weak-infra","type":"tree"},
+{"source":"weak-infra","target":"weak-transport","type":"tree"},
+{"source":"weak-infra","target":"weak-power","type":"tree"},
+{"source":"weak-infra","target":"weak-crossborder","type":"tree"},
+{"source":"weak","target":"weak-money","type":"tree"},
+{"source":"weak-money","target":"weak-startup","type":"tree"},
+{"source":"weak-money","target":"weak-credit","type":"tree"},
+{"source":"weak-money","target":"weak-tax","type":"tree"},
+{"source":"weak","target":"weak-people","type":"tree"},
+{"source":"weak-people","target":"weak-skills","type":"tree"},
+{"source":"weak-people","target":"weak-labour","type":"tree"},
+{"source":"weak","target":"weak-political","type":"tree"},
+{"source":"weak-political","target":"weak-obsolescing","type":"tree"},
+{"source":"weak-political","target":"weak-polcapital","type":"tree"},
+{"source":"weak-political","target":"weak-virgin","type":"tree"},
+{"source":"weak","target":"weak-trade","type":"tree"},
+{"source":"weak-trade","target":"weak-ntb","type":"tree"},
+{"source":"weak-trade","target":"weak-small","type":"tree"},
+{"source":"weak-trade","target":"weak-roo","type":"tree"},
+{"source":"weak-trade","target":"weak-language","type":"tree"},
+{"source":"weak-trade","target":"weak-afcfta-costs","type":"tree"},
+{"source":"weak","target":"weak-risk","type":"tree"},
+{"source":"weak-risk","target":"weak-polrisk","type":"tree"},
+{"source":"weak-risk","target":"weak-currency","type":"tree"},
+{"source":"weak-risk","target":"weak-corruption","type":"tree"},
+{"source":"sol","target":"sol-design","type":"tree"},
+{"source":"sol-design","target":"sol-dangote","type":"tree"},
+{"source":"sol-design","target":"sol-vertical","type":"tree"},
+{"source":"sol-design","target":"sol-captive","type":"tree"},
+{"source":"sol-design","target":"sol-perimeter","type":"tree"},
+{"source":"sol-design","target":"sol-staggered","type":"tree"},
+{"source":"sol","target":"sol-pillars","type":"tree"},
+{"source":"sol-pillars","target":"sol-p1","type":"tree"},
+{"source":"sol-pillars","target":"sol-p2","type":"tree"},
+{"source":"sol-pillars","target":"sol-p3","type":"tree"},
+{"source":"sol-pillars","target":"sol-p4","type":"tree"},
+{"source":"sol-pillars","target":"sol-p5","type":"tree"},
+{"source":"sol","target":"sol-deals","type":"tree"},
+{"source":"sol-deals","target":"sol-incentive","type":"tree"},
+{"source":"sol-deals","target":"sol-source","type":"tree"},
+{"source":"sol-deals","target":"sol-skin","type":"tree"},
+{"source":"sol-deals","target":"sol-whitegold","type":"tree"},
+{"source":"sol-deals","target":"sol-hansen","type":"tree"},
+{"source":"sol","target":"sol-pillars3","type":"tree"},
+{"source":"sol-pillars3","target":"sol-regulative","type":"tree"},
+{"source":"sol-pillars3","target":"sol-normative","type":"tree"},
+{"source":"sol-pillars3","target":"sol-cognitive","type":"tree"},
+{"source":"sol-pillars3","target":"sol-kiswahili","type":"tree"},
+{"source":"sol","target":"sol-modes","type":"tree"},
+{"source":"sol-modes","target":"sol-export","type":"tree"},
+{"source":"sol-modes","target":"sol-assembly","type":"tree"},
+{"source":"sol-modes","target":"sol-jv","type":"tree"},
+{"source":"sol-modes","target":"sol-partial","type":"tree"},
+{"source":"sol-modes","target":"sol-staged-acq","type":"tree"},
+{"source":"sol-modes","target":"sol-full","type":"tree"},
+{"source":"sol-modes","target":"sol-greenfield","type":"tree"},
+{"source":"sol","target":"sol-staging","type":"tree"},
+{"source":"sol-staging","target":"sol-staged","type":"tree"},
+{"source":"sol-staging","target":"sol-hub","type":"tree"},
+{"source":"sol-staging","target":"sol-wait","type":"tree"},
+{"source":"sol-staging","target":"sol-mahindra","type":"tree"},
+{"source":"sol-staging","target":"sol-readings","type":"tree"},
+{"source":"sol","target":"sol-tradefix","type":"tree"},
+{"source":"sol-tradefix","target":"sol-blocfix","type":"tree"},
+{"source":"sol-tradefix","target":"sol-firmfix","type":"tree"},
+{"source":"sol","target":"sol-protect","type":"tree"},
+{"source":"sol-protect","target":"sol-treaty","type":"tree"},
+{"source":"sol-protect","target":"sol-ties","type":"tree"},
+{"source":"sol-protect","target":"sol-assess","type":"tree"},
+{"source":"sol-protect","target":"sol-vetting","type":"tree"},
+{"source":"sol-protect","target":"sol-governance","type":"tree"},
+{"source":"op","target":"op-legit","type":"tree"},
+{"source":"op-legit","target":"op-legalethical","type":"tree"},
+{"source":"op-legit","target":"op-licence","type":"tree"},
+{"source":"op-legit","target":"op-barrick","type":"tree"},
+{"source":"op-legit","target":"op-jtd","type":"tree"},
+{"source":"op","target":"op-consult","type":"tree"},
+{"source":"op-consult","target":"op-townhalls","type":"tree"},
+{"source":"op-consult","target":"op-liaisons","type":"tree"},
+{"source":"op-consult","target":"op-seats","type":"tree"},
+{"source":"op-consult","target":"op-noforce","type":"tree"},
+{"source":"op-consult","target":"op-agreement","type":"tree"},
+{"source":"op","target":"op-csr","type":"tree"},
+{"source":"op-csr","target":"op-ladder","type":"tree"},
+{"source":"op-csr","target":"op-fish","type":"tree"},
+{"source":"op-csr","target":"op-poverty","type":"tree"},
+{"source":"op-csr","target":"op-carroll","type":"tree"},
+{"source":"op","target":"op-env","type":"tree"},
+{"source":"op-env","target":"op-akoto","type":"tree"},
+{"source":"op-env","target":"op-cobalt","type":"tree"},
+{"source":"op-env","target":"op-resourcecurse","type":"tree"},
+{"source":"op-env","target":"op-smeenforce","type":"tree"},
+{"source":"op","target":"op-ethics","type":"tree"},
+{"source":"op-ethics","target":"op-moral","type":"tree"},
+{"source":"op-ethics","target":"op-redflags","type":"tree"},
+{"source":"op-ethics","target":"op-mckinsey","type":"tree"},
+{"source":"op-ethics","target":"op-dilemma","type":"tree"},
+{"source":"op-ethics","target":"op-accountability","type":"tree"},
+{"source":"op","target":"op-relations","type":"tree"},
+{"source":"op-relations","target":"op-ubuntu","type":"tree"},
+{"source":"op-relations","target":"op-cmp","type":"tree"},
+{"source":"op-relations","target":"op-relfirst","type":"tree"},
+{"source":"op","target":"op-exam","type":"tree"},
+{"source":"op-exam","target":"op-exam-decide","type":"tree"},
+{"source":"op-exam","target":"op-exam-ad","type":"tree"},
+{"source":"op-exam","target":"op-exam-justify","type":"tree"},
+{"source":"opp","target":"weak","type":"tree","label":"nucleus ring"},
+{"source":"weak","target":"sol","type":"tree","label":"nucleus ring"},
+{"source":"sol","target":"op","type":"tree","label":"nucleus ring"},
+{"source":"op","target":"opp","type":"tree","label":"nucleus ring"},
+{"source":"weak-obsolescing","target":"sol-staged","type":"cross","label":"stage capital while you still hold leverage"},
+{"source":"weak-obsolescing","target":"sol-treaty","type":"cross","label":"lock terms in before capital is sunk"},
+{"source":"weak-polcapital","target":"sol-ties","type":"cross","label":"never depend on one leader"},
+{"source":"weak-polcapital","target":"op-mckinsey","type":"cross","label":"connections came back to haunt"},
+{"source":"weak-virgin","target":"sol-dangote","type":"cross","label":"same environment, opposite outcomes"},
+{"source":"weak-policy","target":"sol-treaty","type":"cross","label":"ratified terms outlast a new government"},
+{"source":"weak-legal","target":"sol-skin","type":"cross","label":"where courts fail, incentives enforce"},
+{"source":"weak-legal","target":"sol-normative","type":"cross","label":"relationships substitute for courts"},
+{"source":"weak-property","target":"sol-whitegold","type":"cross","label":"suppliers sold contracted cotton elsewhere"},
+{"source":"weak-power","target":"sol-captive","type":"cross","label":"own the power: about 40% of cement cost"},
+{"source":"weak-transport","target":"sol-vertical","type":"cross","label":"own trucks and logistics"},
+{"source":"weak-crossborder","target":"sol-firmfix","type":"cross","label":"accept trackers; shift to rail and ports"},
+{"source":"weak-ntb","target":"sol-blocfix","type":"cross","label":"harmonise standards, cut NTMs"},
+{"source":"weak-language","target":"sol-kiswahili","type":"cross","label":"a common trade language"},
+{"source":"weak-small","target":"sol-hub","type":"cross","label":"serve small neighbours from one base"},
+{"source":"weak-roo","target":"opp-fta","type":"cross","label":"no common external tariff, so origin rules"},
+{"source":"weak-info","target":"sol-vetting","type":"cross","label":"hidden owners: vet partners"},
+{"source":"weak-skills","target":"sol-p4","type":"cross","label":"budget for talent, partner with schools"},
+{"source":"weak-polrisk","target":"sol-jv","type":"cross","label":"Lu: JVs under political hazard"},
+{"source":"weak-polrisk","target":"sol-assess","type":"cross","label":"assess the risk; it does not mean you do not go"},
+{"source":"weak-corruption","target":"op-dilemma","type":"cross","label":"bribe, refuse, or partner?"},
+{"source":"weak-informal-size","target":"op-ubuntu","type":"cross","label":"community-based economy: hire, buy, sell locally"},
+{"source":"opp-infragap","target":"weak-power","type":"cross","label":"the gap is the opportunity"},
+{"source":"opp-afcfta","target":"weak-ntb","type":"cross","label":"tariffs are the smaller problem"},
+{"source":"opp-afcfta","target":"op-akoto","type":"cross","label":"more trade, more pressure on biodiversity"},
+{"source":"opp-54","target":"sol-p1","type":"cross","label":"re-test before copying (M-Pesa)"},
+{"source":"op-agreement","target":"opp-goconditions","type":"cross","label":"condition 4: community agreement first"},
+{"source":"opp-sharedvalue","target":"op-fish","type":"cross","label":"give back while the firm benefits"},
+{"source":"op-jtd","target":"opp-commitment","type":"cross","label":"six years to first output"},
+{"source":"op-jtd","target":"sol-skin","type":"cross","label":"subcontracting gives locals a stake"},
+{"source":"op-barrick","target":"sol-p5","type":"cross","label":"stakeholder pillar neglected"},
+{"source":"op-ubuntu","target":"sol-normative","type":"cross","label":"the community sets the norms"},
+{"source":"op-redflags","target":"sol-vetting","type":"cross","label":"due diligence McKinsey skipped"},
+{"source":"sol-jv","target":"op-mckinsey","type":"cross","label":"a badly vetted mandated partner"},
+{"source":"opp-digital","target":"weak-informal-size","type":"cross","label":"mobile money reaches the cash economy"}
+]
+};
+</script>
+<script>
+(() => {
+'use strict';
+
+/* ================= 1. DATA MODEL ================= */
+const GROUPS = DATA.meta.groups;
+// HSL triples per level [h,s,l] for each nucleus colour family
+const PALETTE = {
+  opportunities: [[145,65,50],[145,55,62],[145,45,74]],
+  weaknesses:    [[4,75,58],[4,65,68],[4,55,78]],
+  solutions:     [[212,80,60],[212,70,70],[212,60,80]],
+  operating:     [[268,60,65],[268,50,73],[268,40,82]]
+};
+const hsl = (c, a) => a === undefined ? `hsl(${c[0]},${c[1]}%,${c[2]}%)` : `hsla(${c[0]},${c[1]}%,${c[2]}%,${a})`;
+const LEVEL_NAME = ['Nucleus', 'Subcategory', 'Idea'];
+const BASE_R = [18, 9, 5];
+
+const nodes = DATA.nodes.map((d, i) => ({
+  id: d.id, label: d.label, group: d.group, level: d.level, summary: d.summary, cite: d.cite,
+  tags: d.tags.slice(), flags: { outside_course: !!d.flags.outside_course, mine: !!d.flags.mine },
+  idx: i, x: 0, y: 0, vx: 0, vy: 0, fx: null, fy: null, r: BASE_R[d.level],
+  parent: null, children: [], cross: [], ring: [], degree: 0, visible: true,
+  exam: d.tags.includes('exam'), lw: 0,
+  hay: [d.label, d.summary, d.cite, d.tags.join(' ')].join('\n').toLowerCase(),
+  q: d.level === 0 ? -1400 : d.level === 1 ? -450 : -260
+}));
+const byId = new Map(nodes.map(n => [n.id, n]));
+const links = DATA.links.map(l => ({
+  source: l.source, target: l.target, type: l.type, label: l.label || '',
+  ring: l.type === 'tree' && l.label === 'nucleus ring',
+  s: byId.get(l.source), t: byId.get(l.target), visible: true
+}));
+for (const l of links) {
+  l.s.degree++; l.t.degree++;
+  if (l.type === 'cross') { l.s.cross.push({ node: l.t, label: l.label }); l.t.cross.push({ node: l.s, label: l.label }); }
+  else if (l.ring) { l.s.ring.push(l.t); l.t.ring.push(l.s); }
+  else { const [p, c] = l.s.level <= l.t.level ? [l.s, l.t] : [l.t, l.s]; c.parent = p; p.children.push(c); }
+}
+for (const n of nodes) n.r += Math.min(4, 0.4 * n.degree);
+const nucleusOf = {}; for (const n of nodes) if (n.level === 0) nucleusOf[n.group] = n;
+const GROUP_NAME = {}; for (const g of GROUPS) GROUP_NAME[g] = nucleusOf[g].label;
+const byLevel = nodes.slice().sort((a, b) => a.level - b.level);
+const listOrder = nodes.slice().sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group) || a.level - b.level || a.idx - b.idx);
+const nodeColor = n => PALETTE[n.group][n.level];
+const nucColor = g => PALETTE[g][0];
+
+// UI state
+const state = { cross: true, exam: true, labelMode: 'auto', collapsed: {} };
+for (const g of GROUPS) state.collapsed[g] = false;
+let act = nodes.slice();      // visible nodes
+let actLinks = links.slice(); // visible links (cross links only when toggle is on)
+let hoverNode = null, selNode = null, panelOpen = false;
+const reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= 2. FORCE SIMULATION ================= */
+const LW = 1400, LH = 900;                    // nominal layout size (independent of the window, so the layout is the same everywhere)
+const ANCHOR = {                              // nucleus quadrants, clockwise ring order: no crossing ring links
+  opportunities: [-LW * 0.26, -LH * 0.27], weaknesses: [LW * 0.26, -LH * 0.27],
+  solutions: [LW * 0.26, LH * 0.27], operating: [-LW * 0.26, LH * 0.27]
+};
+const BOX = 1.5 * Math.max(LW, LH);           // soft containment box
+const REPEL = 3;  // global multiplier on the plan charge constants (tuned so clusters separate)
+const ALPHA_MIN = 0.001, ALPHA_DECAY = 0.0228, VEL_DECAY = 0.6, MAX_V = 40;
+let alpha = 1, alphaTarget = 0, simActive = true;
+let seed = 12345; const rnd = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+function springSpec(l) {
+  if (l.type === 'cross') return [220, 0.015];
+  if (l.ring) return [420, 0.03];
+  return l.s.level === 0 || l.t.level === 0 ? [150, 0.12] : [55, 0.35];
+}
+for (const l of links) { const s = springSpec(l); l.rest = s[0]; l.k = s[1]; }
+
+/* Deterministic starting layout: nuclei on quadrant anchors, children on arcs facing away from the centre. */
+function seedLayout() {
+  seed = 12345;
+  for (const n of nodes) { n.vx = n.vy = 0; n.fx = n.fy = null; }
+  for (const g of GROUPS) { const nu = nucleusOf[g]; nu.x = ANCHOR[g][0]; nu.y = ANCHOR[g][1]; }
+  for (const g of GROUPS) {
+    const nu = nucleusOf[g], base = Math.atan2(nu.y, nu.x), kids = nu.children;
+    const arc = Math.min(Math.PI * 1.4, 0.45 * kids.length + 0.5);
+    kids.forEach((k1, i) => {
+      const a = kids.length === 1 ? base : base - arc / 2 + arc * i / (kids.length - 1);
+      k1.x = nu.x + Math.cos(a) * 150 + (rnd() - .5) * 10; k1.y = nu.y + Math.sin(a) * 150 + (rnd() - .5) * 10;
+      const b0 = Math.atan2(k1.y - nu.y, k1.x - nu.x), gk = k1.children, arc2 = Math.min(Math.PI * 1.1, 0.4 * gk.length + 0.4);
+      gk.forEach((k2, j) => {
+        const a2 = gk.length === 1 ? b0 : b0 - arc2 / 2 + arc2 * j / (gk.length - 1);
+        k2.x = k1.x + Math.cos(a2) * 55 + (rnd() - .5) * 10; k2.y = k1.y + Math.sin(a2) * 55 + (rnd() - .5) * 10;
+      });
+    });
+  }
+}
+
+function tick() {
+  alpha += (alphaTarget - alpha) * ALPHA_DECAY;
+  const A = alpha, N = act.length;
+  // repulsion (charge by level, pair strength = mean) + collision, one O(n^2) pass
+  for (let i = 0; i < N; i++) {
+    const a = act[i];
+    for (let j = i + 1; j < N; j++) {
+      const b = act[j];
+      let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+      if (d2 === 0) { dx = rnd() - .5; dy = rnd() - .5; d2 = dx * dx + dy * dy || 1e-4; }
+      let d = Math.sqrt(d2);
+      const ux = dx / d, uy = dy / d;
+      if (d <= 600 || (a.level === 0 && b.level === 0)) {
+        const dd = d < 8 ? 8 : d;
+        const f = -((a.q + b.q) * 0.5) * REPEL * A / (dd * dd);   // plan formula: alpha * q / d^2 along the unit vector
+        a.vx -= ux * f; a.vy -= uy * f; b.vx += ux * f; b.vy += uy * f;
+      }
+      const minD = a.r + b.r + (a.level === 2 && b.level === 2 ? 6 : 12);
+      if (d < minD) {
+        const push = (minD - d) * 0.7 * 0.5;
+        a.vx -= ux * push; a.vy -= uy * push; b.vx += ux * push; b.vy += uy * push;
+      }
+    }
+  }
+  // springs
+  for (const l of actLinks) {
+    const s = l.s, t = l.t;
+    let dx = t.x + t.vx - s.x - s.vx, dy = t.y + t.vy - s.y - s.vy;
+    let d = Math.sqrt(dx * dx + dy * dy); if (d < 0.01) { dx = rnd() - .5; dy = rnd() - .5; d = Math.sqrt(dx * dx + dy * dy) || 0.01; }
+    const f = (d - l.rest) / d * A * l.k; dx *= f; dy *= f;
+    const b = s.degree / (s.degree + t.degree);  // lighter node moves more
+    t.vx -= dx * b; t.vy -= dy * b; s.vx += dx * (1 - b); s.vy += dy * (1 - b);
+  }
+  // centring, quadrant anchors for nuclei, soft box, integrate
+  for (const n of act) {
+    if (n.level === 0) { const an = ANCHOR[n.group]; n.vx += (an[0] - n.x) * 0.02 * A; n.vy += (an[1] - n.y) * 0.02 * A; }
+    else { n.vx -= n.x * 0.004 * A; n.vy -= n.y * 0.004 * A; }
+    if (n.x > BOX) n.vx -= (n.x - BOX) * 0.05; else if (n.x < -BOX) n.vx -= (n.x + BOX) * 0.05;
+    if (n.y > BOX) n.vy -= (n.y - BOX) * 0.05; else if (n.y < -BOX) n.vy -= (n.y + BOX) * 0.05;
+    if (n.fx !== null) { n.x = n.fx; n.y = n.fy; n.vx = n.vy = 0; continue; }
+    n.vx *= VEL_DECAY; n.vy *= VEL_DECAY;
+    const sp = Math.sqrt(n.vx * n.vx + n.vy * n.vy);
+    if (sp > MAX_V) { n.vx *= MAX_V / sp; n.vy *= MAX_V / sp; }
+    n.x += n.vx; n.y += n.vy;
+  }
+}
+function stopSim() { alpha = Math.min(alpha, ALPHA_MIN * .5); simActive = false; for (const n of nodes) { n.vx = n.vy = 0; } }
+function settleSync(maxTicks) { for (let i = 0; i < maxTicks && alpha >= ALPHA_MIN; i++) tick(); }
+function reheat(a) {
+  alpha = Math.max(alpha, a); simActive = true;
+  if (reduceMotion && alphaTarget === 0) { settleSync(400); stopSim(); }
+  requestDraw();
+}
+
+/* ================= 3. CAMERA ================= */
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const stage = document.getElementById('stage');
+let W = 0, H = 0, dpr = 1;
+const view = { k: 1, tx: 0, ty: 0 };
+const K_MIN = 0.25, K_MAX = 4;
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const isNarrow = () => window.innerWidth <= 700;
+let anim = null;
+
+function resize() {
+  const r = stage.getBoundingClientRect();
+  const nw = Math.max(1, Math.round(r.width)), nh = Math.max(1, Math.round(r.height));
+  const ndpr = window.devicePixelRatio || 1;
+  if (nw === W && nh === H && ndpr === dpr) return;
+  view.tx += (nw - W) / 2; view.ty += (nh - H) / 2;  // keep the map centred when the window changes
+  W = nw; H = nh; dpr = ndpr;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  requestDraw();
+}
+/* Region of the window free of floating UI; the fit uses it. */
+function freeRect() {
+  const tb = document.getElementById('toolbar').getBoundingClientRect(), lg = document.getElementById('legend').getBoundingClientRect();
+  if (isNarrow()) return { l: 0, r: W, t: tb.bottom + 6, b: lg.top - 6 };
+  return { l: tb.right + 12, r: W, t: 0, b: H };
+}
+function fitView(animate) {
+  if (!act.length) return;
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const n of act) { x0 = Math.min(x0, n.x - n.r); x1 = Math.max(x1, n.x + n.r); y0 = Math.min(y0, n.y - n.r); y1 = Math.max(y1, n.y + n.r); }
+  const f = freeRect(), pad = 40, labelRoom = isNarrow() ? 0 : 60; // level 0/1 labels stick out to the right
+  const aw = Math.max(50, f.r - f.l - 2 * pad - labelRoom), ah = Math.max(50, f.b - f.t - 2 * pad);
+  const k = clamp(Math.min(aw / Math.max(1, x1 - x0), ah / Math.max(1, y1 - y0)), K_MIN, K_MAX);
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const target = { k, tx: (f.l + (f.r - f.l - labelRoom) / 2) - cx * k, ty: (f.t + f.b) / 2 - cy * k };
+  moveCamera(target, animate);
+}
+function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+/* target: {k,tx,ty} or {k, node} (centre on the node, accounting for the open panel) */
+function moveCamera(target, animate) {
+  if (!animate || reduceMotion) { anim = null; applyTarget(target, 1, view); requestDraw(); return; }
+  anim = { from: { k: view.k, tx: view.tx, ty: view.ty }, target, t0: performance.now(), dur: 400 };
+  requestDraw();
+}
+function applyTarget(target, e, from) {
+  let tx = target.tx, ty = target.ty;
+  if (target.node) {
+    const c = centreSpot(); tx = c.x - target.node.x * target.k; ty = c.y - target.node.y * target.k;
+  }
+  view.k = from.k + (target.k - from.k) * e; view.tx = from.tx + (tx - from.tx) * e; view.ty = from.ty + (ty - from.ty) * e;
+}
+function centreSpot() {  // where a "centred" node should land, given the detail panel
+  if (panelOpen && !isNarrow()) return { x: (W - 360) / 2, y: H / 2 };
+  if (panelOpen && isNarrow()) return { x: W / 2, y: H * 0.2 };
+  return { x: W / 2, y: H / 2 };
+}
+function focusOn(n, minK) { moveCamera({ k: clamp(Math.max(view.k, minK || 0.9), K_MIN, K_MAX), node: n }, true); }
+function zoomAt(px, py, factor) {
+  anim = null;
+  const k2 = clamp(view.k * factor, K_MIN, K_MAX), r = k2 / view.k;
+  view.tx = px - (px - view.tx) * r; view.ty = py - (py - view.ty) * r; view.k = k2; requestDraw();
+}
+
+/* ================= 4. DRAWING ================= */
+let rafId = 0, dirty = true;
+function requestDraw() { dirty = true; if (!rafId) rafId = requestAnimationFrame(frame); }
+function frame(now) {
+  rafId = 0;
+  let again = false;
+  if (anim) {
+    const e = Math.min(1, (now - anim.t0) / anim.dur);
+    applyTarget(anim.target, ease(e), anim.from);
+    if (e >= 1) anim = null; else again = true;
+  }
+  if (simActive) {
+    tick(); tick();
+    if (alpha < ALPHA_MIN && alphaTarget === 0) stopSim(); else again = true;
+    dirty = true;
+  }
+  if (dirty) { dirty = false; draw(now); }
+  if (again) rafId = requestAnimationFrame(frame);
+}
+
+let fontFamily = '';
+let focusSet = null;      // Set of nodes lit while hovering/selecting
+const matches = new Set(); let curMatch = null;
+
+function neighbours(n) {
+  const s = new Set([n]);
+  for (const l of actLinks) { if (l.s === n) s.add(l.t); else if (l.t === n) s.add(l.s); }
+  return s;
+}
+function glyphs(n) { return (n.flags.outside_course ? ' ⚑' : '') + (n.flags.mine ? ' ✎' : ''); }
+
+function draw() {
+  const k = view.k, tx = view.tx, ty = view.ty;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const focus = hoverNode || selNode;
+  focusSet = focus && focus.visible ? neighbours(focus) : null;
+  const searching = matches.size > 0;
+  for (const n of act) { n.sx = n.x * k + tx; n.sy = n.y * k + ty; n.sr = Math.max(2.4, n.r * k); }
+
+  const nodeAlpha = n => focusSet ? (focusSet.has(n) ? 1 : 0.12) : searching ? (matches.has(n) ? 1 : 0.22) : 1;
+
+  // exam cluster outline (dashed)
+  const ex = act.filter(n => n.exam);
+  if (ex.length > 1) {
+    let cx = 0, cy = 0; for (const n of ex) { cx += n.sx; cy += n.sy; } cx /= ex.length; cy /= ex.length;
+    let rr = 0; for (const n of ex) rr = Math.max(rr, Math.hypot(n.sx - cx, n.sy - cy) + n.sr);
+    ctx.save(); ctx.globalAlpha = focusSet ? 0.25 : 0.7; ctx.setLineDash([5, 5]); ctx.lineWidth = 1.2; ctx.strokeStyle = 'rgba(220,221,222,.35)';
+    ctx.beginPath(); ctx.arc(cx, cy, rr + 14, 0, Math.PI * 2); ctx.stroke(); ctx.restore();
+  }
+
+  // links: dim/normal first, highlighted on top
+  const hot = [];
+  for (const l of actLinks) {
+    const isHot = focusSet && (l.s === focus || l.t === focus);
+    if (isHot) { hot.push(l); continue; }
+    let a;
+    if (l.type === 'cross') a = focusSet ? 0.06 : 0.45; else a = focusSet ? 0.06 : (l.ring ? 0.1 : 0.14);
+    if (!focusSet && searching && !(matches.has(l.s) || matches.has(l.t))) a *= 0.35;
+    ctx.beginPath(); ctx.moveTo(l.s.sx, l.s.sy); ctx.lineTo(l.t.sx, l.t.sy);
+    if (l.type === 'cross') { ctx.setLineDash([4, 4]); ctx.strokeStyle = `rgba(255,214,102,${a})`; ctx.lineWidth = 1; }
+    else {
+      ctx.setLineDash(l.t.exam && l.s.exam || (l.t.exam && l.s.id === 'op-exam') ? [3, 3] : []);
+      ctx.strokeStyle = `rgba(255,255,255,${a})`; ctx.lineWidth = l.ring ? 1.6 : (l.s.level === 0 || l.t.level === 0 ? 1.5 : 1);
+    }
+    ctx.stroke();
+  }
+  for (const l of hot) {
+    ctx.beginPath(); ctx.moveTo(l.s.sx, l.s.sy); ctx.lineTo(l.t.sx, l.t.sy);
+    ctx.setLineDash(l.type === 'cross' ? [4, 4] : []); ctx.lineWidth = 1.6;
+    ctx.strokeStyle = l.type === 'cross' ? 'rgba(255,214,102,.9)' : hsl(nucColor(focus.group), 0.9);
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+
+  // nodes: level 2, then 1, then 0 (act is not sorted, so loop three times)
+  for (let lv = 2; lv >= 0; lv--) {
+    for (const n of act) {
+      if (n.level !== lv) continue;
+      ctx.globalAlpha = nodeAlpha(n);
+      if (lv === 0) { ctx.shadowColor = hsl(nucColor(n.group)); ctx.shadowBlur = 20; }
+      ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr, 0, Math.PI * 2);
+      ctx.fillStyle = hsl(nodeColor(n)); ctx.fill();
+      ctx.shadowBlur = 0;
+      if (n.exam) { ctx.fillStyle = 'rgba(30,30,30,.55)'; ctx.fill(); ctx.setLineDash([3, 2.5]); ctx.lineWidth = 1.5; ctx.strokeStyle = hsl(nodeColor(n)); ctx.stroke(); ctx.setLineDash([]); }
+      if (n.flags.outside_course) { ctx.setLineDash([3, 2.5]); ctx.lineWidth = 1.5; ctx.strokeStyle = '#ffd666'; ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 3, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]); }
+      if (n.flags.mine) { ctx.lineWidth = 1.2; ctx.strokeStyle = '#9ad0ff'; ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 3, 0, Math.PI * 2); ctx.stroke(); }
+    }
+  }
+  ctx.globalAlpha = 1;
+
+  // search rings
+  if (searching) {
+    ctx.lineWidth = 2; ctx.strokeStyle = '#ffd666';
+    for (const n of matches) if (n.visible) { ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 4 + (n === curMatch ? 3 : 0), 0, Math.PI * 2); ctx.lineWidth = n === curMatch ? 3 : 2; ctx.stroke(); }
+  }
+  // selection ring
+  if (selNode && selNode.visible) { ctx.lineWidth = 2; ctx.strokeStyle = '#fff'; ctx.beginPath(); ctx.arc(selNode.sx, selNode.sy, selNode.sr + 5, 0, Math.PI * 2); ctx.stroke(); }
+
+  drawLabels(k, focus, searching, nodeAlpha);
+}
+
+function drawLabels(k, focus, searching, nodeAlpha) {
+  const mode = state.labelMode;
+  const cands = [];
+  for (const n of act) {
+    const forced = (focusSet && focusSet.has(n)) || (searching && matches.has(n)) || n === selNode || n === curMatch;
+    let a;
+    if (n.level === 0) a = 1;
+    else if (forced) a = 1;
+    else if (mode === 'all') a = 1;
+    else if (mode === 'nuclei') a = 0;
+    else if (n.level === 1) a = clamp((k - 0.45) / 0.15, 0, 1);
+    else a = clamp((k - 1.15) / 0.15, 0, 1);
+    if (a <= 0) continue;
+    if (n.sx < -150 || n.sx > W + 150 || n.sy < -20 || n.sy > H + 20) continue;
+    cands.push({ n, a: a * nodeAlpha(n), forced });
+  }
+  cands.sort((p, q) => (p.n.level === 0 ? 0 : 1) - (q.n.level === 0 ? 0 : 1) || (q.forced - p.forced) || p.n.level - q.n.level || q.n.degree - p.n.degree);
+  const placed = [];
+  ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 3; ctx.strokeStyle = '#1e1e1e';
+  for (const c of cands) {
+    const n = c.n, lv = n.level;
+    ctx.font = ['600 14px ', '500 12px ', '400 11px '][lv] + fontFamily;
+    const text = n.label + glyphs(n), w = ctx.measureText(text).width, h = [18, 16, 14][lv];
+    let x = Math.round(n.sx + n.sr + 4), left = false;
+    if (x + w > W - 6 && n.sx - n.sr - 4 - w > 4) { x = Math.round(n.sx - n.sr - 4 - w); left = true; }
+    const y = Math.round(n.sy);
+    const bx0 = x - 2, by0 = y - h / 2, bx1 = x + w + 2, by1 = y + h / 2;
+    if (lv > 0 && !c.forced && mode !== 'all') {
+      let hit = false;
+      for (const b of placed) if (bx0 < b[2] && bx1 > b[0] && by0 < b[3] && by1 > b[1]) { hit = true; break; }
+      if (hit) continue;
+    }
+    placed.push([bx0, by0, bx1, by1]);
+    ctx.globalAlpha = c.a; ctx.textAlign = 'left';
+    ctx.strokeText(text, x, y); ctx.fillStyle = '#dcddde'; ctx.fillText(text, x, y);
+  }
+  ctx.globalAlpha = 1;
+}
+
+/* ================= 5. INTERACTION ================= */
+const tip = document.getElementById('tip');
+let tipSuppress = null;   // click position: no tooltip there until the mouse moves away
+function pick(px, py, slop) {
+  const k = view.k; let best = null, bd = Infinity;
+  for (const n of act) {
+    const d = Math.hypot(n.x * k + view.tx - px, n.y * k + view.ty - py) - Math.max(2.4, n.r * k);
+    if (d <= slop && d < bd) { bd = d; best = n; }
+  }
+  return best;
+}
+function pos(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+const toWorld = (x, y) => ({ x: (x - view.tx) / view.k, y: (y - view.ty) / view.k });
+const pointers = new Map();
+let gesture = null;
+
+function firstSentence(s) { const m = s.match(/^.*?[.!?](?=\s|$)/); return m ? m[0] : s; }
+function showTip(n, cx, cy) {
+  if (n && tipSuppress && Math.hypot(cx - tipSuppress.x, cy - tipSuppress.y) < 6) n = null;
+  if (n && tipSuppress && Math.hypot(cx - tipSuppress.x, cy - tipSuppress.y) >= 6) tipSuppress = null;
+  if (n && typeof panelOpen !== 'undefined' && panelOpen) {   // never show a tooltip on top of the open panel
+    const r = panel.getBoundingClientRect();
+    if (cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom) n = null;
+  }
+  if (!n) { tip.style.display = 'none'; return; }
+  tip.replaceChildren();
+  const b = document.createElement('b'); b.textContent = n.label; tip.appendChild(b);
+  tip.appendChild(document.createTextNode(firstSentence(n.summary)));
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = clamp(cx + 14, 4, window.innerWidth - w - 4) + 'px';
+  tip.style.top = clamp(cy + 16, 4, window.innerHeight - h - 4) + 'px';
+}
+function setHover(n, e) {
+  if (n !== hoverNode) { hoverNode = n; cv.style.cursor = n ? 'pointer' : 'grab'; requestDraw(); }
+  if (e) showTip(n, e.clientX, e.clientY);
+}
+
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId);
+  const p = pos(e); pointers.set(e.pointerId, p);
+  anim = null;
+  if (pointers.size === 2) {                       // pinch
+    if (gesture && gesture.node && gesture.moved) endNodeDrag(gesture, false);
+    const [a, b] = [...pointers.values()];
+    const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    gesture = { type: 'pinch', d0: Math.hypot(a.x - b.x, a.y - b.y) || 1, k0: view.k, w0: toWorld(mid.x, mid.y) };
+    showTip(null); return;
+  }
+  const hit = pick(p.x, p.y, e.pointerType === 'touch' ? 12 : 4);
+  tipSuppress = hit ? { x: e.clientX, y: e.clientY } : null;
+  gesture = { type: hit ? 'node' : 'pan', node: hit, sx: p.x, sy: p.y, tx0: view.tx, ty0: view.ty, moved: false, shift: false };
+  if (hit) { const w = toWorld(p.x, p.y); gesture.ox = hit.x - w.x; gesture.oy = hit.y - w.y; }
+  showTip(null);
+});
+cv.addEventListener('pointermove', e => {
+  const p = pos(e);
+  if (pointers.has(e.pointerId)) pointers.set(e.pointerId, p);
+  if (!gesture) { if (e.pointerType !== 'touch') setHover(pick(p.x, p.y, 4), e); return; }
+  if (gesture.type === 'pinch') {
+    if (pointers.size < 2) return;
+    const [a, b] = [...pointers.values()];
+    const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, d = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+    view.k = clamp(gesture.k0 * d / gesture.d0, K_MIN, K_MAX);
+    view.tx = mid.x - gesture.w0.x * view.k; view.ty = mid.y - gesture.w0.y * view.k; requestDraw(); return;
+  }
+  const dx = p.x - gesture.sx, dy = p.y - gesture.sy;
+  if (!gesture.moved && Math.hypot(dx, dy) < 4) return;
+  if (!gesture.moved) {
+    gesture.moved = true;
+    if (gesture.node) { alphaTarget = 0.3; simActive = true; hoverNode = null; }
+  }
+  if (gesture.type === 'pan') { view.tx = gesture.tx0 + dx; view.ty = gesture.ty0 + dy; cv.style.cursor = 'grabbing'; requestDraw(); }
+  else { const w = toWorld(p.x, p.y); gesture.node.fx = w.x + gesture.ox; gesture.node.fy = w.y + gesture.oy; requestDraw(); }
+});
+function endNodeDrag(g, keepPinned) {
+  alphaTarget = 0;
+  if (!keepPinned) { g.node.fx = g.node.fy = null; }
+  reheat(0.05);
+}
+function pointerEnd(e) {
+  const p = pos(e); pointers.delete(e.pointerId);
+  const g = gesture;
+  if (!g) return;
+  if (g.type === 'pinch') { if (pointers.size < 2) { gesture = null; } return; }
+  gesture = null; cv.style.cursor = g.node && !g.moved ? 'pointer' : 'grab';
+  if (g.moved && g.node) endNodeDrag(g, e.shiftKey);
+  else if (!g.moved && e.type === 'pointerup') {
+    if (g.node) selectNode(g.node, false); else clearSelection();
+  }
+  if (e.pointerType !== 'touch') setHover(pick(p.x, p.y, 4), e);
+}
+cv.addEventListener('pointerup', pointerEnd);
+cv.addEventListener('pointercancel', pointerEnd);
+cv.addEventListener('pointerleave', e => { if (!gesture) { setHover(null); showTip(null); } });
+cv.addEventListener('dblclick', e => { const p = pos(e), n = pick(p.x, p.y, 4); if (n) { selectNode(n, false); moveCamera({ k: clamp(Math.max(view.k, 2), K_MIN, K_MAX), node: n }, true); } });
+cv.addEventListener('wheel', e => {
+  e.preventDefault();
+  const p = pos(e), dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+  zoomAt(p.x, p.y, Math.exp(-dy * 0.0015));
+}, { passive: false });
+
+/* ================= 6. PANEL, SEARCH, TOGGLES ================= */
+const panel = document.getElementById('panel');
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+
+function navButton(n, why) {
+  const li = el('li'), b = el('button', 'nb'); b.type = 'button';
+  const nm = el('span', 'nm'); const dot = el('span', 'dot'); dot.style.background = hsl(nodeColor(n)); nm.append(dot, el('span', '', n.label));
+  b.appendChild(nm); if (why) b.appendChild(el('span', 'why', why));
+  b.addEventListener('click', () => selectNode(n, true));
+  li.appendChild(b); return li;
+}
+function section(title, items) {
+  if (!items.length) return null;
+  const f = document.createDocumentFragment(); f.appendChild(el('h3', '', title));
+  const ul = el('ul'); for (const i of items) ul.appendChild(i); f.appendChild(ul); return f;
+}
+function buildPanel(n) {
+  panel.replaceChildren();
+  const bar = el('div', 'bar'); bar.style.background = hsl(nucColor(n.group)); panel.appendChild(bar);
+  const close = el('button', 'close', '✕'); close.type = 'button'; close.setAttribute('aria-label', 'Close panel'); close.addEventListener('click', () => closePanel(true));
+  panel.appendChild(close);
+  const inner = el('div', 'inner'); panel.appendChild(inner);
+  inner.appendChild(el('div', 'grp', GROUP_NAME[n.group]));
+  const h = el('h2', '', n.label); h.id = 'p-title'; inner.appendChild(h);
+  const badges = el('div');
+  badges.appendChild(el('span', 'badge', LEVEL_NAME[n.level]));
+  if (n.flags.outside_course) badges.appendChild(el('span', 'badge warn', '⚑ Outside the course: use only if confident, and say so'));
+  if (n.flags.mine) badges.appendChild(el('span', 'badge mine', '✎ My synthesis'));
+  inner.appendChild(badges);
+  inner.appendChild(el('p', '', n.summary));
+  if (n.cite) inner.appendChild(el('p', 'cite', 'Cite: ' + n.cite));
+  if (n.tags.length) { const t = el('div'); for (const tg of n.tags) t.appendChild(el('span', 'pill', tg)); inner.appendChild(t); }
+  const parts = [
+    section('Parent', n.parent ? [navButton(n.parent)] : []),
+    section('Children', n.children.map(c => navButton(c))),
+    section('Cross-links', n.cross.map(c => navButton(c.node, c.label))),
+    section('Related nuclei', n.ring.map(r => navButton(r)))
+  ];
+  for (const p of parts) if (p) inner.appendChild(p);
+  panel.scrollTop = 0;
+}
+function openPanel() { panelOpen = true; panel.classList.add('open'); }
+function closePanel(returnFocus) {
+  panelOpen = false; panel.classList.remove('open');
+  if (returnFocus) cv.focus({ preventScroll: true });
+}
+function selectNode(n, pan) {
+  ensureVisible(n);
+  selNode = n; buildPanel(n); openPanel(); syncListFocus(n);
+  showTip(null);
+  if (pan) focusOn(n, 0.9);
+  else {  // keep a clicked node visible when the panel/bottom sheet would cover it
+    const sx = n.x * view.k + view.tx, sy = n.y * view.k + view.ty;
+    if (isNarrow() ? sy > H * 0.4 - 20 : sx > W - 360 - 20) moveCamera({ k: view.k, node: n }, true);
+  }
+  requestDraw();
+}
+function clearSelection() {
+  const had = selNode || panelOpen;
+  selNode = null; if (panelOpen) closePanel(false); if (had) requestDraw();
+}
+
+/* ---- visibility (collapse, exam toggle, cross toggle) ---- */
+function nodeShouldBeVisible(n) {
+  if (n.level === 0) return true;
+  if (state.collapsed[n.group]) return false;
+  if (n.exam && !state.exam) return false;
+  return true;
+}
+function applyVisibility() {
+  for (const n of byLevel) {                       // parents first, so a new node blooms from a visible parent
+    const v = nodeShouldBeVisible(n);
+    if (v && !n.visible && n.parent) { n.x = n.parent.x + (rnd() - .5) * 20; n.y = n.parent.y + (rnd() - .5) * 20; n.vx = n.vy = 0; }
+    n.visible = v;
+  }
+  act = nodes.filter(n => n.visible);
+  for (const l of links) l.visible = l.s.visible && l.t.visible && (l.type !== 'cross' || state.cross);
+  actLinks = links.filter(l => l.visible);
+  if (hoverNode && !hoverNode.visible) hoverNode = null;
+  if (selNode && !selNode.visible) { selNode = null; closePanel(false); }
+  if (curMatch && !curMatch.visible) curMatch = null;
+  buildList(); updateCount(); syncControls();
+}
+function ensureVisible(n) {
+  let changed = false;
+  if (state.collapsed[n.group]) { state.collapsed[n.group] = false; changed = true; }
+  if (n.exam && !state.exam) { state.exam = true; changed = true; }
+  if (changed) { applyVisibility(); reheat(0.3); }
+}
+function setCollapsed(g, v) { state.collapsed[g] = v; applyVisibility(); reheat(0.3); }
+
+/* ---- controls ---- */
+const chips = document.getElementById('chips'), lgGroups = document.getElementById('lg-groups');
+const chipEls = {}, swEls = {};
+for (const g of GROUPS) {
+  const c = el('button', 'chip'); c.type = 'button'; const d = el('span', 'dot'); d.style.background = hsl(nucColor(g)); c.append(d, el('span', '', GROUP_NAME[g]));
+  c.title = 'Collapse or expand ' + GROUP_NAME[g]; c.addEventListener('click', () => setCollapsed(g, !state.collapsed[g]));
+  chips.appendChild(c); chipEls[g] = c;
+  const s = el('button', 'sw'); s.type = 'button'; const d2 = el('span', 'dot'); d2.style.background = hsl(nucColor(g)); s.append(d2, el('span', '', GROUP_NAME[g]));
+  s.title = 'Click to collapse or expand ' + GROUP_NAME[g]; s.addEventListener('click', () => setCollapsed(g, !state.collapsed[g]));
+  lgGroups.appendChild(s); swEls[g] = s;
+}
+const tCross = document.getElementById('t-cross'), tExam = document.getElementById('t-exam'), selLabels = document.getElementById('labelmode');
+function syncControls() {
+  for (const g of GROUPS) { chipEls[g].setAttribute('aria-expanded', String(!state.collapsed[g])); swEls[g].setAttribute('aria-pressed', String(!state.collapsed[g])); }
+  tCross.checked = state.cross; tExam.checked = state.exam; selLabels.value = state.labelMode;
+}
+tCross.addEventListener('change', () => { state.cross = tCross.checked; applyVisibility(); reheat(0.3); });
+tExam.addEventListener('change', () => { state.exam = tExam.checked; applyVisibility(); reheat(0.3); });
+selLabels.addEventListener('change', () => { state.labelMode = selLabels.value; requestDraw(); });
+const optbtn = document.getElementById('optbtn'), opts = document.getElementById('opts');
+function setOptsOpen(o) { optbtn.setAttribute('aria-expanded', String(o)); opts.hidden = isNarrow() ? !o : false; }
+optbtn.addEventListener('click', () => { setOptsOpen(optbtn.getAttribute('aria-expanded') !== 'true'); setTimeout(() => fitIfPristine(), 0); });
+document.getElementById('reset').addEventListener('click', resetView);
+
+function resetView() {
+  state.cross = true; state.exam = true; state.labelMode = 'auto'; for (const g of GROUPS) state.collapsed[g] = false;
+  qInput.value = ''; runSearch(); selNode = null; hoverNode = null; curMatch = null; closePanel(false); showTip(null);
+  alphaTarget = 0; seedLayout(); applyVisibility(); alpha = 1; simActive = true;
+  settleSync(200); if (reduceMotion) { settleSync(400); stopSim(); }
+  fitView(false); requestDraw();
+}
+let pristine = true;  // true until the user moves the camera; lets layout changes (options drawer) refit
+function fitIfPristine() { /* only refit if the camera has not been touched */ if (pristine) fitView(false); }
+
+/* ---- search ---- */
+const qInput = document.getElementById('q'), countEl = document.getElementById('count');
+let qTimer = 0;
+function runSearch() {
+  const q = qInput.value.trim().toLowerCase();
+  matches.clear(); curMatch = null;
+  if (q) for (const n of nodes) if (n.hay.includes(q)) matches.add(n);
+  updateCount(); requestDraw();
+}
+function visibleMatches() { return listOrder.filter(n => matches.has(n) && n.visible); }
+function updateCount() {
+  if (!qInput.value.trim()) { countEl.textContent = ''; return; }
+  const vis = visibleMatches().length, hid = matches.size - vis;
+  countEl.textContent = matches.size === 0 ? 'No matches' : `${vis} match${vis === 1 ? '' : 'es'}` + (hid ? `, +${hid} hidden in collapsed groups` : '') + (vis ? ' (Enter to cycle)' : '');
+}
+qInput.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(runSearch, 150); });
+qInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    clearTimeout(qTimer); runSearch();
+    const list = visibleMatches(); if (!list.length) return;
+    const i = list.indexOf(curMatch); curMatch = list[(i + (e.shiftKey ? -1 + list.length : 1)) % list.length];
+    focusOn(curMatch, 1.0); requestDraw(); e.preventDefault();
+  }
+});
+
+/* ---- accessible node list (visually hidden listbox) ---- */
+const listEl = document.getElementById('nodelist');
+let listFocusLock = false;
+function buildList() {
+  listEl.replaceChildren();
+  let first = true;
+  for (const n of listOrder) {
+    if (!n.visible) continue;
+    const li = el('li', '', `${n.label} (${LEVEL_NAME[n.level]}, ${GROUP_NAME[n.group]})`);
+    li.setAttribute('role', 'option'); li.tabIndex = first ? 0 : -1; li.dataset.id = n.id; first = false;
+    li.addEventListener('focus', () => { if (!listFocusLock && selNode !== n) selectNode(n, true); });
+    li.addEventListener('keydown', e => {
+      const sib = e.key === 'ArrowDown' ? li.nextElementSibling : e.key === 'ArrowUp' ? li.previousElementSibling : null;
+      if (sib) { li.tabIndex = -1; sib.tabIndex = 0; sib.focus(); e.preventDefault(); }
+      else if (e.key === 'Enter' || e.key === ' ') { selectNode(n, true); e.preventDefault(); }
+    });
+    listEl.appendChild(li);
+  }
+}
+function syncListFocus(n) {
+  for (const li of listEl.children) li.tabIndex = li.dataset.id === n.id ? 0 : -1;
+}
+
+/* ---- keyboard ---- */
+document.addEventListener('keydown', e => {
+  const t = e.target, typing = t === qInput || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA';
+  if (e.key === 'Escape') {
+    if (t === qInput && qInput.value) { qInput.value = ''; runSearch(); return; }
+    if (panelOpen) { closePanel(true); return; }
+    if (qInput.value) { qInput.value = ''; runSearch(); return; }
+    if (selNode) { selNode = null; requestDraw(); }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === '/' && !typing) { e.preventDefault(); qInput.focus(); qInput.select(); return; }
+  if (typing) return;
+  const onMap = t === cv || t === document.body;
+  const cx = W / 2, cy = H / 2;
+  if (e.key === '+' || e.key === '=') { zoomAt(cx, cy, 1.25); pristine = false; }
+  else if (e.key === '-' || e.key === '_') { zoomAt(cx, cy, 0.8); pristine = false; }
+  else if (e.key === '0') resetView();
+  else if (onMap && e.key.startsWith('Arrow')) {
+    anim = null; pristine = false;
+    if (e.key === 'ArrowLeft') view.tx += 60; else if (e.key === 'ArrowRight') view.tx -= 60;
+    else if (e.key === 'ArrowUp') view.ty += 60; else view.ty -= 60;
+    requestDraw(); e.preventDefault();
+  }
+});
+for (const ev of ['wheel', 'pointerdown']) cv.addEventListener(ev, () => { pristine = false; }, { passive: true });
+
+/* ================= 7. BOOT ================= */
+const cs = getComputedStyle(document.documentElement);
+fontFamily = cs.getPropertyValue('--font').trim() || 'sans-serif';
+new ResizeObserver(() => { resize(); }).observe(stage);
+window.addEventListener('resize', () => { setOptsOpen(optbtn.getAttribute('aria-expanded') === 'true' || !isNarrow()); });
+resize();
+setOptsOpen(false);                       // collapsed on narrow screens, always shown on wide ones
+if (!isNarrow()) opts.hidden = false;
+seedLayout(); applyVisibility();
+settleSync(200);                          // settle off-screen so the first paint is calm
+if (reduceMotion) { settleSync(400); stopSim(); }
+fitView(false); pristine = true;
+requestDraw();
+
+// Read-only handles for testing and debugging
+window.__graph = Object.freeze({ nodes, links });
+window.__debug = Object.freeze({
+  alpha: () => alpha, simActive: () => simActive, loopRunning: () => rafId !== 0,
+  view: () => ({ k: view.k, tx: view.tx, ty: view.ty }), size: () => ({ W, H }),
+  energy: () => nodes.reduce((s, n) => s + n.vx * n.vx + n.vy * n.vy, 0),
+  screenPos: id => { const n = byId.get(id); return { x: n.x * view.k + view.tx, y: n.y * view.k + view.ty }; },
+  visibleCount: () => act.length, visibleLinks: () => actLinks.length, matches: () => matches.size,
+  setView: (k, tx, ty) => { view.k = k; view.tx = tx; view.ty = ty; requestDraw(); }
+});
+})();
+</script>
+</body>
+</html>
