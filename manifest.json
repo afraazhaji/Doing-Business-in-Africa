@@ -6475,8 +6475,8 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 1398,
-  "approx_tokens": 349,
+  "bytes": 1541,
+  "approx_tokens": 385,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
@@ -6555,6 +6555,18 @@
   "session": 10,
   "text_sibling": null,
   "source": "context/recordings/2026-11-26-final-exam-briefing-and-learning-reports.md"
+ },
+ {
+  "path": "exam/keyword-bank.md",
+  "kind": "md",
+  "bytes": 10107,
+  "approx_tokens": 2526,
+  "title": "Keyword bank: terms, phrases, readings and case facts to drop in answers",
+  "summary": "Every keyword by session, the professor's own phrases, reading authors and named case facts to drop in answers, with how to use them well.",
+  "type": "exam",
+  "session": 10,
+  "text_sibling": null,
+  "source": "course/study/session-10-study.md"
  },
  {
   "path": "exam/peer-takeaways.md",

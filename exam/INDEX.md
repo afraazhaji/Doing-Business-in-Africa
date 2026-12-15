@@ -18,5 +18,6 @@ Read in this order for a fast review:
 7. [case-solutions-bank](case-solutions-bank.md): fixes seen in the cases, by problem type, marked as firm action, class proposal or inference.
 8. [analysis-frameworks](analysis-frameworks.md): PESTEL, CAGE, Five Forces and the report structure as exam lenses.
 9. [entry-mode-decision-guide](entry-mode-decision-guide.md): each entry mode with pros, cons, conditions and when to pick it.
+10. [keyword-bank](keyword-bank.md): every keyword by session, the professor's own phrases, reading authors and case facts to drop in answers.
 
 Then drill [concepts](../concepts/INDEX.md) self-tests and re-read the readings you cite most ([readings](../readings/INDEX.md)).
