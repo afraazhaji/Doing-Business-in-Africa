@@ -20,6 +20,19 @@ He wants the readings used "to convince me", and a bare answer with no justifica
 - **One named reading per answer** at least, and one past-case fact as an example.
 - **Do not drop a term you cannot explain in a sentence,** and use the correct figure (see the warnings at the end).
 
+## My picks (exam-day shortlist, by session)
+
+Sessions 5 and 10 have no picks yet.
+
+1. **Context:** informal economy / informal sector; Ubuntu; communo-centric; Common Moral Position; 54 markets.
+2. **Challenges:** weak institutional environment; weak enforcement; market failure; political capital (connections expire).
+3. **Opportunities:** unmet demand; urbanisation; infrastructure gap; industrialisation; digital and mobile access; imagination and long-term commitment; give back while the company benefits (shared value).
+4. **Integration:** the five stages of regional economic integration (the integration ladder): **free trade area, customs union, common market, economic union, political union**; non-tariff barriers (NTBs); the three pillars: **regulative, normative, cognitive**. Note: "coercive" is not a pillar. It is the kind of pressure (isomorphism) that goes with the regulative pillar; normative goes with normative, and **mimetic** goes with cognitive.
+6. **Entry:** FDI; entry modes (export or import, contract assembly, joint venture, partial acquisition, staged acquisition, full acquisition, greenfield or own plant; plus the hub strategy and wait-and-watch as a stage); the trade-offs: control, flexibility, speed, risk.
+7. **Operations:** the five pillars of Mudida and Lago: **1 strategy, 2 operations, 3 finance and resources (ownership and partners), 4 people management, 5 stakeholder engagement**; staggered operations; extended perimeter; relationship-oriented vs legalistic; diversify (Hansen); incentives behind contracts; control the chain; skin in the game; be public.
+8. **Risk (add if wanted):** political risk; red flags; due diligence; moral responsibility; political connections can haunt you; risk assessment, not avoidance; currency (1995 CFA franc).
+9. **CSR (all six of your late picks belong here):** Carroll's pyramid (outside the course); consult the community; social legitimacy; infrastructure development (a CSR response; the professor warned a coup can wipe it out, the Session 8 link); community priorities; strategic and intentional efforts.
+
 ## 1. The professor's own phrases (highest value: they echo his wording)
 
 - **Weak institutional environment:** "rules are not respected, poor judicial system, poor enforcement."
