@@ -5,7 +5,7 @@ summary: Final exam prep: briefing and strategy, cheatsheet, session themes, pee
 updated: 2026-12-11
 ---
 
-# Exam (Wed Dec 16, 1 to 4 pm ET; details in [STATUS](../STATUS.md))
+# Exam (Thu Dec 17, 1:00 pm ET; details in [STATUS](../STATUS.md))
 
 Read in this order for a fast review:
 

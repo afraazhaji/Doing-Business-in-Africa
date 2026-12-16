@@ -1,15 +1,15 @@
 ---
 type: index
 title: Status
-summary: "Only place for dates, grades, submissions and open questions for BUS 4668; leads with the final exam, Wed Dec 16, 1 to 4 pm ET."
-updated: 2026-12-11
+summary: "Only place for dates, grades, submissions and open questions for BUS 4668; leads with the final exam, moved to Thu Dec 17, 1:00 pm ET."
+updated: 2026-12-16
 ---
 
 # Status (as of 2026-12-11; Canvas data as of the Dec 11 capture)
 
-## 1. Final exam: Wed Dec 16, 2026, 1:00 to 4:00 pm Eastern
+## 1. Final exam: Thu Dec 17, 2026, 1:00 pm Eastern (moved from Wed Dec 16)
 
-- **When:** Canvas calendar event "4668 Final Exam" (Dec 16, 18:00 to 21:00 UTC). Its description says "Room Assignments will be provided the day before the exam"; no location field. The syllabus only says the date is set by HBA2 administration.
+- **When:** moved to **Thursday Dec 17 at 1:00 pm Eastern**, reported by me on Dec 16; not yet confirmed in Canvas, and the end time and room are not yet known (the original slot was 1 to 4 pm on Wed Dec 16). The Canvas calendar capture still shows the old event "4668 Final Exam" (Dec 16, 18:00 to 21:00 UTC). Its description says "Room Assignments will be provided the day before the exam"; no location field. The syllabus only says the date is set by HBA2 administration.
 - **Format** (professor, Nov 26): one new case he wrote; six questions at 5 points each (30 points, 30% of the grade); closed book, no cheat sheet; typed on a laptop in the exam system; restate each question, answer in lettered points A, B, C, D, justify everything, use readings and past cases. Full notes: [exam/format-and-strategy](exam/format-and-strategy.md).
 - **Prep checklist** (suggested order)
   1. Read [format-and-strategy](exam/format-and-strategy.md) and [session-themes](exam/session-themes.md) (30 min).
@@ -17,7 +17,7 @@ updated: 2026-12-11
   3. Write your own lettered answers to the [practice questions](exam/practice-questions.md) before reading the models (8 minutes each).
   4. Re-read the readings you cite most: [Mudida and Lago](readings/mudida-lago-2015-five-pillars.md) (five-pillar table), [HBR](readings/leke-2018-hbr-what-multinationals-need.md), [Songwe](readings/songwe-2021-afcfta.md), [Chen](readings/chen-2017-acquisition-or-greenfield.md), [Akoto](readings/akoto-takyi-2025-biodiversity-inclusive-csr.md); skim the case abstracts.
   5. Do the self-tests at the end of the [concepts](concepts/INDEX.md) you find weakest.
-  6. Check email and Learn for the room on Dec 15.
+  6. Check email and Learn for the new room and end time (rooms are normally posted the day before: Dec 16).
 - **Open questions:** (a) the professor said "I think I already gave you six questions"; unclear whether a question sheet was handed out earlier, so check Learn, email and classmates. (b) room and any ID or device rules. (c) the Dec 3 session: was anything said about the exam? (d) he asked for questions by the first week of December; he is now away except for Zoom emergencies.
 
 ## 2. Submitted work (all times Eastern; converted from Canvas UTC)

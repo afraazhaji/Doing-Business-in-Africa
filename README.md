@@ -4,7 +4,7 @@ Course notes, case and reading notes, the Group 6 project and exam prep for **BU
 
 - **Grading:** class contribution 30%, small business story 10%, final exam 30%, group project 25% (presentation 15, report 10), learning report 5%.
 - **Group:** Group 6 (Daniel Chikezie, Foster Deighton, Afraaz Haji, Ethan Sullivan); project: Agnico Eagle entering Ghana's gold industry.
-- **Final exam:** Wed Dec 16, 1 to 4 pm ET: one new case, six questions at 5 points ([exam/](exam/INDEX.md)). Dates and open questions: [STATUS.md](STATUS.md).
+- **Final exam:** Thu Dec 17, 1:00 pm ET (moved from Wed Dec 16): one new case, six questions at 5 points ([exam/](exam/INDEX.md)). Dates and open questions: [STATUS.md](STATUS.md).
 
 ## Repo map
 
