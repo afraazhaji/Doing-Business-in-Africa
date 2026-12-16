@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doing Business in Africa: course mind map</title>
+<!--
+  BUS 4668 course mind map. One self-contained file: no network requests, no libraries.
+  Layout of this file: CSS, HTML shell, DATA constant (course content), then the script:
+    1 data model   2 force simulation   3 camera   4 drawing   5 interaction   6 panel/search/toggles   7 boot
+  Course content lives only in the DATA constant below; edit it there (or regenerate it).
+-->
+<style>
+:root{
+  --bg:#1e1e1e; --bg2:#161616; --panel:rgba(30,30,30,.92); --border:#333; --text:#dcddde; --muted:#9a9ca1;
+  --gold:#ffd666; --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg2);color:var(--text);font:14px/1.45 var(--font)}
+#stage{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 45%,var(--bg) 0%,var(--bg) 40%,var(--bg2) 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab;outline:none}
+canvas:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* floating toolbar (top-left) */
+#toolbar{position:absolute;top:12px;left:12px;width:300px;max-width:calc(100vw - 24px);padding:12px;background:rgba(30,30,30,.88);
+  border:1px solid var(--border);border-radius:8px;z-index:5;backdrop-filter:blur(4px)}
+#toolbar h1{margin:0;font-size:15px;line-height:1.3;font-weight:650}
+#toolbar .sub{margin:3px 0 10px;font-size:12px;color:var(--muted);line-height:1.4}
+.row{display:flex;gap:8px;align-items:center}
+#q{flex:1;min-width:0;padding:7px 9px;background:#262626;border:1px solid #444;border-radius:6px}
+#q::placeholder{color:#8a8c91}
+#count{font-size:12px;color:var(--muted);margin-top:5px;min-height:17px}
+#optbtn{display:none}
+#opts{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+#opts .line{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+#opts label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#opts select{background:#262626;border:1px solid #444;border-radius:5px;padding:3px 4px}
+.btn{background:#2c2c2c;border:1px solid #484848;border-radius:6px;padding:5px 10px;cursor:pointer}
+.btn:hover{background:#383838}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 9px;font-size:12.5px;border-radius:999px;background:#2a2a2a;border:1px solid #484848;cursor:pointer}
+.chip[aria-expanded="false"]{opacity:.55;text-decoration:line-through}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.hint{font-size:11.5px;color:var(--muted)}
+
+/* legend (bottom-left) */
+#legend{position:absolute;left:12px;bottom:12px;padding:9px 11px;background:rgba(30,30,30,.88);border:1px solid var(--border);
+  border-radius:8px;z-index:4;font-size:12px;max-width:calc(100vw - 24px)}
+#legend .lrow{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center}
+#legend .lrow+.lrow{margin-top:6px}
+.sw{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:2px 0;cursor:pointer}
+.sw[aria-pressed="false"]{opacity:.45}
+.ln{display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
+.ln i{display:inline-block;width:22px;height:0;border-top:1.5px solid rgba(255,255,255,.55)}
+.ln i.cross{border-top:1.5px dashed rgba(255,214,102,.9)}
+.ln i.exam{border-top:1.5px dashed rgba(220,221,222,.7)}
+.mk{color:var(--muted)}
+
+/* detail panel (right; bottom sheet on narrow screens) */
+#panel{position:absolute;top:0;right:0;bottom:0;width:360px;max-width:100vw;background:var(--panel);border-left:1px solid var(--border);
+  z-index:8;overflow-y:auto;transform:translateX(102%);transition:transform .22s ease;visibility:hidden;backdrop-filter:blur(6px)}
+#panel.open{transform:none;visibility:visible}
+#panel .bar{height:5px}
+#panel .inner{padding:14px 16px 24px}
+#panel .grp{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+#panel h2{margin:4px 34px 6px 0;font-size:20px;line-height:1.25}
+#panel .close{position:absolute;top:12px;right:10px;width:32px;height:32px;border-radius:6px;background:#2c2c2c;border:1px solid #484848;cursor:pointer;font-size:15px}
+.badge{display:inline-block;font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid #555;color:var(--text);margin:0 6px 6px 0}
+.badge.warn{border-color:var(--gold);color:var(--gold)}
+.badge.mine{border-color:#9ad0ff;color:#9ad0ff}
+#panel p{margin:8px 0}
+#panel .cite{font-style:italic;color:#c4c6ca}
+#panel h3{margin:18px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+#panel ul{list-style:none;margin:0;padding:0}
+#panel li+li{margin-top:4px}
+.nb{display:block;width:100%;text-align:left;background:#272727;border:1px solid #3a3a3a;border-radius:6px;padding:6px 9px;cursor:pointer}
+.nb:hover{background:#333}
+.nb .nm{display:flex;align-items:center;gap:7px}
+.nb .why{display:block;font-size:12px;color:var(--muted);margin:2px 0 0 17px}
+.pill{display:inline-block;font-size:11px;padding:1px 7px;border-radius:4px;background:#2d2d2d;border:1px solid #444;margin-right:4px}
+
+#tip{position:fixed;z-index:9;pointer-events:none;max-width:280px;padding:7px 10px;background:#111;border:1px solid #444;border-radius:6px;font-size:12.5px;display:none}
+#tip b{display:block;margin-bottom:2px}
+
+@media (max-width:700px){
+  #toolbar{width:calc(100vw - 24px);padding:9px 11px}
+  #toolbar .sub{margin-bottom:8px}
+  #optbtn{display:inline-block}
+  #opts[hidden]{display:none}
+  #panel{top:auto;left:0;width:100%;height:60vh;border-left:0;border-top:1px solid var(--border);border-radius:12px 12px 0 0;transform:translateY(102%)}
+  #legend{font-size:11.5px;padding:6px 9px}
+  #legend .lrow+.lrow{margin-top:3px}
+}
+@media (prefers-reduced-motion:reduce){#panel{transition:none}}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="cv" tabindex="0" role="application" aria-label="Course mind map. Press slash to search, plus and minus to zoom, arrow keys to pan, zero to reset. A list of all nodes follows the map."></canvas>
+</div>
+
+<div id="toolbar">
+  <h1>Doing Business in Africa: course mind map</h1>
+  <p class="sub">Click a node, drag to move, scroll to zoom, search to find a term.</p>
+  <div class="row">
+    <input id="q" type="search" placeholder="Search terms (press /)" aria-label="Search the mind map" autocomplete="off">
+    <button id="optbtn" class="btn" type="button" aria-expanded="false" aria-controls="opts">Options</button>
+  </div>
+  <div id="count" aria-live="polite"></div>
+  <div id="opts">
+    <div class="line">
+      <label><input type="checkbox" id="t-cross" checked> Cross-links</label>
+      <label><input type="checkbox" id="t-exam" checked> Exam rules</label>
+      <label>Labels
+        <select id="labelmode" aria-label="Label mode">
+          <option value="auto">Auto (by zoom)</option><option value="all">All</option><option value="nuclei">Nuclei only</option>
+        </select></label>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Collapse or expand a nucleus"></div>
+    <div class="line"><button id="reset" class="btn" type="button">Reset view</button><span class="hint">Shortcut: 0</span></div>
+  </div>
+</div>
+
+<div id="legend" aria-label="Legend">
+  <div class="lrow" id="lg-groups" role="group" aria-label="Nuclei: click to collapse or expand"></div>
+  <div class="lrow">
+    <span class="ln"><i></i>tree link</span><span class="ln"><i class="cross"></i>cross-link</span><span class="ln"><i class="exam"></i>exam rules</span>
+    <span class="mk">&#9873; outside course</span><span class="mk">&#9998; my synthesis</span>
+  </div>
+</div>
+
+<ul id="nodelist" class="sr-only" role="listbox" aria-label="All visible nodes"></ul>
+
+<aside id="panel" role="dialog" aria-labelledby="p-title" aria-modal="false"></aside>
+<div id="tip" role="presentation"></div>
+
+<script>
+/* ===== DATA: course content, copied verbatim from the generated data file ===== */
+const DATA = /*__DATA__*/null;
+</script>
+<script>
+(() => {
+'use strict';
+
+/* ================= 1. DATA MODEL ================= */
+const GROUPS = DATA.meta.groups;
+// HSL triples per level [h,s,l] for each nucleus colour family
+const PALETTE = {
+  opportunities: [[145,65,50],[145,55,62],[145,45,74]],
+  weaknesses:    [[4,75,58],[4,65,68],[4,55,78]],
+  solutions:     [[212,80,60],[212,70,70],[212,60,80]],
+  operating:     [[268,60,65],[268,50,73],[268,40,82]]
+};
+const hsl = (c, a) => a === undefined ? `hsl(${c[0]},${c[1]}%,${c[2]}%)` : `hsla(${c[0]},${c[1]}%,${c[2]}%,${a})`;
+const LEVEL_NAME = ['Nucleus', 'Subcategory', 'Idea'];
+const BASE_R = [18, 9, 5];
+
+const nodes = DATA.nodes.map((d, i) => ({
+  id: d.id, label: d.label, group: d.group, level: d.level, summary: d.summary, cite: d.cite,
+  tags: d.tags.slice(), flags: { outside_course: !!d.flags.outside_course, mine: !!d.flags.mine },
+  idx: i, x: 0, y: 0, vx: 0, vy: 0, fx: null, fy: null, r: BASE_R[d.level],
+  parent: null, children: [], cross: [], ring: [], degree: 0, visible: true,
+  exam: d.tags.includes('exam'), lw: 0,
+  hay: [d.label, d.summary, d.cite, d.tags.join(' ')].join('\n').toLowerCase(),
+  q: d.level === 0 ? -1400 : d.level === 1 ? -450 : -260
+}));
+const byId = new Map(nodes.map(n => [n.id, n]));
+const links = DATA.links.map(l => ({
+  source: l.source, target: l.target, type: l.type, label: l.label || '',
+  ring: l.type === 'tree' && l.label === 'nucleus ring',
+  s: byId.get(l.source), t: byId.get(l.target), visible: true
+}));
+for (const l of links) {
+  l.s.degree++; l.t.degree++;
+  if (l.type === 'cross') { l.s.cross.push({ node: l.t, label: l.label }); l.t.cross.push({ node: l.s, label: l.label }); }
+  else if (l.ring) { l.s.ring.push(l.t); l.t.ring.push(l.s); }
+  else { const [p, c] = l.s.level <= l.t.level ? [l.s, l.t] : [l.t, l.s]; c.parent = p; p.children.push(c); }
+}
+for (const n of nodes) n.r += Math.min(4, 0.4 * n.degree);
+const nucleusOf = {}; for (const n of nodes) if (n.level === 0) nucleusOf[n.group] = n;
+const GROUP_NAME = {}; for (const g of GROUPS) GROUP_NAME[g] = nucleusOf[g].label;
+const byLevel = nodes.slice().sort((a, b) => a.level - b.level);
+const listOrder = nodes.slice().sort((a, b) => GROUPS.indexOf(a.group) - GROUPS.indexOf(b.group) || a.level - b.level || a.idx - b.idx);
+const nodeColor = n => PALETTE[n.group][n.level];
+const nucColor = g => PALETTE[g][0];
+
+// UI state
+const state = { cross: true, exam: true, labelMode: 'auto', collapsed: {} };
+for (const g of GROUPS) state.collapsed[g] = false;
+let act = nodes.slice();      // visible nodes
+let actLinks = links.slice(); // visible links (cross links only when toggle is on)
+let hoverNode = null, selNode = null, panelOpen = false;
+const reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ================= 2. FORCE SIMULATION ================= */
+const LW = 1400, LH = 900;                    // nominal layout size (independent of the window, so the layout is the same everywhere)
+const ANCHOR = {                              // nucleus quadrants, clockwise ring order: no crossing ring links
+  opportunities: [-LW * 0.26, -LH * 0.27], weaknesses: [LW * 0.26, -LH * 0.27],
+  solutions: [LW * 0.26, LH * 0.27], operating: [-LW * 0.26, LH * 0.27]
+};
+const BOX = 1.5 * Math.max(LW, LH);           // soft containment box
+const REPEL = 3;  // global multiplier on the plan charge constants (tuned so clusters separate)
+const ALPHA_MIN = 0.001, ALPHA_DECAY = 0.0228, VEL_DECAY = 0.6, MAX_V = 40;
+let alpha = 1, alphaTarget = 0, simActive = true;
+let seed = 12345; const rnd = () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+
+function springSpec(l) {
+  if (l.type === 'cross') return [220, 0.015];
+  if (l.ring) return [420, 0.03];
+  return l.s.level === 0 || l.t.level === 0 ? [150, 0.12] : [55, 0.35];
+}
+for (const l of links) { const s = springSpec(l); l.rest = s[0]; l.k = s[1]; }
+
+/* Deterministic starting layout: nuclei on quadrant anchors, children on arcs facing away from the centre. */
+function seedLayout() {
+  seed = 12345;
+  for (const n of nodes) { n.vx = n.vy = 0; n.fx = n.fy = null; }
+  for (const g of GROUPS) { const nu = nucleusOf[g]; nu.x = ANCHOR[g][0]; nu.y = ANCHOR[g][1]; }
+  for (const g of GROUPS) {
+    const nu = nucleusOf[g], base = Math.atan2(nu.y, nu.x), kids = nu.children;
+    const arc = Math.min(Math.PI * 1.4, 0.45 * kids.length + 0.5);
+    kids.forEach((k1, i) => {
+      const a = kids.length === 1 ? base : base - arc / 2 + arc * i / (kids.length - 1);
+      k1.x = nu.x + Math.cos(a) * 150 + (rnd() - .5) * 10; k1.y = nu.y + Math.sin(a) * 150 + (rnd() - .5) * 10;
+      const b0 = Math.atan2(k1.y - nu.y, k1.x - nu.x), gk = k1.children, arc2 = Math.min(Math.PI * 1.1, 0.4 * gk.length + 0.4);
+      gk.forEach((k2, j) => {
+        const a2 = gk.length === 1 ? b0 : b0 - arc2 / 2 + arc2 * j / (gk.length - 1);
+        k2.x = k1.x + Math.cos(a2) * 55 + (rnd() - .5) * 10; k2.y = k1.y + Math.sin(a2) * 55 + (rnd() - .5) * 10;
+      });
+    });
+  }
+}
+
+function tick() {
+  alpha += (alphaTarget - alpha) * ALPHA_DECAY;
+  const A = alpha, N = act.length;
+  // repulsion (charge by level, pair strength = mean) + collision, one O(n^2) pass
+  for (let i = 0; i < N; i++) {
+    const a = act[i];
+    for (let j = i + 1; j < N; j++) {
+      const b = act[j];
+      let dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+      if (d2 === 0) { dx = rnd() - .5; dy = rnd() - .5; d2 = dx * dx + dy * dy || 1e-4; }
+      let d = Math.sqrt(d2);
+      const ux = dx / d, uy = dy / d;
+      if (d <= 600 || (a.level === 0 && b.level === 0)) {
+        const dd = d < 8 ? 8 : d;
+        const f = -((a.q + b.q) * 0.5) * REPEL * A / (dd * dd);   // plan formula: alpha * q / d^2 along the unit vector
+        a.vx -= ux * f; a.vy -= uy * f; b.vx += ux * f; b.vy += uy * f;
+      }
+      const minD = a.r + b.r + (a.level === 2 && b.level === 2 ? 6 : 12);
+      if (d < minD) {
+        const push = (minD - d) * 0.7 * 0.5;
+        a.vx -= ux * push; a.vy -= uy * push; b.vx += ux * push; b.vy += uy * push;
+      }
+    }
+  }
+  // springs
+  for (const l of actLinks) {
+    const s = l.s, t = l.t;
+    let dx = t.x + t.vx - s.x - s.vx, dy = t.y + t.vy - s.y - s.vy;
+    let d = Math.sqrt(dx * dx + dy * dy); if (d < 0.01) { dx = rnd() - .5; dy = rnd() - .5; d = Math.sqrt(dx * dx + dy * dy) || 0.01; }
+    const f = (d - l.rest) / d * A * l.k; dx *= f; dy *= f;
+    const b = s.degree / (s.degree + t.degree);  // lighter node moves more
+    t.vx -= dx * b; t.vy -= dy * b; s.vx += dx * (1 - b); s.vy += dy * (1 - b);
+  }
+  // centring, quadrant anchors for nuclei, soft box, integrate
+  for (const n of act) {
+    if (n.level === 0) { const an = ANCHOR[n.group]; n.vx += (an[0] - n.x) * 0.02 * A; n.vy += (an[1] - n.y) * 0.02 * A; }
+    else { n.vx -= n.x * 0.004 * A; n.vy -= n.y * 0.004 * A; }
+    if (n.x > BOX) n.vx -= (n.x - BOX) * 0.05; else if (n.x < -BOX) n.vx -= (n.x + BOX) * 0.05;
+    if (n.y > BOX) n.vy -= (n.y - BOX) * 0.05; else if (n.y < -BOX) n.vy -= (n.y + BOX) * 0.05;
+    if (n.fx !== null) { n.x = n.fx; n.y = n.fy; n.vx = n.vy = 0; continue; }
+    n.vx *= VEL_DECAY; n.vy *= VEL_DECAY;
+    const sp = Math.sqrt(n.vx * n.vx + n.vy * n.vy);
+    if (sp > MAX_V) { n.vx *= MAX_V / sp; n.vy *= MAX_V / sp; }
+    n.x += n.vx; n.y += n.vy;
+  }
+}
+function stopSim() { alpha = Math.min(alpha, ALPHA_MIN * .5); simActive = false; for (const n of nodes) { n.vx = n.vy = 0; } }
+function settleSync(maxTicks) { for (let i = 0; i < maxTicks && alpha >= ALPHA_MIN; i++) tick(); }
+function reheat(a) {
+  alpha = Math.max(alpha, a); simActive = true;
+  if (reduceMotion && alphaTarget === 0) { settleSync(400); stopSim(); }
+  requestDraw();
+}
+
+/* ================= 3. CAMERA ================= */
+const cv = document.getElementById('cv'), ctx = cv.getContext('2d');
+const stage = document.getElementById('stage');
+let W = 0, H = 0, dpr = 1;
+const view = { k: 1, tx: 0, ty: 0 };
+const K_MIN = 0.25, K_MAX = 4;
+const clamp = (v, a, b) => v < a ? a : v > b ? b : v;
+const isNarrow = () => window.innerWidth <= 700;
+let anim = null;
+
+function resize() {
+  const r = stage.getBoundingClientRect();
+  const nw = Math.max(1, Math.round(r.width)), nh = Math.max(1, Math.round(r.height));
+  const ndpr = window.devicePixelRatio || 1;
+  if (nw === W && nh === H && ndpr === dpr) return;
+  view.tx += (nw - W) / 2; view.ty += (nh - H) / 2;  // keep the map centred when the window changes
+  W = nw; H = nh; dpr = ndpr;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  requestDraw();
+}
+/* Region of the window free of floating UI; the fit uses it. */
+function freeRect() {
+  const tb = document.getElementById('toolbar').getBoundingClientRect(), lg = document.getElementById('legend').getBoundingClientRect();
+  if (isNarrow()) return { l: 0, r: W, t: tb.bottom + 6, b: lg.top - 6 };
+  return { l: tb.right + 12, r: W, t: 0, b: H };
+}
+function fitView(animate) {
+  if (!act.length) return;
+  let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+  for (const n of act) { x0 = Math.min(x0, n.x - n.r); x1 = Math.max(x1, n.x + n.r); y0 = Math.min(y0, n.y - n.r); y1 = Math.max(y1, n.y + n.r); }
+  const f = freeRect(), pad = 40, labelRoom = isNarrow() ? 0 : 60; // level 0/1 labels stick out to the right
+  const aw = Math.max(50, f.r - f.l - 2 * pad - labelRoom), ah = Math.max(50, f.b - f.t - 2 * pad);
+  const k = clamp(Math.min(aw / Math.max(1, x1 - x0), ah / Math.max(1, y1 - y0)), K_MIN, K_MAX);
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const target = { k, tx: (f.l + (f.r - f.l - labelRoom) / 2) - cx * k, ty: (f.t + f.b) / 2 - cy * k };
+  moveCamera(target, animate);
+}
+function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+/* target: {k,tx,ty} or {k, node} (centre on the node, accounting for the open panel) */
+function moveCamera(target, animate) {
+  if (!animate || reduceMotion) { anim = null; applyTarget(target, 1, view); requestDraw(); return; }
+  anim = { from: { k: view.k, tx: view.tx, ty: view.ty }, target, t0: performance.now(), dur: 400 };
+  requestDraw();
+}
+function applyTarget(target, e, from) {
+  let tx = target.tx, ty = target.ty;
+  if (target.node) {
+    const c = centreSpot(); tx = c.x - target.node.x * target.k; ty = c.y - target.node.y * target.k;
+  }
+  view.k = from.k + (target.k - from.k) * e; view.tx = from.tx + (tx - from.tx) * e; view.ty = from.ty + (ty - from.ty) * e;
+}
+function centreSpot() {  // where a "centred" node should land, given the detail panel
+  if (panelOpen && !isNarrow()) return { x: (W - 360) / 2, y: H / 2 };
+  if (panelOpen && isNarrow()) return { x: W / 2, y: H * 0.2 };
+  return { x: W / 2, y: H / 2 };
+}
+function focusOn(n, minK) { moveCamera({ k: clamp(Math.max(view.k, minK || 0.9), K_MIN, K_MAX), node: n }, true); }
+function zoomAt(px, py, factor) {
+  anim = null;
+  const k2 = clamp(view.k * factor, K_MIN, K_MAX), r = k2 / view.k;
+  view.tx = px - (px - view.tx) * r; view.ty = py - (py - view.ty) * r; view.k = k2; requestDraw();
+}
+
+/* ================= 4. DRAWING ================= */
+let rafId = 0, dirty = true;
+function requestDraw() { dirty = true; if (!rafId) rafId = requestAnimationFrame(frame); }
+function frame(now) {
+  rafId = 0;
+  let again = false;
+  if (anim) {
+    const e = Math.min(1, (now - anim.t0) / anim.dur);
+    applyTarget(anim.target, ease(e), anim.from);
+    if (e >= 1) anim = null; else again = true;
+  }
+  if (simActive) {
+    tick(); tick();
+    if (alpha < ALPHA_MIN && alphaTarget === 0) stopSim(); else again = true;
+    dirty = true;
+  }
+  if (dirty) { dirty = false; draw(now); }
+  if (again) rafId = requestAnimationFrame(frame);
+}
+
+let fontFamily = '';
+let focusSet = null;      // Set of nodes lit while hovering/selecting
+const matches = new Set(); let curMatch = null;
+
+function neighbours(n) {
+  const s = new Set([n]);
+  for (const l of actLinks) { if (l.s === n) s.add(l.t); else if (l.t === n) s.add(l.s); }
+  return s;
+}
+function glyphs(n) { return (n.flags.outside_course ? ' ⚑' : '') + (n.flags.mine ? ' ✎' : ''); }
+
+function draw() {
+  const k = view.k, tx = view.tx, ty = view.ty;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const focus = hoverNode || selNode;
+  focusSet = focus && focus.visible ? neighbours(focus) : null;
+  const searching = matches.size > 0;
+  for (const n of act) { n.sx = n.x * k + tx; n.sy = n.y * k + ty; n.sr = Math.max(2.4, n.r * k); }
+
+  const nodeAlpha = n => focusSet ? (focusSet.has(n) ? 1 : 0.12) : searching ? (matches.has(n) ? 1 : 0.22) : 1;
+
+  // exam cluster outline (dashed)
+  const ex = act.filter(n => n.exam);
+  if (ex.length > 1) {
+    let cx = 0, cy = 0; for (const n of ex) { cx += n.sx; cy += n.sy; } cx /= ex.length; cy /= ex.length;
+    let rr = 0; for (const n of ex) rr = Math.max(rr, Math.hypot(n.sx - cx, n.sy - cy) + n.sr);
+    ctx.save(); ctx.globalAlpha = focusSet ? 0.25 : 0.7; ctx.setLineDash([5, 5]); ctx.lineWidth = 1.2; ctx.strokeStyle = 'rgba(220,221,222,.35)';
+    ctx.beginPath(); ctx.arc(cx, cy, rr + 14, 0, Math.PI * 2); ctx.stroke(); ctx.restore();
+  }
+
+  // links: dim/normal first, highlighted on top
+  const hot = [];
+  for (const l of actLinks) {
+    const isHot = focusSet && (l.s === focus || l.t === focus);
+    if (isHot) { hot.push(l); continue; }
+    let a;
+    if (l.type === 'cross') a = focusSet ? 0.06 : 0.45; else a = focusSet ? 0.06 : (l.ring ? 0.1 : 0.14);
+    if (!focusSet && searching && !(matches.has(l.s) || matches.has(l.t))) a *= 0.35;
+    ctx.beginPath(); ctx.moveTo(l.s.sx, l.s.sy); ctx.lineTo(l.t.sx, l.t.sy);
+    if (l.type === 'cross') { ctx.setLineDash([4, 4]); ctx.strokeStyle = `rgba(255,214,102,${a})`; ctx.lineWidth = 1; }
+    else {
+      ctx.setLineDash(l.t.exam && l.s.exam || (l.t.exam && l.s.id === 'op-exam') ? [3, 3] : []);
+      ctx.strokeStyle = `rgba(255,255,255,${a})`; ctx.lineWidth = l.ring ? 1.6 : (l.s.level === 0 || l.t.level === 0 ? 1.5 : 1);
+    }
+    ctx.stroke();
+  }
+  for (const l of hot) {
+    ctx.beginPath(); ctx.moveTo(l.s.sx, l.s.sy); ctx.lineTo(l.t.sx, l.t.sy);
+    ctx.setLineDash(l.type === 'cross' ? [4, 4] : []); ctx.lineWidth = 1.6;
+    ctx.strokeStyle = l.type === 'cross' ? 'rgba(255,214,102,.9)' : hsl(nucColor(focus.group), 0.9);
+    ctx.stroke();
+  }
+  ctx.setLineDash([]);
+
+  // nodes: level 2, then 1, then 0 (act is not sorted, so loop three times)
+  for (let lv = 2; lv >= 0; lv--) {
+    for (const n of act) {
+      if (n.level !== lv) continue;
+      ctx.globalAlpha = nodeAlpha(n);
+      if (lv === 0) { ctx.shadowColor = hsl(nucColor(n.group)); ctx.shadowBlur = 20; }
+      ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr, 0, Math.PI * 2);
+      ctx.fillStyle = hsl(nodeColor(n)); ctx.fill();
+      ctx.shadowBlur = 0;
+      if (n.exam) { ctx.fillStyle = 'rgba(30,30,30,.55)'; ctx.fill(); ctx.setLineDash([3, 2.5]); ctx.lineWidth = 1.5; ctx.strokeStyle = hsl(nodeColor(n)); ctx.stroke(); ctx.setLineDash([]); }
+      if (n.flags.outside_course) { ctx.setLineDash([3, 2.5]); ctx.lineWidth = 1.5; ctx.strokeStyle = '#ffd666'; ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 3, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]); }
+      if (n.flags.mine) { ctx.lineWidth = 1.2; ctx.strokeStyle = '#9ad0ff'; ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 3, 0, Math.PI * 2); ctx.stroke(); }
+    }
+  }
+  ctx.globalAlpha = 1;
+
+  // search rings
+  if (searching) {
+    ctx.lineWidth = 2; ctx.strokeStyle = '#ffd666';
+    for (const n of matches) if (n.visible) { ctx.beginPath(); ctx.arc(n.sx, n.sy, n.sr + 4 + (n === curMatch ? 3 : 0), 0, Math.PI * 2); ctx.lineWidth = n === curMatch ? 3 : 2; ctx.stroke(); }
+  }
+  // selection ring
+  if (selNode && selNode.visible) { ctx.lineWidth = 2; ctx.strokeStyle = '#fff'; ctx.beginPath(); ctx.arc(selNode.sx, selNode.sy, selNode.sr + 5, 0, Math.PI * 2); ctx.stroke(); }
+
+  drawLabels(k, focus, searching, nodeAlpha);
+}
+
+function drawLabels(k, focus, searching, nodeAlpha) {
+  const mode = state.labelMode;
+  const cands = [];
+  for (const n of act) {
+    const forced = (focusSet && focusSet.has(n)) || (searching && matches.has(n)) || n === selNode || n === curMatch;
+    let a;
+    if (n.level === 0) a = 1;
+    else if (forced) a = 1;
+    else if (mode === 'all') a = 1;
+    else if (mode === 'nuclei') a = 0;
+    else if (n.level === 1) a = clamp((k - 0.45) / 0.15, 0, 1);
+    else a = clamp((k - 1.15) / 0.15, 0, 1);
+    if (a <= 0) continue;
+    if (n.sx < -150 || n.sx > W + 150 || n.sy < -20 || n.sy > H + 20) continue;
+    cands.push({ n, a: a * nodeAlpha(n), forced });
+  }
+  cands.sort((p, q) => (p.n.level === 0 ? 0 : 1) - (q.n.level === 0 ? 0 : 1) || (q.forced - p.forced) || p.n.level - q.n.level || q.n.degree - p.n.degree);
+  const placed = [];
+  ctx.textBaseline = 'middle'; ctx.lineJoin = 'round'; ctx.lineWidth = 3; ctx.strokeStyle = '#1e1e1e';
+  for (const c of cands) {
+    const n = c.n, lv = n.level;
+    ctx.font = ['600 14px ', '500 12px ', '400 11px '][lv] + fontFamily;
+    const text = n.label + glyphs(n), w = ctx.measureText(text).width, h = [18, 16, 14][lv];
+    let x = Math.round(n.sx + n.sr + 4), left = false;
+    if (x + w > W - 6 && n.sx - n.sr - 4 - w > 4) { x = Math.round(n.sx - n.sr - 4 - w); left = true; }
+    const y = Math.round(n.sy);
+    const bx0 = x - 2, by0 = y - h / 2, bx1 = x + w + 2, by1 = y + h / 2;
+    if (lv > 0 && !c.forced && mode !== 'all') {
+      let hit = false;
+      for (const b of placed) if (bx0 < b[2] && bx1 > b[0] && by0 < b[3] && by1 > b[1]) { hit = true; break; }
+      if (hit) continue;
+    }
+    placed.push([bx0, by0, bx1, by1]);
+    ctx.globalAlpha = c.a; ctx.textAlign = 'left';
+    ctx.strokeText(text, x, y); ctx.fillStyle = '#dcddde'; ctx.fillText(text, x, y);
+  }
+  ctx.globalAlpha = 1;
+}
+
+/* ================= 5. INTERACTION ================= */
+const tip = document.getElementById('tip');
+let tipSuppress = null;   // click position: no tooltip there until the mouse moves away
+function pick(px, py, slop) {
+  const k = view.k; let best = null, bd = Infinity;
+  for (const n of act) {
+    const d = Math.hypot(n.x * k + view.tx - px, n.y * k + view.ty - py) - Math.max(2.4, n.r * k);
+    if (d <= slop && d < bd) { bd = d; best = n; }
+  }
+  return best;
+}
+function pos(e) { const r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+const toWorld = (x, y) => ({ x: (x - view.tx) / view.k, y: (y - view.ty) / view.k });
+const pointers = new Map();
+let gesture = null;
+
+function firstSentence(s) { const m = s.match(/^.*?[.!?](?=\s|$)/); return m ? m[0] : s; }
+function showTip(n, cx, cy) {
+  if (n && tipSuppress && Math.hypot(cx - tipSuppress.x, cy - tipSuppress.y) < 6) n = null;
+  if (n && tipSuppress && Math.hypot(cx - tipSuppress.x, cy - tipSuppress.y) >= 6) tipSuppress = null;
+  if (n && typeof panelOpen !== 'undefined' && panelOpen) {   // never show a tooltip on top of the open panel
+    const r = panel.getBoundingClientRect();
+    if (cx >= r.left && cx <= r.right && cy >= r.top && cy <= r.bottom) n = null;
+  }
+  if (!n) { tip.style.display = 'none'; return; }
+  tip.replaceChildren();
+  const b = document.createElement('b'); b.textContent = n.label; tip.appendChild(b);
+  tip.appendChild(document.createTextNode(firstSentence(n.summary)));
+  tip.style.display = 'block';
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  tip.style.left = clamp(cx + 14, 4, window.innerWidth - w - 4) + 'px';
+  tip.style.top = clamp(cy + 16, 4, window.innerHeight - h - 4) + 'px';
+}
+function setHover(n, e) {
+  if (n !== hoverNode) { hoverNode = n; cv.style.cursor = n ? 'pointer' : 'grab'; requestDraw(); }
+  if (e) showTip(n, e.clientX, e.clientY);
+}
+
+cv.addEventListener('pointerdown', e => {
+  cv.setPointerCapture(e.pointerId);
+  const p = pos(e); pointers.set(e.pointerId, p);
+  anim = null;
+  if (pointers.size === 2) {                       // pinch
+    if (gesture && gesture.node && gesture.moved) endNodeDrag(gesture, false);
+    const [a, b] = [...pointers.values()];
+    const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+    gesture = { type: 'pinch', d0: Math.hypot(a.x - b.x, a.y - b.y) || 1, k0: view.k, w0: toWorld(mid.x, mid.y) };
+    showTip(null); return;
+  }
+  const hit = pick(p.x, p.y, e.pointerType === 'touch' ? 12 : 4);
+  tipSuppress = hit ? { x: e.clientX, y: e.clientY } : null;
+  gesture = { type: hit ? 'node' : 'pan', node: hit, sx: p.x, sy: p.y, tx0: view.tx, ty0: view.ty, moved: false, shift: false };
+  if (hit) { const w = toWorld(p.x, p.y); gesture.ox = hit.x - w.x; gesture.oy = hit.y - w.y; }
+  showTip(null);
+});
+cv.addEventListener('pointermove', e => {
+  const p = pos(e);
+  if (pointers.has(e.pointerId)) pointers.set(e.pointerId, p);
+  if (!gesture) { if (e.pointerType !== 'touch') setHover(pick(p.x, p.y, 4), e); return; }
+  if (gesture.type === 'pinch') {
+    if (pointers.size < 2) return;
+    const [a, b] = [...pointers.values()];
+    const mid = { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }, d = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+    view.k = clamp(gesture.k0 * d / gesture.d0, K_MIN, K_MAX);
+    view.tx = mid.x - gesture.w0.x * view.k; view.ty = mid.y - gesture.w0.y * view.k; requestDraw(); return;
+  }
+  const dx = p.x - gesture.sx, dy = p.y - gesture.sy;
+  if (!gesture.moved && Math.hypot(dx, dy) < 4) return;
+  if (!gesture.moved) {
+    gesture.moved = true;
+    if (gesture.node) { alphaTarget = 0.3; simActive = true; hoverNode = null; }
+  }
+  if (gesture.type === 'pan') { view.tx = gesture.tx0 + dx; view.ty = gesture.ty0 + dy; cv.style.cursor = 'grabbing'; requestDraw(); }
+  else { const w = toWorld(p.x, p.y); gesture.node.fx = w.x + gesture.ox; gesture.node.fy = w.y + gesture.oy; requestDraw(); }
+});
+function endNodeDrag(g, keepPinned) {
+  alphaTarget = 0;
+  if (!keepPinned) { g.node.fx = g.node.fy = null; }
+  reheat(0.05);
+}
+function pointerEnd(e) {
+  const p = pos(e); pointers.delete(e.pointerId);
+  const g = gesture;
+  if (!g) return;
+  if (g.type === 'pinch') { if (pointers.size < 2) { gesture = null; } return; }
+  gesture = null; cv.style.cursor = g.node && !g.moved ? 'pointer' : 'grab';
+  if (g.moved && g.node) endNodeDrag(g, e.shiftKey);
+  else if (!g.moved && e.type === 'pointerup') {
+    if (g.node) selectNode(g.node, false); else clearSelection();
+  }
+  if (e.pointerType !== 'touch') setHover(pick(p.x, p.y, 4), e);
+}
+cv.addEventListener('pointerup', pointerEnd);
+cv.addEventListener('pointercancel', pointerEnd);
+cv.addEventListener('pointerleave', e => { if (!gesture) { setHover(null); showTip(null); } });
+cv.addEventListener('dblclick', e => { const p = pos(e), n = pick(p.x, p.y, 4); if (n) { selectNode(n, false); moveCamera({ k: clamp(Math.max(view.k, 2), K_MIN, K_MAX), node: n }, true); } });
+cv.addEventListener('wheel', e => {
+  e.preventDefault();
+  const p = pos(e), dy = e.deltaMode === 1 ? e.deltaY * 33 : e.deltaY;
+  zoomAt(p.x, p.y, Math.exp(-dy * 0.0015));
+}, { passive: false });
+
+/* ================= 6. PANEL, SEARCH, TOGGLES ================= */
+const panel = document.getElementById('panel');
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+
+function navButton(n, why) {
+  const li = el('li'), b = el('button', 'nb'); b.type = 'button';
+  const nm = el('span', 'nm'); const dot = el('span', 'dot'); dot.style.background = hsl(nodeColor(n)); nm.append(dot, el('span', '', n.label));
+  b.appendChild(nm); if (why) b.appendChild(el('span', 'why', why));
+  b.addEventListener('click', () => selectNode(n, true));
+  li.appendChild(b); return li;
+}
+function section(title, items) {
+  if (!items.length) return null;
+  const f = document.createDocumentFragment(); f.appendChild(el('h3', '', title));
+  const ul = el('ul'); for (const i of items) ul.appendChild(i); f.appendChild(ul); return f;
+}
+function buildPanel(n) {
+  panel.replaceChildren();
+  const bar = el('div', 'bar'); bar.style.background = hsl(nucColor(n.group)); panel.appendChild(bar);
+  const close = el('button', 'close', '✕'); close.type = 'button'; close.setAttribute('aria-label', 'Close panel'); close.addEventListener('click', () => closePanel(true));
+  panel.appendChild(close);
+  const inner = el('div', 'inner'); panel.appendChild(inner);
+  inner.appendChild(el('div', 'grp', GROUP_NAME[n.group]));
+  const h = el('h2', '', n.label); h.id = 'p-title'; inner.appendChild(h);
+  const badges = el('div');
+  badges.appendChild(el('span', 'badge', LEVEL_NAME[n.level]));
+  if (n.flags.outside_course) badges.appendChild(el('span', 'badge warn', '⚑ Outside the course: use only if confident, and say so'));
+  if (n.flags.mine) badges.appendChild(el('span', 'badge mine', '✎ My synthesis'));
+  inner.appendChild(badges);
+  inner.appendChild(el('p', '', n.summary));
+  if (n.cite) inner.appendChild(el('p', 'cite', 'Cite: ' + n.cite));
+  if (n.tags.length) { const t = el('div'); for (const tg of n.tags) t.appendChild(el('span', 'pill', tg)); inner.appendChild(t); }
+  const parts = [
+    section('Parent', n.parent ? [navButton(n.parent)] : []),
+    section('Children', n.children.map(c => navButton(c))),
+    section('Cross-links', n.cross.map(c => navButton(c.node, c.label))),
+    section('Related nuclei', n.ring.map(r => navButton(r)))
+  ];
+  for (const p of parts) if (p) inner.appendChild(p);
+  panel.scrollTop = 0;
+}
+function openPanel() { panelOpen = true; panel.classList.add('open'); }
+function closePanel(returnFocus) {
+  panelOpen = false; panel.classList.remove('open');
+  if (returnFocus) cv.focus({ preventScroll: true });
+}
+function selectNode(n, pan) {
+  ensureVisible(n);
+  selNode = n; buildPanel(n); openPanel(); syncListFocus(n);
+  showTip(null);
+  if (pan) focusOn(n, 0.9);
+  else {  // keep a clicked node visible when the panel/bottom sheet would cover it
+    const sx = n.x * view.k + view.tx, sy = n.y * view.k + view.ty;
+    if (isNarrow() ? sy > H * 0.4 - 20 : sx > W - 360 - 20) moveCamera({ k: view.k, node: n }, true);
+  }
+  requestDraw();
+}
+function clearSelection() {
+  const had = selNode || panelOpen;
+  selNode = null; if (panelOpen) closePanel(false); if (had) requestDraw();
+}
+
+/* ---- visibility (collapse, exam toggle, cross toggle) ---- */
+function nodeShouldBeVisible(n) {
+  if (n.level === 0) return true;
+  if (state.collapsed[n.group]) return false;
+  if (n.exam && !state.exam) return false;
+  return true;
+}
+function applyVisibility() {
+  for (const n of byLevel) {                       // parents first, so a new node blooms from a visible parent
+    const v = nodeShouldBeVisible(n);
+    if (v && !n.visible && n.parent) { n.x = n.parent.x + (rnd() - .5) * 20; n.y = n.parent.y + (rnd() - .5) * 20; n.vx = n.vy = 0; }
+    n.visible = v;
+  }
+  act = nodes.filter(n => n.visible);
+  for (const l of links) l.visible = l.s.visible && l.t.visible && (l.type !== 'cross' || state.cross);
+  actLinks = links.filter(l => l.visible);
+  if (hoverNode && !hoverNode.visible) hoverNode = null;
+  if (selNode && !selNode.visible) { selNode = null; closePanel(false); }
+  if (curMatch && !curMatch.visible) curMatch = null;
+  buildList(); updateCount(); syncControls();
+}
+function ensureVisible(n) {
+  let changed = false;
+  if (state.collapsed[n.group]) { state.collapsed[n.group] = false; changed = true; }
+  if (n.exam && !state.exam) { state.exam = true; changed = true; }
+  if (changed) { applyVisibility(); reheat(0.3); }
+}
+function setCollapsed(g, v) { state.collapsed[g] = v; applyVisibility(); reheat(0.3); }
+
+/* ---- controls ---- */
+const chips = document.getElementById('chips'), lgGroups = document.getElementById('lg-groups');
+const chipEls = {}, swEls = {};
+for (const g of GROUPS) {
+  const c = el('button', 'chip'); c.type = 'button'; const d = el('span', 'dot'); d.style.background = hsl(nucColor(g)); c.append(d, el('span', '', GROUP_NAME[g]));
+  c.title = 'Collapse or expand ' + GROUP_NAME[g]; c.addEventListener('click', () => setCollapsed(g, !state.collapsed[g]));
+  chips.appendChild(c); chipEls[g] = c;
+  const s = el('button', 'sw'); s.type = 'button'; const d2 = el('span', 'dot'); d2.style.background = hsl(nucColor(g)); s.append(d2, el('span', '', GROUP_NAME[g]));
+  s.title = 'Click to collapse or expand ' + GROUP_NAME[g]; s.addEventListener('click', () => setCollapsed(g, !state.collapsed[g]));
+  lgGroups.appendChild(s); swEls[g] = s;
+}
+const tCross = document.getElementById('t-cross'), tExam = document.getElementById('t-exam'), selLabels = document.getElementById('labelmode');
+function syncControls() {
+  for (const g of GROUPS) { chipEls[g].setAttribute('aria-expanded', String(!state.collapsed[g])); swEls[g].setAttribute('aria-pressed', String(!state.collapsed[g])); }
+  tCross.checked = state.cross; tExam.checked = state.exam; selLabels.value = state.labelMode;
+}
+tCross.addEventListener('change', () => { state.cross = tCross.checked; applyVisibility(); reheat(0.3); });
+tExam.addEventListener('change', () => { state.exam = tExam.checked; applyVisibility(); reheat(0.3); });
+selLabels.addEventListener('change', () => { state.labelMode = selLabels.value; requestDraw(); });
+const optbtn = document.getElementById('optbtn'), opts = document.getElementById('opts');
+function setOptsOpen(o) { optbtn.setAttribute('aria-expanded', String(o)); opts.hidden = isNarrow() ? !o : false; }
+optbtn.addEventListener('click', () => { setOptsOpen(optbtn.getAttribute('aria-expanded') !== 'true'); setTimeout(() => fitIfPristine(), 0); });
+document.getElementById('reset').addEventListener('click', resetView);
+
+function resetView() {
+  state.cross = true; state.exam = true; state.labelMode = 'auto'; for (const g of GROUPS) state.collapsed[g] = false;
+  qInput.value = ''; runSearch(); selNode = null; hoverNode = null; curMatch = null; closePanel(false); showTip(null);
+  alphaTarget = 0; seedLayout(); applyVisibility(); alpha = 1; simActive = true;
+  settleSync(200); if (reduceMotion) { settleSync(400); stopSim(); }
+  fitView(false); requestDraw();
+}
+let pristine = true;  // true until the user moves the camera; lets layout changes (options drawer) refit
+function fitIfPristine() { /* only refit if the camera has not been touched */ if (pristine) fitView(false); }
+
+/* ---- search ---- */
+const qInput = document.getElementById('q'), countEl = document.getElementById('count');
+let qTimer = 0;
+function runSearch() {
+  const q = qInput.value.trim().toLowerCase();
+  matches.clear(); curMatch = null;
+  if (q) for (const n of nodes) if (n.hay.includes(q)) matches.add(n);
+  updateCount(); requestDraw();
+}
+function visibleMatches() { return listOrder.filter(n => matches.has(n) && n.visible); }
+function updateCount() {
+  if (!qInput.value.trim()) { countEl.textContent = ''; return; }
+  const vis = visibleMatches().length, hid = matches.size - vis;
+  countEl.textContent = matches.size === 0 ? 'No matches' : `${vis} match${vis === 1 ? '' : 'es'}` + (hid ? `, +${hid} hidden in collapsed groups` : '') + (vis ? ' (Enter to cycle)' : '');
+}
+qInput.addEventListener('input', () => { clearTimeout(qTimer); qTimer = setTimeout(runSearch, 150); });
+qInput.addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    clearTimeout(qTimer); runSearch();
+    const list = visibleMatches(); if (!list.length) return;
+    const i = list.indexOf(curMatch); curMatch = list[(i + (e.shiftKey ? -1 + list.length : 1)) % list.length];
+    focusOn(curMatch, 1.0); requestDraw(); e.preventDefault();
+  }
+});
+
+/* ---- accessible node list (visually hidden listbox) ---- */
+const listEl = document.getElementById('nodelist');
+let listFocusLock = false;
+function buildList() {
+  listEl.replaceChildren();
+  let first = true;
+  for (const n of listOrder) {
+    if (!n.visible) continue;
+    const li = el('li', '', `${n.label} (${LEVEL_NAME[n.level]}, ${GROUP_NAME[n.group]})`);
+    li.setAttribute('role', 'option'); li.tabIndex = first ? 0 : -1; li.dataset.id = n.id; first = false;
+    li.addEventListener('focus', () => { if (!listFocusLock && selNode !== n) selectNode(n, true); });
+    li.addEventListener('keydown', e => {
+      const sib = e.key === 'ArrowDown' ? li.nextElementSibling : e.key === 'ArrowUp' ? li.previousElementSibling : null;
+      if (sib) { li.tabIndex = -1; sib.tabIndex = 0; sib.focus(); e.preventDefault(); }
+      else if (e.key === 'Enter' || e.key === ' ') { selectNode(n, true); e.preventDefault(); }
+    });
+    listEl.appendChild(li);
+  }
+}
+function syncListFocus(n) {
+  for (const li of listEl.children) li.tabIndex = li.dataset.id === n.id ? 0 : -1;
+}
+
+/* ---- keyboard ---- */
+document.addEventListener('keydown', e => {
+  const t = e.target, typing = t === qInput || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.tagName === 'TEXTAREA';
+  if (e.key === 'Escape') {
+    if (t === qInput && qInput.value) { qInput.value = ''; runSearch(); return; }
+    if (panelOpen) { closePanel(true); return; }
+    if (qInput.value) { qInput.value = ''; runSearch(); return; }
+    if (selNode) { selNode = null; requestDraw(); }
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === '/' && !typing) { e.preventDefault(); qInput.focus(); qInput.select(); return; }
+  if (typing) return;
+  const onMap = t === cv || t === document.body;
+  const cx = W / 2, cy = H / 2;
+  if (e.key === '+' || e.key === '=') { zoomAt(cx, cy, 1.25); pristine = false; }
+  else if (e.key === '-' || e.key === '_') { zoomAt(cx, cy, 0.8); pristine = false; }
+  else if (e.key === '0') resetView();
+  else if (onMap && e.key.startsWith('Arrow')) {
+    anim = null; pristine = false;
+    if (e.key === 'ArrowLeft') view.tx += 60; else if (e.key === 'ArrowRight') view.tx -= 60;
+    else if (e.key === 'ArrowUp') view.ty += 60; else view.ty -= 60;
+    requestDraw(); e.preventDefault();
+  }
+});
+for (const ev of ['wheel', 'pointerdown']) cv.addEventListener(ev, () => { pristine = false; }, { passive: true });
+
+/* ================= 7. BOOT ================= */
+const cs = getComputedStyle(document.documentElement);
+fontFamily = cs.getPropertyValue('--font').trim() || 'sans-serif';
+new ResizeObserver(() => { resize(); }).observe(stage);
+window.addEventListener('resize', () => { setOptsOpen(optbtn.getAttribute('aria-expanded') === 'true' || !isNarrow()); });
+resize();
+setOptsOpen(false);                       // collapsed on narrow screens, always shown on wide ones
+if (!isNarrow()) opts.hidden = false;
+seedLayout(); applyVisibility();
+settleSync(200);                          // settle off-screen so the first paint is calm
+if (reduceMotion) { settleSync(400); stopSim(); }
+fitView(false); pristine = true;
+requestDraw();
+
+// Read-only handles for testing and debugging
+window.__graph = Object.freeze({ nodes, links });
+window.__debug = Object.freeze({
+  alpha: () => alpha, simActive: () => simActive, loopRunning: () => rafId !== 0,
+  view: () => ({ k: view.k, tx: view.tx, ty: view.ty }), size: () => ({ W, H }),
+  energy: () => nodes.reduce((s, n) => s + n.vx * n.vx + n.vy * n.vy, 0),
+  screenPos: id => { const n = byId.get(id); return { x: n.x * view.k + view.tx, y: n.y * view.k + view.ty }; },
+  visibleCount: () => act.length, visibleLinks: () => actLinks.length, matches: () => matches.size,
+  setView: (k, tx, ty) => { view.k = k; view.tx = tx; view.ty = ty; requestDraw(); }
+});
+})();
+</script>
+</body>
+</html>

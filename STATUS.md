@@ -45,6 +45,8 @@ Sessions ran Thursdays at 8:00 am ET: Sep 10, 17, 24, Oct 1, 8, 22, Nov 5, 12, 1
 - **Not captured:** several supplementary items (Stanford Seed video, McKinsey "How to Win in Africa", Workforce Africa guide, Henisz piece); see [readings/INDEX](readings/INDEX.md).
 - **Unverified numbers:** peers' figures in the learning reports (for example 170 land borders, 650 to 700 million without power) differ from readings; use the readings.
 
+- **Study progress (Dec 16):** study docs for Sessions 1 to 10 done; active recall done for 1, 2, 3, 4, 6, 7; practice case Q1 done, Q2 to Q6 not; see [recall-log](exam/recall-log.md).
+
 ## 5. After the exam
 
 Update [course/sessions](course/sessions/INDEX.md) only if new material appears; log the exam result here and move any lessons into concepts.

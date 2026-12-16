@@ -13,7 +13,9 @@ Everything an agent can help with is in scope: exam prep, quizzing me, explainin
 
 | Looking for | Go to |
 |---|---|
-| The final exam: format, strategy, practice | [exam/](exam/INDEX.md) |
+| The final exam: format, strategy, practice, framework, keywords, recall log | [exam/](exam/INDEX.md) |
+| Study docs per session (keywords, my takeaways) | [course/study/](course/study/INDEX.md) |
+| Interactive course mind map (rebuild: `python3 mindmap/src/build.py`) | [mindmap/index.html](mindmap/index.html) |
 | A session (agenda, readings, key ideas) | [course/sessions/](course/sessions/INDEX.md) |
 | A case (facts, lesson, exam use) | [cases/](cases/INDEX.md) |
 | A reading, or the casebook page map | [readings/](readings/INDEX.md) |
@@ -51,8 +53,13 @@ Fastest search: `grep -ril "<term>" course cases readings concepts countries pro
 - **Claude chats:** re-export, then `python3 tools/chats_to_md.py` (summaries live in `tools/chats_meta.json`; Claude Code session notes are hand-written).
 - **Before committing:** `lint.py` must report 0 errors. Small plain-English commits; no files over 50 MB; do not push without asking.
 
+## How I like to be helped (learned Dec 2026)
+
+- Content only: no push reminders or filler. Ask before pushing. Quiz with application questions, not reading trivia. Keyword lists flat, my own words first. "Full session N" means print the whole study doc. On a voice call, put the full content in the final message.
+- The framework ([cheatsheet](exam/case-analysis-cheatsheet.md)) is updated as sessions are covered; session history in [the Dec 2026 chat note](chats/2026-12-16-claude-code-exam-prep-study-docs-and-mindmap.md).
+
 ## Care with the material
 
-- Sessions 1 to 7 have no recordings or slides; those notes come from the Canvas page, readings, cases and chats and say so. Do not invent what the professor said.
+- Sessions 1 to 7 (and 11) have no recordings or slides (Sessions 8 to 10 have recordings); those notes come from the Canvas page, readings, cases and chats and say so. Do not invent what the professor said.
 - The professor's wording on the exam is in [context/recordings](context/recordings/README.md) (Nov 26). The Nov 5 feedback recording is locked; only the Nov 8 chat records it.
 - AI chats in `chats/` are secondary: they contain AI inferences (flagged inside). Verify case facts against the case text.

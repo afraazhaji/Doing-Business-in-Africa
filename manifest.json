@@ -26,8 +26,8 @@
  {
   "path": "CLAUDE.md",
   "kind": "md",
-  "bytes": 4943,
-  "approx_tokens": 1235,
+  "bytes": 5758,
+  "approx_tokens": 1439,
   "title": "Doing Business in Africa: BUS 4668 Course Repo",
   "summary": null,
   "type": null,
@@ -62,8 +62,8 @@
  {
   "path": "STATUS.md",
   "kind": "md",
-  "bytes": 5485,
-  "approx_tokens": 1371,
+  "bytes": 5671,
+  "approx_tokens": 1417,
   "title": "Status",
   "summary": "Only place for dates, grades, submissions and open questions for BUS 4668; leads with the final exam, moved to Thu Dec 17, 1:00 pm ET.",
   "type": "index",
@@ -960,12 +960,24 @@
   "source": "context/claude-project/_raw/claude-project-export.json"
  },
  {
+  "path": "chats/2026-12-16-claude-code-exam-prep-study-docs-and-mindmap.md",
+  "kind": "md",
+  "bytes": 2629,
+  "approx_tokens": 657,
+  "title": "Claude Code: exam study docs, framework, keyword bank, mind map (Dec 2026)",
+  "summary": "Dec 2026 session that built the ten study docs, the case framework, keyword bank, recall drills, practice case and the interactive mind map for the closed-book exam.",
+  "type": "chat",
+  "session": "all",
+  "text_sibling": null,
+  "source": "context/claude-code-sessions/2026-12-exam-prep-study-docs-and-mindmap.md"
+ },
+ {
   "path": "chats/INDEX.md",
   "kind": "md",
-  "bytes": 4345,
-  "approx_tokens": 1086,
+  "bytes": 4675,
+  "approx_tokens": 1168,
   "title": "Claude project chats",
-  "summary": "Thirteen claude.ai chats of the Doing Business in Africa project and two Claude Code sessions, oldest first, takeaways before the transcript.",
+  "summary": "Thirteen claude.ai chats of the Doing Business in Africa project and three Claude Code sessions, oldest first, takeaways before the transcript.",
   "type": "index",
   "session": null,
   "text_sibling": null,
@@ -1353,8 +1365,8 @@
  {
   "path": "context/README.md",
   "kind": "md",
-  "bytes": 3609,
-  "approx_tokens": 902,
+  "bytes": 3632,
+  "approx_tokens": 908,
   "title": "Context: source map and gaps",
   "summary": null,
   "type": null,
@@ -5131,6 +5143,18 @@
   "source": "claude code session e83b130a-8ebb-4d78-ad42-29228d40eff4 (project: HBA2/Doing Business in Africa/Final Project)"
  },
  {
+  "path": "context/claude-code-sessions/2026-12-exam-prep-study-docs-and-mindmap.md",
+  "kind": "md",
+  "bytes": 377704,
+  "approx_tokens": 94426,
+  "title": "Claude Code session: exam study docs, framework, keyword bank, mind map (Dec 2026)",
+  "summary": null,
+  "type": "claude-code-session",
+  "session": null,
+  "text_sibling": null,
+  "source": "claude code session 973169e4 (project: HBA2/Doing Business in Africa), study sessions before the Dec 17 exam"
+ },
+ {
   "path": "context/claude-project/_raw/claude-project-export.json",
   "kind": "json",
   "bytes": 7183678,
@@ -6475,8 +6499,8 @@
  {
   "path": "exam/INDEX.md",
   "kind": "md",
-  "bytes": 1753,
-  "approx_tokens": 438,
+  "bytes": 1990,
+  "approx_tokens": 497,
   "title": "Exam index",
   "summary": "Final exam prep: briefing and strategy, cheatsheet, session themes, peer takeaways and 17 practice questions with model answers.",
   "type": "index",
@@ -6581,6 +6605,18 @@
   "source": "context/recordings/2026-11-26-final-exam-briefing-and-learning-reports.md"
  },
  {
+  "path": "exam/practice-case-maple-harvest.md",
+  "kind": "md",
+  "bytes": 6873,
+  "approx_tokens": 1718,
+  "title": "Practice case, Maple Harvest Foods in Nandara",
+  "summary": "Invented mock case with six questions in the professor's style, a sample answer to Q3, my Q1 answer with marking, and a tightened Q1 model.",
+  "type": "exam",
+  "session": 10,
+  "text_sibling": null,
+  "source": "written in the Dec 2026 exam-prep session from the Nov 26 briefing; case and country are invented"
+ },
+ {
   "path": "exam/practice-questions.md",
   "kind": "md",
   "bytes": 1683,
@@ -6641,6 +6677,18 @@
   "source": "exam/format-and-strategy.md"
  },
  {
+  "path": "exam/recall-log.md",
+  "kind": "md",
+  "bytes": 3882,
+  "approx_tokens": 970,
+  "title": "Active recall log and known gaps",
+  "summary": "How my active recall went session by session in Dec 2026, which ideas I had right, misreadings corrected, and what still needs drilling before the exam.",
+  "type": "exam",
+  "session": "all",
+  "text_sibling": null,
+  "source": "Dec 2026 exam-prep Claude Code session; my own recall paragraphs marked against the study docs"
+ },
+ {
   "path": "exam/session-themes.md",
   "kind": "md",
   "bytes": 4285,
@@ -6658,6 +6706,66 @@
   "bytes": 101560,
   "approx_tokens": 25390,
   "title": "index.html",
+  "summary": null,
+  "type": null,
+  "session": null,
+  "text_sibling": null,
+  "source": null
+ },
+ {
+  "path": "mindmap/src/build.py",
+  "kind": "code",
+  "bytes": 769,
+  "approx_tokens": 192,
+  "title": "build.py",
+  "summary": null,
+  "type": null,
+  "session": null,
+  "text_sibling": null,
+  "source": null
+ },
+ {
+  "path": "mindmap/src/build_data.py",
+  "kind": "code",
+  "bytes": 40712,
+  "approx_tokens": 10178,
+  "title": "build_data.py",
+  "summary": null,
+  "type": null,
+  "session": null,
+  "text_sibling": null,
+  "source": null
+ },
+ {
+  "path": "mindmap/src/mindmap-data.json",
+  "kind": "json",
+  "bytes": 71891,
+  "approx_tokens": 17972,
+  "title": "mindmap-data.json",
+  "summary": null,
+  "type": null,
+  "session": null,
+  "text_sibling": null,
+  "source": null
+ },
+ {
+  "path": "mindmap/src/plan.md",
+  "kind": "md",
+  "bytes": 20627,
+  "approx_tokens": 5156,
+  "title": "Mind map build plan",
+  "summary": "Design and node plan for the interactive course mind map: four nuclei, 143 nodes, how cross-links and sources work, and how to rebuild index.html.",
+  "type": "project",
+  "session": "all",
+  "text_sibling": null,
+  "source": "written by an Opus planner agent in the Dec 2026 exam-prep session; data in mindmap-data.json"
+ },
+ {
+  "path": "mindmap/src/template.html",
+  "kind": "html",
+  "bytes": 43635,
+  "approx_tokens": 10908,
+  "title": "template.html",
   "summary": null,
   "type": null,
   "session": null,
@@ -7063,8 +7171,8 @@
  {
   "path": "tools/chats_to_md.py",
   "kind": "code",
-  "bytes": 8600,
-  "approx_tokens": 2150,
+  "bytes": 8948,
+  "approx_tokens": 2237,
   "title": "chats_to_md.py",
   "summary": null,
   "type": null,

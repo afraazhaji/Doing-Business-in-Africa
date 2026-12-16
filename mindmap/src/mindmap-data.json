@@ -1,0 +1,3118 @@
+{
+ "meta": {
+  "title": "BUS 4668 Doing Business in Africa: course mind map",
+  "groups": [
+   "opportunities",
+   "weaknesses",
+   "solutions",
+   "operating"
+  ],
+  "note": "Organised by idea, not session. Tags S1-S10 are optional session markers."
+ },
+ "nodes": [
+  {
+   "id": "opp",
+   "label": "Opportunities",
+   "group": "opportunities",
+   "level": 0,
+   "summary": "Africa's opportunity is large, unmet and uneven. Winners size it by country, city and sector, then commit with imagination and patience.",
+   "cite": "Leke and Signe; JTD",
+   "tags": [],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak",
+   "label": "Weaknesses",
+   "group": "weaknesses",
+   "level": 0,
+   "summary": "Weak institutions make deals fragile: rules are not respected, courts are slow, enforcement is poor. Gaps in rules, infrastructure, money and people, plus political and trade risk.",
+   "cite": "Amankwah-Amoah et al.; Dangote",
+   "tags": [],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol",
+   "label": "Solutions",
+   "group": "solutions",
+   "level": 0,
+   "summary": "Design around the gaps: own the weak link, give partners a stake, choose and stage the entry form, and protect the bargain before capital is sunk.",
+   "cite": "Dangote; Mudida and Lago; White Gold; Mahindra",
+   "tags": [],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op",
+   "label": "Operating",
+   "group": "operating",
+   "level": 0,
+   "summary": "Earning the right to operate: legal is not the same as ethical or accepted. Social legitimacy, consultation, real CSR, ethics in who you deal with, and relationships.",
+   "cite": "Barrick; JTD; McKinsey",
+   "tags": [],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-five",
+   "label": "Five opportunities",
+   "group": "opportunities",
+   "level": 1,
+   "summary": "Leke and Signe's five growth areas. Use one number per opportunity to size it precisely.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-urban",
+   "label": "Urbanisation",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "About 1.2bn people rising to 1.7bn by 2030, with over 80% of growth in cities. Spending reaches $6.66 trillion by 2030.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-industry",
+   "label": "Industrialisation",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Output could double to nearly $1 trillion in a decade. About three quarters of that is import substitution.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-infragap",
+   "label": "Infrastructure gap",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "About 600 million people lack grid power; investment has doubled to about $80bn a year. Whoever solves the gap earns from it.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-agri",
+   "label": "Agriculture & resources",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Innovation can turn natural wealth into shared development (gas demand growing 9% a year to 2025).",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-digital",
+   "label": "Digital & mobile",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Over 120 million mobile money accounts, more than half the world's. Could add $300bn to GDP by 2025.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-uneven",
+   "label": "Real but uneven",
+   "group": "opportunities",
+   "level": 1,
+   "summary": "Never treat Africa as one market. Size by country, city and sector.",
+   "cite": "Ravindran; Leke and Signe; Mudida and Lago",
+   "tags": [
+    "S1",
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-54",
+   "label": "54 markets",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Each country has its own politics, economy and society (Anglophone, Francophone, Lusophone). Choose the country first, then the sector.",
+   "cite": "Ravindran; Makochekanwa (Zimbabwe about 61% informal vs Mauritius about 23%)",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-concentration",
+   "label": "Concentrated growth",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Nine countries make three quarters of GDP; by 2030 Nigeria, Egypt and South Africa hold nearly half of household consumption. McKinsey's stability index splits stable, vulnerable and slow growers.",
+   "cite": "Leke and Signe 2019",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-winners",
+   "label": "How winners win",
+   "group": "opportunities",
+   "level": 1,
+   "summary": "Winners combine imagination (see needs as markets) with long-term commitment, and share the gains locally.",
+   "cite": "Leke, Chironga and Desvaux (HBR); Leke and Signe",
+   "tags": [
+    "S3",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-imagination",
+   "label": "Imagination",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "See unmet needs as markets and adapt product, price and distribution. Indomie's single-serve packs and feet-on-the-street network; SABMiller's Hero beer priced 25% below its rival.",
+   "cite": "HBR (Leke, Chironga and Desvaux 2018); Paga",
+   "tags": [
+    "S3",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-commitment",
+   "label": "Long-term commitment",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Patient, often self-funded capital. JTD took six years to first output; Aliko Dangote says perceived risk often exceeds real risk, so learn the local context first.",
+   "cite": "JTD case; Leke and Signe",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-sharedvalue",
+   "label": "Shared value",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Give back in a way that also benefits the company: hire, train, subcontract and buy locally. JTD's founder: charity does not change lives, business does.",
+   "cite": "JTD case",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-ladder",
+   "label": "Integration ladder",
+   "group": "opportunities",
+   "level": 1,
+   "summary": "Five stages of regional economic integration; each contains the one before. Name the stage before arguing.",
+   "cite": "Class notes (Session 4)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-fta",
+   "label": "Free trade area",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "No tariffs among members, but each keeps its own external tariffs. AfCFTA sits here, so rules of origin matter.",
+   "cite": "Class notes; Songwe et al.",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-cu",
+   "label": "Customs union",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Adds one common external tariff. Examples like the EAC or SACU are general knowledge.",
+   "cite": "Class notes (examples general)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-cm",
+   "label": "Common market",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Adds free movement of labour and capital.",
+   "cite": "Class notes (detail general)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-eu",
+   "label": "Economic union",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Adds harmonised economic policy, often one currency.",
+   "cite": "Class notes (detail general)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-pu",
+   "label": "Political union",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "The end stage: shared government, like the US as a federation. The EU is only a partial case.",
+   "cite": "Class notes (examples general)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-afcfta",
+   "label": "AfCFTA",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Signed in Kigali in 2018, trading from 2021: pools small markets into $2.5tn and 1.3bn people and lets Africa negotiate with one voice, like ASEAN. Gains to 2045 are modest (GDP +0.5%) but could multiply 2 to 4 times if NTBs are cut.",
+   "cite": "Songwe, Macleod and Karingi 2021",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-sizing",
+   "label": "Sizing a market",
+   "group": "opportunities",
+   "level": 1,
+   "summary": "The professor's project method: macro country and industry analysis, then a clear decision with risks and mitigations. Use as lenses on the exam, applied to case facts.",
+   "cite": "Project brief and feedback (Group 6 Ghana)",
+   "tags": [
+    "S5"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-pestel",
+   "label": "PESTEL",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Political, economic, social, technological, environmental, legal factors. Pick the two or three that decide the answer, one case fact each.",
+   "cite": "General knowledge, used in the project",
+   "tags": [
+    "S5"
+   ],
+   "flags": {
+    "outside_course": true,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-cage",
+   "label": "CAGE distance",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Score cultural, administrative, geographic and economic distance, one fact each, then pick the one or two that bind. Group 6's Ghana: cultural low, administrative high, geographic high, economic moderate.",
+   "cite": "Ravindran; Group 6 project",
+   "tags": [
+    "S1",
+    "S5",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-fiveforces",
+   "label": "Five Forces + govt",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Rate entrants, suppliers, buyers, substitutes and rivalry, then give a verdict (Ghana gold: moderately unattractive). Group 6 added government as a sixth force.",
+   "cite": "Group 6 project",
+   "tags": [
+    "S5"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "opp-goconditions",
+   "label": "Go with conditions",
+   "group": "opportunities",
+   "level": 2,
+   "summary": "Group 6: enter Ghana gold with a credible Ghanaian partner, if the asset is held via a treaty country, terms are ratified, the asset absorbs a 12% royalty, and a community agreement comes first.",
+   "cite": "Group 6 Agnico Eagle in Ghana",
+   "tags": [
+    "S5"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-informal",
+   "label": "Informal economy",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Informality is permanent, large and tied to the formal economy. Work with it and formalise gradually.",
+   "cite": "Makochekanwa 2020",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-informal-size",
+   "label": "Permanent & large",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "About 35% of GDP (down from about 42% in 1991) but about 80% of non-agricultural jobs. Shrinking slowly, not disappearing; cash economies hurt models like Uber in South Africa (peer story).",
+   "cite": "Makochekanwa 2020",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-enforcement",
+   "label": "Enforcement, not rules",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Informality is driven mainly by weak enforcement, corruption, tax burden and poverty, not just the number of rules.",
+   "cite": "Makochekanwa 2020",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-rules",
+   "label": "Voids: rules",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Professor's checklist of institutional dysfunction, rules group. Rules are not respected, the judicial system is poor, enforcement is weak.",
+   "cite": "Professor's Session 2 checklist; Amankwah-Amoah et al.",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-legal",
+   "label": "Poor legal enforcement",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Contracts are ignored and courts are slow. Pair with Dangote's 42-month Benue delay and Virgin's ignored terminal deal.",
+   "cite": "Checklist item 1; Dangote; Virgin Nigeria",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-property",
+   "label": "Weak property rights",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Land, licence and contract claims are hard to defend. White Gold: suppliers sold the contracted cotton elsewhere.",
+   "cite": "Checklist item 3; White Gold",
+   "tags": [
+    "S2",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-policy",
+   "label": "Policy uncertainty",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "A new government drops its predecessor's promises. Tanzania's new president refused Dangote's cheap-gas deal and banned coal imports.",
+   "cite": "Checklist item 6; Dangote (Tanzania)",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-info",
+   "label": "Poor disclosure",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Opaque partners and hidden owners. McKinsey's mandated partners were politically connected.",
+   "cite": "Checklist item 4; McKinsey",
+   "tags": [
+    "S2",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-infra",
+   "label": "Voids: infrastructure",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Checklist, infrastructure group. Earlier Nigerian ventures failed from poor power and inconsistent policy (Arthur Andersen, in the Dangote case).",
+   "cite": "Professor's checklist; Dangote",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-transport",
+   "label": "Poor transport",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Roads, ports and borders raise cost. JTD's nearest rail station was about 278 km from its mine.",
+   "cite": "Checklist item 2; JTD",
+   "tags": [
+    "S2",
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-power",
+   "label": "Limited electricity",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Outages and generators. Energy is almost 40% of cement cost for Dangote.",
+   "cite": "Checklist item 8; Dangote",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-crossborder",
+   "label": "Low cross-border trade",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Transit disputes and borders disconnect markets. Benin held up Dangote's trucks.",
+   "cite": "Checklist item 11; Dangote",
+   "tags": [
+    "S2",
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-money",
+   "label": "Voids: money",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Checklist, money group: costly to start, hard to borrow, heavy taxes.",
+   "cite": "Professor's checklist",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-startup",
+   "label": "High start-up cost",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Slow registration and many approvals; setting up takes two days in Rwanda and over a year elsewhere (Session 8 video).",
+   "cite": "Checklist item 7",
+   "tags": [
+    "S2",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-credit",
+   "label": "Limited credit",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "SME obstacle number one is access to finance: about 75% self-financed, 10% bank loans. JTD self-funded for six years.",
+   "cite": "Checklist item 9; Leke and Signe; JTD",
+   "tags": [
+    "S2",
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-tax",
+   "label": "High tax burden",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Tax and social-security wedges push firms into informality.",
+   "cite": "Checklist item 10; Makochekanwa",
+   "tags": [
+    "S1",
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-people",
+   "label": "Voids: people",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Checklist, people group: few skilled workers and managers, plus labour friction.",
+   "cite": "Professor's checklist; Mudida and Lago",
+   "tags": [
+    "S2",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-skills",
+   "label": "Few skilled workers",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Few managers and technicians, so top talent costs a premium.",
+   "cite": "Checklist item 5; JTD; Mudida and Lago",
+   "tags": [
+    "S2",
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-labour",
+   "label": "Labour friction",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "JTD's pay gap (locals about ¥30,000 to 50,000 vs Chinese staff at least ¥300,000) and clashes over weekly pay, tea breaks and overtime; strong unions.",
+   "cite": "JTD case; White Gold (union, strikes)",
+   "tags": [
+    "S3",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-political",
+   "label": "Political dependence",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Deals resting on one leader or government are fragile. Contracts with governments are not cast in stone.",
+   "cite": "Amankwah-Amoah et al. 2023",
+   "tags": [
+    "S2",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-obsolescing",
+   "label": "Obsolescing bargain",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "You hold the leverage before you invest and lose it once capital is sunk and you look profitable. Virgin lost its terminal concession; Dangote lost cheap gas in Tanzania.",
+   "cite": "Amankwah-Amoah et al.; Dangote",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-polcapital",
+   "label": "Connections expire",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Political capital belongs to a person or administration and depletes. Political connections can come back to haunt you.",
+   "cite": "Amankwah-Amoah et al. (P2); professor (Session 8)",
+   "tags": [
+    "S2",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-virgin",
+   "label": "Virgin Nigeria",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "A personal Branson-Obasanjo deal. In 2008 the new president disowned the special terminal deal; rebranding drained resources; collapse in 2012.",
+   "cite": "Amankwah-Amoah et al. 2023",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-trade",
+   "label": "Trade barriers",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "Africa is split into small markets; tariffs are the smaller problem.",
+   "cite": "Songwe et al. 2021; Kiswahili article",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-ntb",
+   "label": "Non-tariff barriers",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Standards, certificates, slow customs, infrastructure and language raise costs about 14.3%, against a 6.9% average tariff.",
+   "cite": "Songwe et al. 2021",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-small",
+   "label": "Small, split markets",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "55 AU states, 22 with under 10 million people, across 107 intra-African land borders.",
+   "cite": "Songwe et al. 2021",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-roo",
+   "label": "Rules of origin",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "In a free trade area goods could enter via the lowest-tariff member, so origin rules are needed; AfCFTA's are still unsettled.",
+   "cite": "Songwe et al.; Session 4 deep dive",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-language",
+   "label": "Language fragmentation",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Over 3,000 languages and no lingua franca raise trade costs and weaken trust.",
+   "cite": "Chrysostome et al. 2025 (Kiswahili)",
+   "tags": [
+    "S4",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-afcfta-costs",
+   "label": "AfCFTA costs",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Tariff revenue falls 2.9% by 2025 and 8.5% by 2040; earlier integration attempts were never implemented.",
+   "cite": "Songwe et al. 2021",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-risk",
+   "label": "Risk map",
+   "group": "weaknesses",
+   "level": 1,
+   "summary": "The professor's risk list: corruption, coups, leadership change, friend-and-enemy politics, currency, climate, languages, infrastructure, bureaucracy, cyclicality.",
+   "cite": "Professor (Nov 12 recording); Session 8 videos",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-polrisk",
+   "label": "Coups & leadership change",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "The government that was your friend is gone, and everyone knows you were its friend. Your friend's enemy may become your enemy.",
+   "cite": "Professor (Session 8)",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-currency",
+   "label": "Currency (1995 CFA)",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "In 1995 France halved the CFA franc used by West and Central African countries: imported inputs doubled overnight. Naira swings too.",
+   "cite": "Professor (Session 8)",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "weak-corruption",
+   "label": "Endemic corruption",
+   "group": "weaknesses",
+   "level": 2,
+   "summary": "Corruption can be endemic and cleverly organised, up to state capture. Under Zuma the Gupta network held sway.",
+   "cite": "Professor; McKinsey case",
+   "tags": [
+    "S8",
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-design",
+   "label": "Design around gaps",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Own or integrate the weak link where markets fail. Trade-offs: capital, focus, speed, control.",
+   "cite": "Dangote; Mudida and Lago",
+   "tags": [
+    "S2",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-dangote",
+   "label": "Dangote Group",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Built its own assets around the gaps and fought back when governments broke promises: held out 42 months for Benue, built Cameroon despite a stoppage, installed gas turbines in Tanzania in late 2018.",
+   "cite": "Dangote case",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-vertical",
+   "label": "Vertical integration",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Quarries, own coal mines, a bag maker, over 12,000 trucks and a truck assembly JV. Integrate while markets fail; unwind as they mature (capital-intensive, against stick to the knitting).",
+   "cite": "Dangote case",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-captive",
+   "label": "Captive power",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Own power plants that run on coal or gas, so outages and fuel shocks do not stop production.",
+   "cite": "Dangote case",
+   "tags": [
+    "S2"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-perimeter",
+   "label": "Extended perimeter",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Take control of what you would normally outsource: power, distribution, even import trading. Accept redundant structures.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-staggered",
+   "label": "Staggered operations",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Import first, then control distribution, then add local value, then integrate forward.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-pillars",
+   "label": "Five pillars",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Mudida and Lago's five pillars of managing in Africa. A checklist for any operations question.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-p1",
+   "label": "1 Strategy",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Country-by-country analysis; re-test the model before copying. M-Pesa found Tanzania harder than Kenya.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-p2",
+   "label": "2 Operations",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Weak infrastructure and thin industry: extend the perimeter, stagger, accept redundancy (Coca-Cola's bottler ran 19 factories in 13 countries).",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-p3",
+   "label": "3 Finance & resources",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Family wealth is concentrated and bank access poor: partner with well-connected locals; consider buying mid-sized local firms (L'Oréal bought Nice & Lovely).",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-p4",
+   "label": "4 People management",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Budget for top managers, partner with schools, offer family health cover and clear careers.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-p5",
+   "label": "5 Stakeholder engagement",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Corruption is rejected publicly and tolerated privately: be patient, pick trustworthy partners, be public. Countries are relationship-oriented, not legalistic.",
+   "cite": "Mudida and Lago 2015",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-deals",
+   "label": "Make deals stick",
+   "group": "solutions",
+   "level": 1,
+   "summary": "A contract is only as strong as the incentive behind it, so change the incentive.",
+   "cite": "White Gold; Hansen et al.",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-incentive",
+   "label": "Contracts need incentives",
+   "group": "solutions",
+   "level": 2,
+   "summary": "When prices jump, a paper contract will not hold if breaking it pays more. Build deals that survive the shift.",
+   "cite": "White Gold case",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-source",
+   "label": "Control the source",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Own or invest upstream so supply does not depend on a partner's goodwill. CBT's fourth option: new seed and training for local cotton growers.",
+   "cite": "White Gold case",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-skin",
+   "label": "Skin in the game",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Give the other side a stake (training, equipment, subcontracts) so keeping the deal pays more than breaking it. A stake is no guarantee: keep alternatives.",
+   "cite": "Session 7 companion; JTD; White Gold",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": true
+   }
+  },
+  {
+   "id": "sol-whitegold",
+   "label": "White Gold (CBT)",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Cotton jumped from about ¥18,000 to over ¥30,000 a ton and Benin's suppliers broke CBT's price contract; it stopped for five months. China refused its exit request.",
+   "cite": "White Gold in Benin case",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-hansen",
+   "label": "Diversify & network",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Local Tanzanian firms reverse textbook advice: diversify instead of focus, network instead of compete, internationalise to overcome weakness.",
+   "cite": "Hansen et al.",
+   "tags": [
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-pillars3",
+   "label": "Three pillars",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Scott's institutional pillars: force it, make it the standard, make it look normal. Where law is weak, the normative and cognitive pillars substitute.",
+   "cite": "Chrysostome et al. 2025 (Kiswahili)",
+   "tags": [
+    "S4",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-regulative",
+   "label": "Regulative",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Rules, mandates, penalties and incentives (coercive pressure). Kiswahili on customs forms; tax breaks for users.",
+   "cite": "Kiswahili article",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-normative",
+   "label": "Normative",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Expected obligations and standards (normative pressure). Role-model countries; Tanzania's chamber requires Kiswahili beside English.",
+   "cite": "Kiswahili article",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-cognitive",
+   "label": "Cognitive",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Shared, taken-for-granted habits (mimetic pressure). Success stories, trade-fair symbols, Safaricom slogans.",
+   "cite": "Kiswahili article",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-kiswahili",
+   "label": "Kiswahili roadmap",
+   "group": "solutions",
+   "level": 2,
+   "summary": "A common trade language built through the three pillars over a 25-year, five-phase roadmap, beside local languages. Over 200m speakers; AU working language.",
+   "cite": "Chrysostome et al. 2025 (professor first author)",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-modes",
+   "label": "Entry modes",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Modes trade off control, flexibility, speed and risk. Pick one with a reason, name what you give up, stage it.",
+   "cite": "Oguji and Owusu; Chen et al.; Lu et al.; Mahindra",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-export",
+   "label": "Export or import",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Cheapest way to test a market, but import duty (25% on built-up vehicles) and 2+ month lead times.",
+   "cite": "Mahindra case",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-assembly",
+   "label": "Contract assembly",
+   "group": "solutions",
+   "level": 2,
+   "summary": "A vendor assembles your kits in spare capacity: about 10-day lead time, about 25% cheaper shipping, low control. Fits a few thousand units a year.",
+   "cite": "Mahindra case",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-jv",
+   "label": "Joint venture",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Local knowledge, legitimacy and shared risk, but shared control and partner risk. Lu: favoured under high political hazard.",
+   "cite": "Lu et al. 2018; McKinsey (partner risk)",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-partial",
+   "label": "Partial acquisition",
+   "group": "solutions",
+   "level": 2,
+   "summary": "At least 15% and under 100%, with no option to buy the rest. Seen in older deals without earn-outs.",
+   "cite": "Oguji and Owusu 2017",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-staged-acq",
+   "label": "Staged acquisition",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Buy in phases with call options or earn-outs. Chosen under mild regulation, a target needing work and a fragmented market.",
+   "cite": "Oguji and Owusu 2017",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-full",
+   "label": "Full acquisition",
+   "group": "solutions",
+   "level": 2,
+   "summary": "100% on day one when you have host-country and target experience and keep top management. Chen: favoured where factor markets improve fast.",
+   "cite": "Oguji and Owusu 2017; Chen et al. 2017",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-greenfield",
+   "label": "Greenfield / own plant",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Full control and a long-term signal, but slow and fixed-cost heavy (M&M needed about 6,000 units a year). Chen: favoured where formal institutions improve fast.",
+   "cite": "Chen et al. 2017; Mahindra case",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-staging",
+   "label": "Stage & locate",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Entry is staged, not chosen once: milestones, triggers and a fallback, plus where you sell from.",
+   "cite": "Mahindra; JTD; Oguji (Uppsala logic)",
+   "tags": [
+    "S6",
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-staged",
+   "label": "Staged commitment",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Commit more as you learn and as volume justifies it, with walk-away triggers. Mahindra angle: contract assembly now, own plant later.",
+   "cite": "Mahindra case; Oguji and Owusu",
+   "tags": [
+    "S6",
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-hub",
+   "label": "Hub strategy",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Serve neighbours from one base (South Africa, 17 first-line markets). Limit: only Egypt and South Africa had sizeable middle classes. A location strategy, not a mode.",
+   "cite": "Mahindra case",
+   "tags": [
+    "S4",
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-wait",
+   "label": "Wait and watch",
+   "group": "solutions",
+   "level": 2,
+   "summary": "A stage, not a mode: keep costs low while recovery is uncertain, but keep paying the import duty and lose time.",
+   "cite": "Mahindra case",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-mahindra",
+   "label": "Mahindra (M&M SA)",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Four options: contract assembly, own plant, wait, hub. 11,000 vehicles in five years sat below the roughly 6,000-a-year own-plant threshold; it bought out its local partner in 2009.",
+   "cite": "Mahindra and Mahindra in South Africa case",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-readings",
+   "label": "Mode follows institutions",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Chen: greenfield where formal institutions improve fast, acquisition where factor markets do. Lu: JV under high political hazard. Oguji: staged when unsure, full when experienced.",
+   "cite": "Chen et al.; Lu et al.; Oguji and Owusu",
+   "tags": [
+    "S6"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-tradefix",
+   "label": "Barrier fixes",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Spot the barrier, say who can fix it (bloc, association or firm), choose the fix.",
+   "cite": "Session 4 barriers playbook",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-blocfix",
+   "label": "Bloc fixes",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Settle rules of origin, harmonise standards, cut unnecessary NTMs (gains multiply 2 to 4 times), negotiate as one voice.",
+   "cite": "Songwe et al. 2021",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-firmfix",
+   "label": "Firm fixes",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Own the weak link, comply to reopen routes (Dangote accepted trackers in Benin), use rail and ports (JTD's Walvis Bay plan). Local clearing partners and early certification are my additions.",
+   "cite": "Dangote; JTD; playbook",
+   "tags": [
+    "S4"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": true
+   }
+  },
+  {
+   "id": "sol-protect",
+   "label": "Protect the bargain",
+   "group": "solutions",
+   "level": 1,
+   "summary": "Lock in protection before capital is sunk, and never depend on one leader.",
+   "cite": "Amankwah-Amoah et al.; Group 6; Mshelia and Anchor",
+   "tags": [
+    "S2",
+    "S5",
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-treaty",
+   "label": "Treaty & ratified terms",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Hold the asset through a treaty country and get fiscal terms ratified by parliament, so a new government cannot easily disown them.",
+   "cite": "Group 6 Ghana project",
+   "tags": [
+    "S5"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-ties",
+   "label": "Ties at many levels",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Replace gentlemen's agreements with continuous scanning and bargaining with each new government; relationships across parties and levels.",
+   "cite": "Amankwah-Amoah et al. 2023; Group 1",
+   "tags": [
+    "S2",
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-assess",
+   "label": "Assess, don't avoid",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Do a risk assessment; it does not mean you do not go. Firms use qualitative assessment, and high political risk can be offset by economic attractiveness.",
+   "cite": "Mshelia and Anchor 2019; professor",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-vetting",
+   "label": "Due diligence & vetting",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Check ownership, political ties, track record and references; audit rights, no direct billing, an exit clause. A mandated partner rule does not remove your responsibility.",
+   "cite": "McKinsey case; Mudida and Lago",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "sol-governance",
+   "label": "Governance protects FDI",
+   "group": "solutions",
+   "level": 2,
+   "summary": "Rising geopolitical risk cuts FDI, but effective governance in the destination protects it.",
+   "cite": "Bussy and Zheng 2023",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-legit",
+   "label": "Social legitimacy",
+   "group": "operating",
+   "level": 1,
+   "summary": "A permit is not acceptance. In weak institutions a firm can follow every rule and still fail without community legitimacy.",
+   "cite": "Barrick; JTD; professor (Nov 19)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-legalethical",
+   "label": "Legal ≠ ethical",
+   "group": "operating",
+   "level": 2,
+   "summary": "Being legal does not make something ethical or consistent with CSR; corruption undermines the permit in communities' eyes. Long abuse created distrust that will take generations to change.",
+   "cite": "Professor (Session 9)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-licence",
+   "label": "Social licence to operate",
+   "group": "operating",
+   "level": 2,
+   "summary": "Community acceptance earned through the right things, done the right way, with no ongoing harm, sustained over time.",
+   "cite": "Barrick case; Session 9 study (formula mine)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-barrick",
+   "label": "Barrick (North Mara)",
+   "group": "operating",
+   "level": 2,
+   "summary": "Every legal permit but no consultation, pollution, few local jobs and reliance on anti-riot police. An NGO: for communities, legal papers are NOTHING.",
+   "cite": "Barrick Gold in Tanzania case",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-jtd",
+   "label": "JTD as 'family'",
+   "group": "operating",
+   "level": 2,
+   "summary": "Aimed to be jia ji ren (family member): funded roads and schools, subcontracted logistics and processing to locals, trained apprentices.",
+   "cite": "JTD case",
+   "tags": [
+    "S3"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-consult",
+   "label": "Consultation",
+   "group": "operating",
+   "level": 1,
+   "summary": "Consult directly with the community; a weak government may not speak for its people.",
+   "cite": "Professor (Session 9); Barrick",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-townhalls",
+   "label": "Town halls + translators",
+   "group": "operating",
+   "level": 2,
+   "summary": "Hold town halls with local translators: the community speaks Swahili, not English.",
+   "cite": "Professor (Session 9)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-liaisons",
+   "label": "Community liaisons",
+   "group": "operating",
+   "level": 2,
+   "summary": "Educated locals from the community act as the relay between firm and community.",
+   "cite": "Professor (Session 9)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-seats",
+   "label": "Community seats",
+   "group": "operating",
+   "level": 2,
+   "summary": "Community representatives take part in decisions: shared control, the transformational level.",
+   "cite": "Professor (Session 9); Barrick exhibit",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-noforce",
+   "label": "No force, fix harm",
+   "group": "operating",
+   "level": 2,
+   "summary": "Stop relying on the FFU (Tanzania's anti-riot police); people have the right to protest. Warn before blasting, protect the lake, pay fair compensation.",
+   "cite": "Barrick case; professor",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-agreement",
+   "label": "Community agreement first",
+   "group": "operating",
+   "level": 2,
+   "summary": "Sign a community agreement before committing capital, and put promises in writing.",
+   "cite": "Group 6 Ghana; format-and-strategy example",
+   "tags": [
+    "S5",
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-csr",
+   "label": "CSR that works",
+   "group": "operating",
+   "level": 1,
+   "summary": "How CSR is delivered matters more than how much is spent. Judge it by real poverty alleviation, not initiatives announced.",
+   "cite": "Barrick exhibit (Bowen et al.); professor",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-ladder",
+   "label": "Engagement ladder",
+   "group": "operating",
+   "level": 2,
+   "summary": "Transactional (giving back, one-way) to transitional (building bridges, two-way) to transformational (shared control, joint benefits). Aim for the third.",
+   "cite": "Bowen et al. 2008, Barrick Exhibit 1",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-fish",
+   "label": "Teach to fish",
+   "group": "operating",
+   "level": 2,
+   "summary": "Build capability (skills, jobs, local procurement) rather than handouts; people who only get fish come back.",
+   "cite": "Professor (Session 9); JTD",
+   "tags": [
+    "S3",
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-poverty",
+   "label": "Measure poverty alleviation",
+   "group": "operating",
+   "level": 2,
+   "summary": "Track real outcomes; initiatives aimed at the board's image are performative. Caveat: a coup can wipe out infrastructure CSR.",
+   "cite": "Professor (Session 9)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-carroll",
+   "label": "Carroll's pyramid",
+   "group": "operating",
+   "level": 2,
+   "summary": "Economic, legal, ethical, philanthropic. Barrick gave and leaned on legal permits but skipped the ethical layer. Visser's African order is unverified.",
+   "cite": "Not in any course source",
+   "tags": [
+    "S7",
+    "S9"
+   ],
+   "flags": {
+    "outside_course": true,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-env",
+   "label": "Environment & chains",
+   "group": "operating",
+   "level": 1,
+   "summary": "Responsibility extends to nature and to every layer of the supply chain.",
+   "cite": "Akoto and Takyi; professor's videos",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-akoto",
+   "label": "Biodiversity & ESG",
+   "group": "operating",
+   "level": 2,
+   "summary": "Treat biodiversity as a central stakeholder in an eco-centric CSR model; run impact assessments and report targets in ESG reporting, aligned with the SDGs.",
+   "cite": "Akoto and Takyi 2025",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-cobalt",
+   "label": "Cobalt: layered chains",
+   "group": "operating",
+   "level": 2,
+   "summary": "Children dig DRC cobalt for about eight pence a day; traders and exporters between mine and phone maker give multinationals deniability. Layers do not remove responsibility.",
+   "cite": "Professor's Session 9 video",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-resourcecurse",
+   "label": "Resource curse",
+   "group": "operating",
+   "level": 2,
+   "summary": "The DRC is richest in minerals and among the poorest; in Niger over three quarters lack electricity. Barrick: no state plan to use mining revenue for communities.",
+   "cite": "Professor (Session 9); Barrick case",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-smeenforce",
+   "label": "Enforcing CSR",
+   "group": "operating",
+   "level": 2,
+   "summary": "Where law is weak, buyers require suppliers to meet standards, associations set codes, incentives help SMEs. Tying it to AfCFTA is only a proposal.",
+   "cite": "Akoto and Takyi; Session 9 study (synthesis mine)",
+   "tags": [
+    "S9"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": true
+   }
+  },
+  {
+   "id": "op-ethics",
+   "label": "Ethics & corruption",
+   "group": "operating",
+   "level": 1,
+   "summary": "Multinationals carry moral responsibility for who they do business with; set integrity limits before you go.",
+   "cite": "McKinsey; professor (Nov 12, Nov 26)",
+   "tags": [
+    "S8",
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-moral",
+   "label": "Moral responsibility",
+   "group": "operating",
+   "level": 2,
+   "summary": "You are responsible for your partners, especially in a country you know is high-risk. Using local partners ('we did not know') still carries responsibility.",
+   "cite": "Professor (Session 8)",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-redflags",
+   "label": "Don't ignore red flags",
+   "group": "operating",
+   "level": 2,
+   "summary": "McKinsey's red flags were public (Zuma scandals, the Gupta wedding landing, the Public Protector's report). Escalate them.",
+   "cite": "McKinsey case; professor",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-mckinsey",
+   "label": "McKinsey in S. Africa",
+   "group": "operating",
+   "level": 2,
+   "summary": "Mandated partner chain (Letsema, Regiments, Trillian); an Eskom deal with no competitive bid; about $100m paid. Apology, repayment offer, exit from state work.",
+   "cite": "McKinsey and Company case",
+   "tags": [
+    "S8"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-dilemma",
+   "label": "Corruption dilemma",
+   "group": "operating",
+   "level": 2,
+   "summary": "If rivals bribe and courts are corrupt, there is no clean answer. Preset integrity limits, vetting and HQ oversight; home-country law (OECD, Canada, US) can prosecute foreign bribery.",
+   "cite": "Professor (Nov 26 debate)",
+   "tags": [
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-accountability",
+   "label": "Accountability follows home",
+   "group": "operating",
+   "level": 2,
+   "summary": "Liability and reputation travel: Shell was litigated in London over Nigeria. Clean up early, price legacy and exit.",
+   "cite": "Shell story (Group 6); McKinsey",
+   "tags": [
+    "S10"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-relations",
+   "label": "Relationships & culture",
+   "group": "operating",
+   "level": 1,
+   "summary": "Business runs on culture and relationships: relationships come before business, and consensus is not slowness.",
+   "cite": "Ravindran; Mangena; Nussbaum; West",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-ubuntu",
+   "label": "Ubuntu",
+   "group": "operating",
+   "level": 2,
+   "summary": "A person is a person through other persons: community before the individual. The reason to consult, hire locally and share benefits. West: a lens, evidence is thin.",
+   "cite": "Mangena; Nussbaum; West 2014",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-cmp",
+   "label": "Common Moral Position",
+   "group": "operating",
+   "level": 2,
+   "summary": "In Ubuntu's ethics the community sets and guards moral standards.",
+   "cite": "Mangena",
+   "tags": [
+    "S1"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-relfirst",
+   "label": "Relationships first",
+   "group": "operating",
+   "level": 2,
+   "summary": "Greetings, the chief, socialising before business, consensus decisions. Countries are relationship-oriented, not legalistic.",
+   "cite": "Ravindran 2016; Mudida and Lago",
+   "tags": [
+    "S1",
+    "S7"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-exam",
+   "label": "Exam rules",
+   "group": "operating",
+   "level": 1,
+   "summary": "The professor's rules for the final case exam (a note cluster, not course theory).",
+   "cite": "Professor (Nov 26 briefing)",
+   "tags": [
+    "S10",
+    "exam"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-exam-decide",
+   "label": "Decide",
+   "group": "operating",
+   "level": 2,
+   "summary": "Questions ask for decisions: what should we do, what should we recommend? Recommendation first.",
+   "cite": "Professor (Nov 26)",
+   "tags": [
+    "S10",
+    "exam"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-exam-ad",
+   "label": "Restate, then A to D",
+   "group": "operating",
+   "level": 2,
+   "summary": "Rewrite each question, then distinct points A to D, four to six lines each. A wall of text can get zero.",
+   "cite": "Professor (Nov 26)",
+   "tags": [
+    "S10",
+    "exam"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  },
+  {
+   "id": "op-exam-justify",
+   "label": "Justify & cite",
+   "group": "operating",
+   "level": 2,
+   "summary": "A bare yes or no earns about 25 to 30%. Use a reading to convince, plus one past-case fact as an example.",
+   "cite": "Professor (Nov 26)",
+   "tags": [
+    "S10",
+    "exam"
+   ],
+   "flags": {
+    "outside_course": false,
+    "mine": false
+   }
+  }
+ ],
+ "links": [
+  {
+   "source": "opp",
+   "target": "opp-five",
+   "type": "tree"
+  },
+  {
+   "source": "opp-five",
+   "target": "opp-urban",
+   "type": "tree"
+  },
+  {
+   "source": "opp-five",
+   "target": "opp-industry",
+   "type": "tree"
+  },
+  {
+   "source": "opp-five",
+   "target": "opp-infragap",
+   "type": "tree"
+  },
+  {
+   "source": "opp-five",
+   "target": "opp-agri",
+   "type": "tree"
+  },
+  {
+   "source": "opp-five",
+   "target": "opp-digital",
+   "type": "tree"
+  },
+  {
+   "source": "opp",
+   "target": "opp-uneven",
+   "type": "tree"
+  },
+  {
+   "source": "opp-uneven",
+   "target": "opp-54",
+   "type": "tree"
+  },
+  {
+   "source": "opp-uneven",
+   "target": "opp-concentration",
+   "type": "tree"
+  },
+  {
+   "source": "opp",
+   "target": "opp-winners",
+   "type": "tree"
+  },
+  {
+   "source": "opp-winners",
+   "target": "opp-imagination",
+   "type": "tree"
+  },
+  {
+   "source": "opp-winners",
+   "target": "opp-commitment",
+   "type": "tree"
+  },
+  {
+   "source": "opp-winners",
+   "target": "opp-sharedvalue",
+   "type": "tree"
+  },
+  {
+   "source": "opp",
+   "target": "opp-ladder",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-fta",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-cu",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-cm",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-eu",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-pu",
+   "type": "tree"
+  },
+  {
+   "source": "opp-ladder",
+   "target": "opp-afcfta",
+   "type": "tree"
+  },
+  {
+   "source": "opp",
+   "target": "opp-sizing",
+   "type": "tree"
+  },
+  {
+   "source": "opp-sizing",
+   "target": "opp-pestel",
+   "type": "tree"
+  },
+  {
+   "source": "opp-sizing",
+   "target": "opp-cage",
+   "type": "tree"
+  },
+  {
+   "source": "opp-sizing",
+   "target": "opp-fiveforces",
+   "type": "tree"
+  },
+  {
+   "source": "opp-sizing",
+   "target": "opp-goconditions",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-informal",
+   "type": "tree"
+  },
+  {
+   "source": "weak-informal",
+   "target": "weak-informal-size",
+   "type": "tree"
+  },
+  {
+   "source": "weak-informal",
+   "target": "weak-enforcement",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-rules",
+   "type": "tree"
+  },
+  {
+   "source": "weak-rules",
+   "target": "weak-legal",
+   "type": "tree"
+  },
+  {
+   "source": "weak-rules",
+   "target": "weak-property",
+   "type": "tree"
+  },
+  {
+   "source": "weak-rules",
+   "target": "weak-policy",
+   "type": "tree"
+  },
+  {
+   "source": "weak-rules",
+   "target": "weak-info",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-infra",
+   "type": "tree"
+  },
+  {
+   "source": "weak-infra",
+   "target": "weak-transport",
+   "type": "tree"
+  },
+  {
+   "source": "weak-infra",
+   "target": "weak-power",
+   "type": "tree"
+  },
+  {
+   "source": "weak-infra",
+   "target": "weak-crossborder",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-money",
+   "type": "tree"
+  },
+  {
+   "source": "weak-money",
+   "target": "weak-startup",
+   "type": "tree"
+  },
+  {
+   "source": "weak-money",
+   "target": "weak-credit",
+   "type": "tree"
+  },
+  {
+   "source": "weak-money",
+   "target": "weak-tax",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-people",
+   "type": "tree"
+  },
+  {
+   "source": "weak-people",
+   "target": "weak-skills",
+   "type": "tree"
+  },
+  {
+   "source": "weak-people",
+   "target": "weak-labour",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-political",
+   "type": "tree"
+  },
+  {
+   "source": "weak-political",
+   "target": "weak-obsolescing",
+   "type": "tree"
+  },
+  {
+   "source": "weak-political",
+   "target": "weak-polcapital",
+   "type": "tree"
+  },
+  {
+   "source": "weak-political",
+   "target": "weak-virgin",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-trade",
+   "type": "tree"
+  },
+  {
+   "source": "weak-trade",
+   "target": "weak-ntb",
+   "type": "tree"
+  },
+  {
+   "source": "weak-trade",
+   "target": "weak-small",
+   "type": "tree"
+  },
+  {
+   "source": "weak-trade",
+   "target": "weak-roo",
+   "type": "tree"
+  },
+  {
+   "source": "weak-trade",
+   "target": "weak-language",
+   "type": "tree"
+  },
+  {
+   "source": "weak-trade",
+   "target": "weak-afcfta-costs",
+   "type": "tree"
+  },
+  {
+   "source": "weak",
+   "target": "weak-risk",
+   "type": "tree"
+  },
+  {
+   "source": "weak-risk",
+   "target": "weak-polrisk",
+   "type": "tree"
+  },
+  {
+   "source": "weak-risk",
+   "target": "weak-currency",
+   "type": "tree"
+  },
+  {
+   "source": "weak-risk",
+   "target": "weak-corruption",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-design",
+   "type": "tree"
+  },
+  {
+   "source": "sol-design",
+   "target": "sol-dangote",
+   "type": "tree"
+  },
+  {
+   "source": "sol-design",
+   "target": "sol-vertical",
+   "type": "tree"
+  },
+  {
+   "source": "sol-design",
+   "target": "sol-captive",
+   "type": "tree"
+  },
+  {
+   "source": "sol-design",
+   "target": "sol-perimeter",
+   "type": "tree"
+  },
+  {
+   "source": "sol-design",
+   "target": "sol-staggered",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-pillars",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars",
+   "target": "sol-p1",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars",
+   "target": "sol-p2",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars",
+   "target": "sol-p3",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars",
+   "target": "sol-p4",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars",
+   "target": "sol-p5",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-deals",
+   "type": "tree"
+  },
+  {
+   "source": "sol-deals",
+   "target": "sol-incentive",
+   "type": "tree"
+  },
+  {
+   "source": "sol-deals",
+   "target": "sol-source",
+   "type": "tree"
+  },
+  {
+   "source": "sol-deals",
+   "target": "sol-skin",
+   "type": "tree"
+  },
+  {
+   "source": "sol-deals",
+   "target": "sol-whitegold",
+   "type": "tree"
+  },
+  {
+   "source": "sol-deals",
+   "target": "sol-hansen",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-pillars3",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars3",
+   "target": "sol-regulative",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars3",
+   "target": "sol-normative",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars3",
+   "target": "sol-cognitive",
+   "type": "tree"
+  },
+  {
+   "source": "sol-pillars3",
+   "target": "sol-kiswahili",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-modes",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-export",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-assembly",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-jv",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-partial",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-staged-acq",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-full",
+   "type": "tree"
+  },
+  {
+   "source": "sol-modes",
+   "target": "sol-greenfield",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-staging",
+   "type": "tree"
+  },
+  {
+   "source": "sol-staging",
+   "target": "sol-staged",
+   "type": "tree"
+  },
+  {
+   "source": "sol-staging",
+   "target": "sol-hub",
+   "type": "tree"
+  },
+  {
+   "source": "sol-staging",
+   "target": "sol-wait",
+   "type": "tree"
+  },
+  {
+   "source": "sol-staging",
+   "target": "sol-mahindra",
+   "type": "tree"
+  },
+  {
+   "source": "sol-staging",
+   "target": "sol-readings",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-tradefix",
+   "type": "tree"
+  },
+  {
+   "source": "sol-tradefix",
+   "target": "sol-blocfix",
+   "type": "tree"
+  },
+  {
+   "source": "sol-tradefix",
+   "target": "sol-firmfix",
+   "type": "tree"
+  },
+  {
+   "source": "sol",
+   "target": "sol-protect",
+   "type": "tree"
+  },
+  {
+   "source": "sol-protect",
+   "target": "sol-treaty",
+   "type": "tree"
+  },
+  {
+   "source": "sol-protect",
+   "target": "sol-ties",
+   "type": "tree"
+  },
+  {
+   "source": "sol-protect",
+   "target": "sol-assess",
+   "type": "tree"
+  },
+  {
+   "source": "sol-protect",
+   "target": "sol-vetting",
+   "type": "tree"
+  },
+  {
+   "source": "sol-protect",
+   "target": "sol-governance",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-legit",
+   "type": "tree"
+  },
+  {
+   "source": "op-legit",
+   "target": "op-legalethical",
+   "type": "tree"
+  },
+  {
+   "source": "op-legit",
+   "target": "op-licence",
+   "type": "tree"
+  },
+  {
+   "source": "op-legit",
+   "target": "op-barrick",
+   "type": "tree"
+  },
+  {
+   "source": "op-legit",
+   "target": "op-jtd",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-consult",
+   "type": "tree"
+  },
+  {
+   "source": "op-consult",
+   "target": "op-townhalls",
+   "type": "tree"
+  },
+  {
+   "source": "op-consult",
+   "target": "op-liaisons",
+   "type": "tree"
+  },
+  {
+   "source": "op-consult",
+   "target": "op-seats",
+   "type": "tree"
+  },
+  {
+   "source": "op-consult",
+   "target": "op-noforce",
+   "type": "tree"
+  },
+  {
+   "source": "op-consult",
+   "target": "op-agreement",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-csr",
+   "type": "tree"
+  },
+  {
+   "source": "op-csr",
+   "target": "op-ladder",
+   "type": "tree"
+  },
+  {
+   "source": "op-csr",
+   "target": "op-fish",
+   "type": "tree"
+  },
+  {
+   "source": "op-csr",
+   "target": "op-poverty",
+   "type": "tree"
+  },
+  {
+   "source": "op-csr",
+   "target": "op-carroll",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-env",
+   "type": "tree"
+  },
+  {
+   "source": "op-env",
+   "target": "op-akoto",
+   "type": "tree"
+  },
+  {
+   "source": "op-env",
+   "target": "op-cobalt",
+   "type": "tree"
+  },
+  {
+   "source": "op-env",
+   "target": "op-resourcecurse",
+   "type": "tree"
+  },
+  {
+   "source": "op-env",
+   "target": "op-smeenforce",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-ethics",
+   "type": "tree"
+  },
+  {
+   "source": "op-ethics",
+   "target": "op-moral",
+   "type": "tree"
+  },
+  {
+   "source": "op-ethics",
+   "target": "op-redflags",
+   "type": "tree"
+  },
+  {
+   "source": "op-ethics",
+   "target": "op-mckinsey",
+   "type": "tree"
+  },
+  {
+   "source": "op-ethics",
+   "target": "op-dilemma",
+   "type": "tree"
+  },
+  {
+   "source": "op-ethics",
+   "target": "op-accountability",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-relations",
+   "type": "tree"
+  },
+  {
+   "source": "op-relations",
+   "target": "op-ubuntu",
+   "type": "tree"
+  },
+  {
+   "source": "op-relations",
+   "target": "op-cmp",
+   "type": "tree"
+  },
+  {
+   "source": "op-relations",
+   "target": "op-relfirst",
+   "type": "tree"
+  },
+  {
+   "source": "op",
+   "target": "op-exam",
+   "type": "tree"
+  },
+  {
+   "source": "op-exam",
+   "target": "op-exam-decide",
+   "type": "tree"
+  },
+  {
+   "source": "op-exam",
+   "target": "op-exam-ad",
+   "type": "tree"
+  },
+  {
+   "source": "op-exam",
+   "target": "op-exam-justify",
+   "type": "tree"
+  },
+  {
+   "source": "opp",
+   "target": "weak",
+   "type": "tree",
+   "label": "nucleus ring"
+  },
+  {
+   "source": "weak",
+   "target": "sol",
+   "type": "tree",
+   "label": "nucleus ring"
+  },
+  {
+   "source": "sol",
+   "target": "op",
+   "type": "tree",
+   "label": "nucleus ring"
+  },
+  {
+   "source": "op",
+   "target": "opp",
+   "type": "tree",
+   "label": "nucleus ring"
+  },
+  {
+   "source": "weak-obsolescing",
+   "target": "sol-staged",
+   "type": "cross",
+   "label": "stage capital while you still hold leverage"
+  },
+  {
+   "source": "weak-obsolescing",
+   "target": "sol-treaty",
+   "type": "cross",
+   "label": "lock terms in before capital is sunk"
+  },
+  {
+   "source": "weak-polcapital",
+   "target": "sol-ties",
+   "type": "cross",
+   "label": "never depend on one leader"
+  },
+  {
+   "source": "weak-polcapital",
+   "target": "op-mckinsey",
+   "type": "cross",
+   "label": "connections came back to haunt"
+  },
+  {
+   "source": "weak-virgin",
+   "target": "sol-dangote",
+   "type": "cross",
+   "label": "same environment, opposite outcomes"
+  },
+  {
+   "source": "weak-policy",
+   "target": "sol-treaty",
+   "type": "cross",
+   "label": "ratified terms outlast a new government"
+  },
+  {
+   "source": "weak-legal",
+   "target": "sol-skin",
+   "type": "cross",
+   "label": "where courts fail, incentives enforce"
+  },
+  {
+   "source": "weak-legal",
+   "target": "sol-normative",
+   "type": "cross",
+   "label": "relationships substitute for courts"
+  },
+  {
+   "source": "weak-property",
+   "target": "sol-whitegold",
+   "type": "cross",
+   "label": "suppliers sold contracted cotton elsewhere"
+  },
+  {
+   "source": "weak-power",
+   "target": "sol-captive",
+   "type": "cross",
+   "label": "own the power: about 40% of cement cost"
+  },
+  {
+   "source": "weak-transport",
+   "target": "sol-vertical",
+   "type": "cross",
+   "label": "own trucks and logistics"
+  },
+  {
+   "source": "weak-crossborder",
+   "target": "sol-firmfix",
+   "type": "cross",
+   "label": "accept trackers; shift to rail and ports"
+  },
+  {
+   "source": "weak-ntb",
+   "target": "sol-blocfix",
+   "type": "cross",
+   "label": "harmonise standards, cut NTMs"
+  },
+  {
+   "source": "weak-language",
+   "target": "sol-kiswahili",
+   "type": "cross",
+   "label": "a common trade language"
+  },
+  {
+   "source": "weak-small",
+   "target": "sol-hub",
+   "type": "cross",
+   "label": "serve small neighbours from one base"
+  },
+  {
+   "source": "weak-roo",
+   "target": "opp-fta",
+   "type": "cross",
+   "label": "no common external tariff, so origin rules"
+  },
+  {
+   "source": "weak-info",
+   "target": "sol-vetting",
+   "type": "cross",
+   "label": "hidden owners: vet partners"
+  },
+  {
+   "source": "weak-skills",
+   "target": "sol-p4",
+   "type": "cross",
+   "label": "budget for talent, partner with schools"
+  },
+  {
+   "source": "weak-polrisk",
+   "target": "sol-jv",
+   "type": "cross",
+   "label": "Lu: JVs under political hazard"
+  },
+  {
+   "source": "weak-polrisk",
+   "target": "sol-assess",
+   "type": "cross",
+   "label": "assess the risk; it does not mean you do not go"
+  },
+  {
+   "source": "weak-corruption",
+   "target": "op-dilemma",
+   "type": "cross",
+   "label": "bribe, refuse, or partner?"
+  },
+  {
+   "source": "weak-informal-size",
+   "target": "op-ubuntu",
+   "type": "cross",
+   "label": "community-based economy: hire, buy, sell locally"
+  },
+  {
+   "source": "opp-infragap",
+   "target": "weak-power",
+   "type": "cross",
+   "label": "the gap is the opportunity"
+  },
+  {
+   "source": "opp-afcfta",
+   "target": "weak-ntb",
+   "type": "cross",
+   "label": "tariffs are the smaller problem"
+  },
+  {
+   "source": "opp-afcfta",
+   "target": "op-akoto",
+   "type": "cross",
+   "label": "more trade, more pressure on biodiversity"
+  },
+  {
+   "source": "opp-54",
+   "target": "sol-p1",
+   "type": "cross",
+   "label": "re-test before copying (M-Pesa)"
+  },
+  {
+   "source": "op-agreement",
+   "target": "opp-goconditions",
+   "type": "cross",
+   "label": "condition 4: community agreement first"
+  },
+  {
+   "source": "opp-sharedvalue",
+   "target": "op-fish",
+   "type": "cross",
+   "label": "give back while the firm benefits"
+  },
+  {
+   "source": "op-jtd",
+   "target": "opp-commitment",
+   "type": "cross",
+   "label": "six years to first output"
+  },
+  {
+   "source": "op-jtd",
+   "target": "sol-skin",
+   "type": "cross",
+   "label": "subcontracting gives locals a stake"
+  },
+  {
+   "source": "op-barrick",
+   "target": "sol-p5",
+   "type": "cross",
+   "label": "stakeholder pillar neglected"
+  },
+  {
+   "source": "op-ubuntu",
+   "target": "sol-normative",
+   "type": "cross",
+   "label": "the community sets the norms"
+  },
+  {
+   "source": "op-redflags",
+   "target": "sol-vetting",
+   "type": "cross",
+   "label": "due diligence McKinsey skipped"
+  },
+  {
+   "source": "sol-jv",
+   "target": "op-mckinsey",
+   "type": "cross",
+   "label": "a badly vetted mandated partner"
+  },
+  {
+   "source": "opp-digital",
+   "target": "weak-informal-size",
+   "type": "cross",
+   "label": "mobile money reaches the cash economy"
+  }
+ ]
+}

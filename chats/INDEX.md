@@ -1,8 +1,8 @@
 ---
 type: index
 title: Claude project chats
-summary: Thirteen claude.ai chats of the Doing Business in Africa project and two Claude Code sessions, oldest first, takeaways before the transcript.
-updated: 2026-12-11
+summary: Thirteen claude.ai chats of the Doing Business in Africa project and three Claude Code sessions, oldest first, takeaways before the transcript.
+updated: 2026-12-16
 ---
 
 # Claude project chats
@@ -24,6 +24,7 @@ updated: 2026-12-11
 | 2026-11-12 | [Video risk summary](2026-11-12-video-risk-summary.md) | 8 | Session 8 prep: four headwinds from a Rencap video, low-risk high-opportunity country shortlist, and a McKinsey case analysis with a class-contribution draft. |
 | 2026-11-19 | [Professor feedback slide revisions](2026-11-19-professor-feedback-slide-revisions.md) | 9 | Nov 19 final-draft work: aligning slides and report with the professor's feedback, fixing facts, fonts and references, with edits made in shared files. |
 | 2026-11-26 | [Course key learnings](2026-11-26-course-key-learnings.md) | 10 | Nov 26 exam prep: AI-built by-session key learnings, five recurring ideas, and practice answers on community engagement, Shell's legal versus ethical balance and giving back. |
+| 2026-12-16 | [Claude Code: exam study docs, framework, keyword bank, mind map (Dec 2026)](2026-12-16-claude-code-exam-prep-study-docs-and-mindmap.md) | all | Dec 2026 session that built the ten study docs, the case framework, keyword bank, recall drills, practice case and the interactive mind map for the closed-book exam. |
 
 ## Project memory and instructions
 

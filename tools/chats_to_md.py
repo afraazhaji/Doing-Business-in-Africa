@@ -16,7 +16,9 @@ ATT_MAX, FILE_LIMIT, PART_SIZE, TURN_MAX = 1500, 16 * 1024, 12 * 1024, 10000
 CODE = [("2026-10-01", "2026-10-01-claude-code-group-project-first-draft", "Claude Code: group project first draft", 5,
          "Claude Code built the Oct 1 Ghana research notes, first-draft report and deck from the brief and the group outline; HANDOFF lists four brief corrections."),
         ("2026-10-01", "2026-10-01-claude-code-sections-2-4-in-my-voice", "Claude Code: sections 2-4 in my voice", 5,
-         "Rewrote report Sections 2 to 4 in the user's own writing style as a separate file, leaving the original untouched.")]
+         "Rewrote report Sections 2 to 4 in the user's own writing style as a separate file, leaving the original untouched."),
+        ("2026-12-16", "2026-12-16-claude-code-exam-prep-study-docs-and-mindmap", "Claude Code: exam study docs, framework, keyword bank, mind map (Dec 2026)", "all",
+         "Dec 2026 session that built the ten study docs, the case framework, keyword bank, recall drills, practice case and the interactive mind map for the closed-book exam.")]
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
 PHONE = re.compile(r"\+?\d?[\s.-]?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}")
 
@@ -162,7 +164,7 @@ def main():
     mem = (proj.get("memory") or "").strip()
     pt = (data.get("project") or {}).get("prompt_template") or ""
     idx = [fm({"type": "index", "title": "Claude project chats",
-               "summary": "Thirteen claude.ai chats of the Doing Business in Africa project and two Claude Code sessions, oldest first, takeaways before the transcript.",
+               "summary": "Thirteen claude.ai chats of the Doing Business in Africa project and three Claude Code sessions, oldest first, takeaways before the transcript.",
                "updated": UPDATED}), "", "# Claude project chats", "",
            "| Date | Chat | Session | Summary |", "|---|---|---|---|"]
     for d, n, t, s, summ in CODE:

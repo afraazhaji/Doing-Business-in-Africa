@@ -17,7 +17,7 @@ Raw captures from 2026-12-11 (read-only; see [EXPORT-NOTES](../EXPORT-NOTES.md) 
 | `recordings/` | Wispr class recordings of Nov 12, 19, 26 | [sessions 8-10](../course/sessions/INDEX.md), [exam](../exam/INDEX.md) |
 | `messages/group-chat-raw.txt` | Group 6 iMessage chat, Sep 10 to Nov 27 (names, no phone numbers) | [peer-takeaways](../exam/peer-takeaways.md) |
 | `claude-project/_raw/claude-project-export.json` | claude.ai project, 13 conversations | [chats](../chats/INDEX.md) |
-| `claude-code-sessions/` | two Oct 1 Claude Code sessions (text only) | [chats](../chats/INDEX.md) |
+| `claude-code-sessions/` | two Oct 1 sessions and the Dec 2026 exam-prep session (text only) | [chats](../chats/INDEX.md) |
 | `local/final-project/`, `local/Downloads/` | working files (HANDOFF, research notes, report and deck versions) | [project](../project/INDEX.md) |
 
 ## Gaps (what does not exist or could not be read)
