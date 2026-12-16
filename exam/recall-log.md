@@ -1,7 +1,7 @@
 ---
 type: exam
 title: Active recall log and known gaps
-summary: How my active recall went session by session in Dec 2026, which ideas I had right, misreadings corrected, and what still needs drilling before the exam.
+summary: How my active recall went per session in Dec 2026: what I had right, misreadings corrected, and what to drill before the exam.
 session: all
 source: Dec 2026 exam-prep Claude Code session; my own recall paragraphs marked against the study docs
 updated: 2026-12-16

@@ -1,7 +1,7 @@
 ---
 type: chat
 title: "Claude Code: exam study docs, framework, keyword bank, mind map (Dec 2026)"
-summary: Dec 2026 session that built the ten study docs, the case framework, keyword bank, recall drills, practice case and the interactive mind map for the closed-book exam.
+summary: Dec 2026 session that built the ten study docs, framework, keyword bank, recall drills, practice case and interactive mind map for the exam.
 session: all
 source: context/claude-code-sessions/2026-12-exam-prep-study-docs-and-mindmap.md
 updated: 2026-12-16
